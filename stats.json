@@ -1,14 +1,14 @@
 {
- "ts": 1795876656782,
- "collectedAtCn": "2026/11/28 22:37:36",
+ "ts": 1795876895396,
+ "collectedAtCn": "2026/11/28 22:41:35",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "29.34%",
   "满意率": "98.91%",
-  "呼入总数": "8993",
-  "当前呼入数": "0",
+  "呼入总数": "8998",
+  "当前呼入数": "2",
   "外呼总数": "3849",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:35",
@@ -1140,7 +1140,7 @@
   "to": "20:30",
   "allDay": 81.56,
   "at": 1795876152015,
-  "agedMin": 10,
+  "agedMin": 14,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1471,14 +1471,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1361,
-    "assigned": 1324,
-    "current": 58,
+    "sessions": 1364,
+    "assigned": 1327,
+    "current": 60,
     "max": 35,
-    "queue": 7,
+    "queue": 9,
     "onlineSeats": "1(刘谊鸽)",
-    "done": 1200,
-    "answerRate": 97.28,
+    "done": 1201,
+    "answerRate": 97.29,
     "abandon": 37,
     "voicemail": 0,
     "satisfactionRate": 10
@@ -1919,15 +1919,15 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 451,
+    "sessions": 452,
     "assigned": 436,
-    "current": 20,
+    "current": 19,
     "max": 35,
     "queue": 8,
     "onlineSeats": "1(刘谊鸽)",
-    "done": 409,
-    "answerRate": 96.67,
-    "abandon": 15,
+    "done": 410,
+    "answerRate": 96.46,
+    "abandon": 16,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2545,15 +2545,6 @@
   "rate400": 78.9
  },
  "history": [
-  {
-   "ts": 1795799261105,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1795799466374,
    "skillRate400": null,
@@ -7038,6 +7029,15 @@
   },
   {
    "ts": 1795876656782,
+   "skillRate400": 81.56,
+   "skillQueue400": 0,
+   "callIn400": 1291,
+   "signIn400": 1,
+   "onlineSessions": 870,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1795876895396,
    "skillRate400": 81.56,
    "skillQueue400": 0,
    "callIn400": 1291,
