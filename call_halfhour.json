@@ -1,13 +1,35 @@
 {
  "date": "2026-11-29",
- "collectedAtCn": "2026/11/29 13:05:12",
- "updatedTs": 1795928712595,
+ "collectedAtCn": "2026/11/29 13:18:06",
+ "updatedTs": 1795929486236,
  "sum": {
-  "total": 766,
-  "answered": 341,
-  "ivr": 306
+  "total": 974,
+  "answered": 437,
+  "ivr": 393
  },
  "slots": [
+  {
+   "t": "2026-11-29 08:00:00",
+   "total": 52,
+   "answered": 26,
+   "ivr": 20,
+   "queueAbandon": 6,
+   "ringMissed": 0,
+   "ans20": 26,
+   "blacklist": 0,
+   "voicemail": 0
+  },
+  {
+   "t": "2026-11-29 08:30:00",
+   "total": 79,
+   "answered": 31,
+   "ivr": 34,
+   "queueAbandon": 13,
+   "ringMissed": 1,
+   "ans20": 31,
+   "blacklist": 0,
+   "voicemail": 0
+  },
   {
    "t": "2026-11-29 09:00:00",
    "total": 78,
@@ -84,28 +106,39 @@
    "ans20": 48,
    "blacklist": 0,
    "voicemail": 0
+  },
+  {
+   "t": "2026-11-29 12:30:00",
+   "total": 77,
+   "answered": 39,
+   "ivr": 33,
+   "queueAbandon": 5,
+   "ringMissed": 0,
+   "ans20": 39,
+   "blacklist": 0,
+   "voicemail": 0
   }
  ],
  "early": [
   {
-   "t": "2026-11-29 09:00:00",
-   "total": 78,
-   "answered": 39,
-   "ivr": 32,
+   "t": "2026-11-29 08:00:00",
+   "total": 52,
+   "answered": 26,
+   "ivr": 20,
    "queueAbandon": 6,
-   "ringMissed": 1,
-   "ans20": 39,
+   "ringMissed": 0,
+   "ans20": 26,
    "blacklist": 0,
    "voicemail": 0
   },
   {
-   "t": "2026-11-29 09:30:00",
-   "total": 92,
-   "answered": 46,
-   "ivr": 40,
-   "queueAbandon": 6,
-   "ringMissed": 0,
-   "ans20": 46,
+   "t": "2026-11-29 08:30:00",
+   "total": 79,
+   "answered": 31,
+   "ivr": 34,
+   "queueAbandon": 13,
+   "ringMissed": 1,
+   "ans20": 31,
    "blacklist": 0,
    "voicemail": 0
   }
