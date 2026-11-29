@@ -1,17 +1,17 @@
 {
- "ts": 1795911445378,
- "collectedAtCn": "2026/11/29 08:17:25",
+ "ts": 1795911565514,
+ "collectedAtCn": "2026/11/29 08:19:25",
  "overview": {
-  "总排队数": "1",
-  "坐席空闲数": "8",
+  "总排队数": "0",
+  "坐席空闲数": "7",
   "坐席忙碌数": "0 (0)",
-  "接通率": "13.71%",
+  "接通率": "13.53%",
   "满意率": "100.00%",
-  "呼入总数": "124",
-  "当前呼入数": "6",
-  "外呼总数": "5",
-  "当前外呼数": "0",
-  "呼入平均通话时长": "00:02:02",
+  "呼入总数": "133",
+  "当前呼入数": "3",
+  "外呼总数": "7",
+  "当前外呼数": "1",
+  "呼入平均通话时长": "00:02:41",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -26,8 +26,8 @@
    "missed": 0,
    "rate": 100,
    "total": 12,
-   "current": 2,
-   "avgDuration": "00:02:29",
+   "current": 1,
+   "avgDuration": "00:02:44",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -58,8 +58,8 @@
    "missed": 0,
    "rate": 100,
    "total": 1,
-   "current": 1,
-   "avgDuration": "00:00:00",
+   "current": 0,
+   "avgDuration": "00:04:04",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -261,24 +261,24 @@
    "signIn": 5,
    "members": "彭静,李华,孟佳欢,王雅雯,黄天琦",
    "ring": 0,
-   "queue": 1,
-   "todayAnswered": 4,
+   "queue": 0,
+   "todayAnswered": 5,
    "missed": 1,
-   "rate": 80,
+   "rate": 83.33,
    "total": 6,
-   "current": 3,
-   "avgDuration": "00:01:11",
+   "current": 1,
+   "avgDuration": "00:02:20",
    "transferIn": 0,
    "transferOut": 0
   }
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 17,
+  "answered": 18,
   "missed": 5,
-  "rate": 73.91,
+  "rate": 78.26,
   "total": 23,
-  "queue": 1,
+  "queue": 0,
   "signIn": 5
  },
  "services": [
@@ -464,11 +464,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 71,
-   "ivr": 50,
+   "callIn": 74,
+   "ivr": 52,
    "ringMissed": 0,
    "queueAbandon": 5,
-   "answered": 16,
+   "answered": 17,
    "other": 0,
    "transferred": 0
   },
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 3,
-   "ivr": 3,
+   "callIn": 5,
+   "ivr": 5,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -754,8 +754,8 @@
   },
   {
    "service": "88236606(ahs物流收货)",
-   "callIn": 2,
-   "ivr": 2,
+   "callIn": 3,
+   "ivr": 3,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1114,11 +1114,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 71,
-    "ivr": 50,
+    "callIn": 74,
+    "ivr": 52,
     "ringMissed": 0,
     "queueAbandon": 5,
-    "answered": 16,
+    "answered": 17,
     "other": 0,
     "transferred": 0
    },
@@ -1133,21 +1133,21 @@
     "transferred": 0
    }
   ],
-  "total": 71,
-  "answered": 16,
-  "ivr": 50,
-  "connectRate": 92.96
+  "total": 74,
+  "answered": 17,
+  "ivr": 52,
+  "connectRate": 93.24
  },
  "callRtWork": {
   "from": "08:03",
-  "at": "2026/11/29 08:17:25",
-  "total": 22,
-  "ivr": 6,
-  "answered": 12,
-  "turn": 16,
-  "rate": 75,
-  "totalAllDay": 71,
-  "answeredAllDay": 16
+  "at": "2026/11/29 08:19:25",
+  "total": 25,
+  "ivr": 8,
+  "answered": 13,
+  "turn": 17,
+  "rate": 76.47,
+  "totalAllDay": 74,
+  "answeredAllDay": 17
  },
  "online": {
   "groups": [
@@ -1475,14 +1475,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 39,
-    "assigned": 19,
-    "current": 19,
+    "sessions": 41,
+    "assigned": 21,
+    "current": 21,
     "max": 35,
     "queue": 0,
     "onlineSeats": "1(陈可)",
     "done": 0,
-    "answerRate": 48.72,
+    "answerRate": 51.22,
     "abandon": 20,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1923,14 +1923,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 16,
-    "assigned": 6,
-    "current": 6,
+    "sessions": 17,
+    "assigned": 7,
+    "current": 7,
     "max": 35,
     "queue": 0,
     "onlineSeats": "1(陈可)",
     "done": 0,
-    "answerRate": 37.5,
+    "answerRate": 41.18,
     "abandon": 10,
     "voicemail": 1,
     "satisfactionRate": 0
@@ -2527,37 +2527,28 @@
   "date": "2026-11-29",
   "p400": 10,
   "pOn": 2,
-  "cap400": 3,
+  "cap400": 17,
   "capOn": 0,
   "capOnDay": 1230,
   "onHoursDay": 41,
-  "in400": 5,
+  "in400": 23,
   "inOn": 0,
-  "load400": 166.7,
+  "load400": 135.3,
   "loadOn": null,
-  "rate400": 80
+  "rate400": 78.3
  },
  "capacity_week": {
   "wDays": 1,
-  "wIn400": 5,
-  "wAns400": 4,
+  "wIn400": 23,
+  "wAns400": 18,
   "wInOn": 0,
-  "wExp400": 3,
+  "wExp400": 17,
   "wExpOn": 1230,
-  "load400": 166.7,
+  "load400": 135.3,
   "loadOn": 0,
-  "rate400": 80
+  "rate400": 78.3
  },
  "history": [
-  {
-   "ts": 1795830413078,
-   "skillRate400": 87.26,
-   "skillQueue400": 0,
-   "callIn400": 157,
-   "signIn400": 14,
-   "onlineSessions": 58,
-   "onlineSeat": 2
-  },
   {
    "ts": 1795830527029,
    "skillRate400": 86.42,
@@ -7044,6 +7035,15 @@
    "ts": 1795911445378,
    "skillRate400": 73.91,
    "skillQueue400": 1,
+   "callIn400": 23,
+   "signIn400": 5,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1795911565514,
+   "skillRate400": 78.26,
+   "skillQueue400": 0,
    "callIn400": 23,
    "signIn400": 5,
    "onlineSessions": 0,
