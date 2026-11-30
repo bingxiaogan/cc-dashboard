@@ -1,16 +1,16 @@
 {
- "ts": 1796044379241,
- "collectedAtCn": "2026/11/30 21:12:59",
+ "ts": 1796044663931,
+ "collectedAtCn": "2026/11/30 21:17:43",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "6",
+  "坐席空闲数": "4",
   "坐席忙碌数": "0 (0)",
-  "接通率": "29.47%",
+  "接通率": "29.39%",
   "满意率": "99.10%",
-  "呼入总数": "8694",
-  "当前呼入数": "3",
-  "外呼总数": "4135",
-  "当前外呼数": "2",
+  "呼入总数": "8717",
+  "当前呼入数": "1",
+  "外呼总数": "4144",
+  "当前外呼数": "1",
   "呼入平均通话时长": "00:02:55",
   "AI通话数": "0 (3)"
  },
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 2011,
-   "ivr": 915,
+   "callIn": 2014,
+   "ivr": 918,
    "ringMissed": 5,
    "queueAbandon": 186,
    "answered": 905,
@@ -664,8 +664,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 301,
-   "ivr": 221,
+   "callIn": 303,
+   "ivr": 223,
    "ringMissed": 3,
    "queueAbandon": 25,
    "answered": 52,
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 492,
-   "ivr": 283,
+   "callIn": 498,
+   "ivr": 289,
    "ringMissed": 4,
    "queueAbandon": 58,
    "answered": 166,
@@ -744,8 +744,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 260,
-   "ivr": 86,
+   "callIn": 261,
+   "ivr": 87,
    "ringMissed": 2,
    "queueAbandon": 25,
    "answered": 149,
@@ -834,8 +834,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 1056,
-   "ivr": 1056,
+   "callIn": 1059,
+   "ivr": 1059,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1110,8 +1110,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 2011,
-    "ivr": 915,
+    "callIn": 2014,
+    "ivr": 918,
     "ringMissed": 5,
     "queueAbandon": 186,
     "answered": 905,
@@ -1129,20 +1129,20 @@
     "transferred": 0
    }
   ],
-  "total": 2077,
+  "total": 2080,
   "answered": 932,
-  "ivr": 942,
-  "connectRate": 90.23
+  "ivr": 945,
+  "connectRate": 90.24
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/11/30 21:12:59",
-  "total": 2022,
-  "ivr": 892,
+  "at": "2026/11/30 21:17:43",
+  "total": 2025,
+  "ivr": 895,
   "answered": 928,
   "turn": 1130,
   "rate": 82.12,
-  "totalAllDay": 2077,
+  "totalAllDay": 2080,
   "answeredAllDay": 932
  },
  "call400Work": {
@@ -1156,7 +1156,7 @@
   "to": "20:00",
   "allDay": 81.47,
   "at": 1796044046324,
-  "agedMin": 6,
+  "agedMin": 11,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1328,7 +1328,7 @@
     "done": 53,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 3,
+    "voicemail": 4,
     "satisfactionRate": 100
    },
    {
@@ -1431,14 +1431,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 234,
-    "assigned": 225,
-    "current": 15,
+    "sessions": 235,
+    "assigned": 226,
+    "current": 16,
     "max": 105,
-    "queue": 7,
+    "queue": 8,
     "onlineSeats": "3(刘谊鸽,沈东升,王鹏)",
     "done": 210,
-    "answerRate": 96.15,
+    "answerRate": 96.17,
     "abandon": 9,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1487,14 +1487,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1270,
-    "assigned": 1232,
-    "current": 77,
+    "sessions": 1281,
+    "assigned": 1243,
+    "current": 83,
     "max": 105,
-    "queue": 34,
+    "queue": 24,
     "onlineSeats": "3(刘谊鸽,沈东升,王鹏)",
-    "done": 1098,
-    "answerRate": 97.01,
+    "done": 1103,
+    "answerRate": 97.03,
     "abandon": 38,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1811,11 +1811,11 @@
     "name": "官网严选寄卖售前咨询",
     "sessions": 71,
     "assigned": 69,
-    "current": 4,
+    "current": 3,
     "max": 105,
     "queue": 1,
     "onlineSeats": "3(刘谊鸽,沈东升,王鹏)",
-    "done": 65,
+    "done": 66,
     "answerRate": 97.18,
     "abandon": 2,
     "voicemail": 0,
@@ -1935,15 +1935,15 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 494,
-    "assigned": 487,
-    "current": 38,
+    "sessions": 496,
+    "assigned": 488,
+    "current": 39,
     "max": 105,
-    "queue": 6,
+    "queue": 9,
     "onlineSeats": "3(刘谊鸽,沈东升,王鹏)",
     "done": 439,
-    "answerRate": 98.58,
-    "abandon": 7,
+    "answerRate": 98.39,
+    "abandon": 8,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2558,24 +2558,6 @@
   "rate400": 78.3
  },
  "history": [
-  {
-   "ts": 1795956918661,
-   "skillRate400": 78.46,
-   "skillQueue400": 0,
-   "callIn400": 1439,
-   "signIn400": 6,
-   "onlineSessions": 979,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1795957044626,
-   "skillRate400": 78.46,
-   "skillQueue400": 0,
-   "callIn400": 1439,
-   "signIn400": 6,
-   "onlineSessions": 979,
-   "onlineSeat": 0
-  },
   {
    "ts": 1795957165269,
    "skillRate400": 78.47,
@@ -7051,6 +7033,24 @@
   },
   {
    "ts": 1796044379241,
+   "skillRate400": 81.47,
+   "skillQueue400": 0,
+   "callIn400": 1306,
+   "signIn400": 1,
+   "onlineSessions": 901,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796044541789,
+   "skillRate400": 81.47,
+   "skillQueue400": 0,
+   "callIn400": 1306,
+   "signIn400": 1,
+   "onlineSessions": 901,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796044663931,
    "skillRate400": 81.47,
    "skillQueue400": 0,
    "callIn400": 1306,
