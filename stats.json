@@ -1,16 +1,16 @@
 {
- "ts": 1796044257410,
- "collectedAtCn": "2026/11/30 21:10:57",
+ "ts": 1796044379241,
+ "collectedAtCn": "2026/11/30 21:12:59",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "6",
   "坐席忙碌数": "0 (0)",
-  "接通率": "29.51%",
+  "接通率": "29.47%",
   "满意率": "99.10%",
-  "呼入总数": "8681",
-  "当前呼入数": "0",
-  "外呼总数": "4132",
-  "当前外呼数": "1",
+  "呼入总数": "8694",
+  "当前呼入数": "3",
+  "外呼总数": "4135",
+  "当前外呼数": "2",
   "呼入平均通话时长": "00:02:55",
   "AI通话数": "0 (3)"
  },
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 2006,
-   "ivr": 910,
+   "callIn": 2011,
+   "ivr": 915,
    "ringMissed": 5,
    "queueAbandon": 186,
    "answered": 905,
@@ -664,8 +664,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 300,
-   "ivr": 220,
+   "callIn": 301,
+   "ivr": 221,
    "ringMissed": 3,
    "queueAbandon": 25,
    "answered": 52,
@@ -694,8 +694,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 457,
-   "ivr": 179,
+   "callIn": 458,
+   "ivr": 180,
    "ringMissed": 3,
    "queueAbandon": 61,
    "answered": 225,
@@ -834,8 +834,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 1052,
-   "ivr": 1052,
+   "callIn": 1056,
+   "ivr": 1056,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1110,8 +1110,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 2006,
-    "ivr": 910,
+    "callIn": 2011,
+    "ivr": 915,
     "ringMissed": 5,
     "queueAbandon": 186,
     "answered": 905,
@@ -1129,20 +1129,20 @@
     "transferred": 0
    }
   ],
-  "total": 2072,
+  "total": 2077,
   "answered": 932,
-  "ivr": 937,
-  "connectRate": 90.2
+  "ivr": 942,
+  "connectRate": 90.23
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/11/30 21:10:57",
-  "total": 2017,
-  "ivr": 887,
+  "at": "2026/11/30 21:12:59",
+  "total": 2022,
+  "ivr": 892,
   "answered": 928,
   "turn": 1130,
   "rate": 82.12,
-  "totalAllDay": 2072,
+  "totalAllDay": 2077,
   "answeredAllDay": 932
  },
  "call400Work": {
@@ -1156,7 +1156,7 @@
   "to": "20:00",
   "allDay": 81.47,
   "at": 1796044046324,
-  "agedMin": 4,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1321,14 +1321,14 @@
     "name": "抖音售后",
     "sessions": 57,
     "assigned": 57,
-    "current": 5,
+    "current": 4,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 52,
+    "done": 53,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 2,
+    "voicemail": 3,
     "satisfactionRate": 100
    },
    {
@@ -1435,7 +1435,7 @@
     "assigned": 225,
     "current": 15,
     "max": 105,
-    "queue": 6,
+    "queue": 7,
     "onlineSeats": "3(刘谊鸽,沈东升,王鹏)",
     "done": 210,
     "answerRate": 96.15,
@@ -1489,11 +1489,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1270,
     "assigned": 1232,
-    "current": 78,
+    "current": 77,
     "max": 105,
-    "queue": 31,
+    "queue": 34,
     "onlineSeats": "3(刘谊鸽,沈东升,王鹏)",
-    "done": 1097,
+    "done": 1098,
     "answerRate": 97.01,
     "abandon": 38,
     "voicemail": 0,
@@ -1935,15 +1935,15 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 491,
-    "assigned": 486,
+    "sessions": 494,
+    "assigned": 487,
     "current": 38,
     "max": 105,
-    "queue": 8,
+    "queue": 6,
     "onlineSeats": "3(刘谊鸽,沈东升,王鹏)",
-    "done": 438,
-    "answerRate": 98.98,
-    "abandon": 5,
+    "done": 439,
+    "answerRate": 98.58,
+    "abandon": 7,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2558,15 +2558,6 @@
   "rate400": 78.3
  },
  "history": [
-  {
-   "ts": 1795956764560,
-   "skillRate400": 78.44,
-   "skillQueue400": 0,
-   "callIn400": 1438,
-   "signIn400": 6,
-   "onlineSessions": 979,
-   "onlineSeat": 0
-  },
   {
    "ts": 1795956918661,
    "skillRate400": 78.46,
@@ -7051,6 +7042,15 @@
   },
   {
    "ts": 1796044257410,
+   "skillRate400": 81.47,
+   "skillQueue400": 0,
+   "callIn400": 1306,
+   "signIn400": 1,
+   "onlineSessions": 901,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796044379241,
    "skillRate400": 81.47,
    "skillQueue400": 0,
    "callIn400": 1306,
