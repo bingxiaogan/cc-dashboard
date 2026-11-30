@@ -1,5 +1,5 @@
 {
- "source": "风控人效预测 MOD 看板 V19（实际货量）+ 模型偏差修正",
+ "source": "运营下发《目标拆解》（26年11月、12月全月）+ 风控人效预测 MOD 看板 V19 修正（其余日期）",
  "source_file": "D:\\_tmp_cargo\\page_data.json",
  "avg_item_weight_kg": 2.6,
  "generated_at": "2026-10-08T14:00:23",
@@ -21,7 +21,7 @@
   "weekend_factor_far": 0.9775,
   "note": "新货量 = 看板模型预测 × 系数；系数 = 近N天 实际投递量 ÷ 模型预测（工作日/周末分别）。10月用近14天系数，11–12月用近28天系数。"
  },
- "note": "过去段=真实货量/订单量；未来段=看板模型预测×偏差系数，修正模型对工作日的系统性低估。orders = 货量kg ÷ 2.6。权威性高于 cargo.json 抓取值。2026-11 已由用户下发《26年11月目标拆解.xlsx》覆盖（30 天，84,777 吨）。",
+ "note": "过去段=真实货量/订单量；未来段=看板模型预测×偏差系数，修正模型对工作日的系统性低估。orders = 货量kg ÷ 2.6。权威性高于 cargo.json 抓取值。2026-11 已由用户下发《26年11月目标拆解.xlsx》覆盖（30 天，84,777 吨）。2026-12 已由用户下发《26年12月目标拆解.xlsx》覆盖（31 天，80,653 吨）。",
  "by_date": {
   "2026-09-23": {
    "cargo_actual": 2685642,
@@ -606,252 +606,283 @@
    "hc_forecast": 17.06
   },
   "2026-12-01": {
-   "cargo_forecast": 2743823.39,
-   "orders_forecast": 1055317,
+   "cargo_forecast": 2337200.0,
+   "orders_forecast": 898923,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.5
   },
   "2026-12-02": {
-   "cargo_forecast": 2743476.85,
-   "orders_forecast": 1055183,
+   "cargo_forecast": 2415900.0,
+   "orders_forecast": 929192,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.02
   },
   "2026-12-03": {
-   "cargo_forecast": 2720128.51,
-   "orders_forecast": 1046203,
+   "cargo_forecast": 2389400.0,
+   "orders_forecast": 919000,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.84
   },
   "2026-12-04": {
-   "cargo_forecast": 2666122.68,
-   "orders_forecast": 1025432,
+   "cargo_forecast": 2230200.0,
+   "orders_forecast": 857769,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 14.79
   },
   "2026-12-05": {
-   "cargo_forecast": 2989466.89,
-   "orders_forecast": 1149795,
+   "cargo_forecast": 2748900.0,
+   "orders_forecast": 1057269,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 18.22
   },
   "2026-12-06": {
-   "cargo_forecast": 3221544.27,
-   "orders_forecast": 1239055,
+   "cargo_forecast": 2978300.0,
+   "orders_forecast": 1145500,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.75
   },
   "2026-12-07": {
-   "cargo_forecast": 2927762.63,
-   "orders_forecast": 1126063,
+   "cargo_forecast": 2421800.0,
+   "orders_forecast": 931462,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.06
   },
   "2026-12-08": {
-   "cargo_forecast": 2740990.4,
-   "orders_forecast": 1054227,
+   "cargo_forecast": 2260300.0,
+   "orders_forecast": 869346,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 14.99
   },
   "2026-12-09": {
-   "cargo_forecast": 2739159.5,
-   "orders_forecast": 1053523,
+   "cargo_forecast": 2335900.0,
+   "orders_forecast": 898423,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.49
   },
   "2026-12-10": {
-   "cargo_forecast": 2720345.1,
-   "orders_forecast": 1046287,
+   "cargo_forecast": 2299900.0,
+   "orders_forecast": 884577,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.25
   },
   "2026-12-11": {
-   "cargo_forecast": 2666203.54,
-   "orders_forecast": 1025463,
+   "cargo_forecast": 2277700.0,
+   "orders_forecast": 876038,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.1
   },
   "2026-12-12": {
-   "cargo_forecast": 3004969.72,
-   "orders_forecast": 1155758,
+   "cargo_forecast": 2840700.0,
+   "orders_forecast": 1092577,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 18.83
   },
   "2026-12-13": {
-   "cargo_forecast": 3239019.27,
-   "orders_forecast": 1245777,
+   "cargo_forecast": 3272500.0,
+   "orders_forecast": 1258654,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 21.7
   },
   "2026-12-14": {
-   "cargo_forecast": 2927788.62,
-   "orders_forecast": 1126073,
+   "cargo_forecast": 2588600.0,
+   "orders_forecast": 995615,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 17.16
   },
   "2026-12-15": {
-   "cargo_forecast": 2740990.4,
-   "orders_forecast": 1054227,
+   "cargo_forecast": 2440600.0,
+   "orders_forecast": 938692,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.18
   },
   "2026-12-16": {
-   "cargo_forecast": 2739159.5,
-   "orders_forecast": 1053523,
+   "cargo_forecast": 2526300.0,
+   "orders_forecast": 971654,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.75
   },
   "2026-12-17": {
-   "cargo_forecast": 2718996.47,
-   "orders_forecast": 1045768,
+   "cargo_forecast": 2476800.0,
+   "orders_forecast": 952615,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.42
   },
   "2026-12-18": {
-   "cargo_forecast": 2666122.68,
-   "orders_forecast": 1025432,
+   "cargo_forecast": 2450100.0,
+   "orders_forecast": 942346,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.24
   },
   "2026-12-19": {
-   "cargo_forecast": 2999269.25,
-   "orders_forecast": 1153565,
+   "cargo_forecast": 3052200.0,
+   "orders_forecast": 1173923,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 20.24
   },
   "2026-12-20": {
-   "cargo_forecast": 3228619.66,
-   "orders_forecast": 1241777,
+   "cargo_forecast": 3425600.0,
+   "orders_forecast": 1317538,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 22.71
   },
   "2026-12-21": {
-   "cargo_forecast": 2934774.35,
-   "orders_forecast": 1128759,
+   "cargo_forecast": 2665300.0,
+   "orders_forecast": 1025115,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 17.67
   },
   "2026-12-22": {
-   "cargo_forecast": 2743768.52,
-   "orders_forecast": 1055296,
+   "cargo_forecast": 2433600.0,
+   "orders_forecast": 936000,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.13
   },
   "2026-12-23": {
-   "cargo_forecast": 2769698.6,
-   "orders_forecast": 1065269,
+   "cargo_forecast": 2526300.0,
+   "orders_forecast": 971654,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.75
   },
   "2026-12-24": {
-   "cargo_forecast": 2735047.19,
-   "orders_forecast": 1051941,
+   "cargo_forecast": 2476800.0,
+   "orders_forecast": 952615,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.42
   },
   "2026-12-25": {
-   "cargo_forecast": 2671196.64,
-   "orders_forecast": 1027383,
+   "cargo_forecast": 2321200.0,
+   "orders_forecast": 892769,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.39
   },
   "2026-12-26": {
-   "cargo_forecast": 2989037.38,
-   "orders_forecast": 1149630,
+   "cargo_forecast": 2384500.0,
+   "orders_forecast": 917115,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.81
   },
   "2026-12-27": {
-   "cargo_forecast": 3221544.27,
-   "orders_forecast": 1239055,
+   "cargo_forecast": 3596300.0,
+   "orders_forecast": 1383192,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 0.977(周末)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 23.84
   },
   "2026-12-28": {
-   "cargo_forecast": 2928002.32,
-   "orders_forecast": 1126155,
+   "cargo_forecast": 2725100.0,
+   "orders_forecast": 1048115,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 18.07
   },
   "2026-12-29": {
-   "cargo_forecast": 2741178.11,
-   "orders_forecast": 1054299,
+   "cargo_forecast": 2486300.0,
+   "orders_forecast": 956269,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.48
   },
   "2026-12-30": {
-   "cargo_forecast": 2739728.41,
-   "orders_forecast": 1053742,
+   "cargo_forecast": 2665300.0,
+   "orders_forecast": 1025115,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 17.67
   },
   "2026-12-31": {
-   "cargo_forecast": 2734507.16,
-   "orders_forecast": 1051734,
+   "cargo_forecast": 2603800.0,
+   "orders_forecast": 1001462,
    "cargo_actual": null,
    "orders_actual": null,
    "is_forecast": true,
-   "src": "风控看板V19模型 × 近28天系数 1.111(工作日)"
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 17.26
   }
  },
  "nov_target": {
@@ -866,5 +897,37 @@
   "applied_at": "2026-10-30T17:29:35",
   "avg_item_weight_kg": 2.6,
   "note": "2026-11 改为运营下发目标拆解，权威性高于模型预测；其余月份仍为 风控看板模型 × 偏差系数。cargo_forecast 单位 kg。"
+ },
+ "targets": {
+  "2026-12": {
+   "source": "26年12月目标拆解.xlsx",
+   "source_file": "C:\\Users\\159286\\Downloads\\26年12月目标拆解.xlsx",
+   "source_md5": "cfe193122cb2b396f4075a393a8d0c7f",
+   "month": "2026-12",
+   "days": 31,
+   "total_ton": 80653.4,
+   "prev_total_ton": 88352.44,
+   "diff_ton": -7699.04,
+   "applied_at": "2026-11-30T18:33:24",
+   "avg_item_weight_kg": 2.6,
+   "note": "2026-12 改为运营下发目标拆解，权威性高于模型预测；其余月份仍为 风控看板模型 × 偏差系数。cargo_forecast 单位 kg。"
+  },
+  "2026-11": {
+   "source": "26年11月目标拆解.xlsx",
+   "source_file": "C:\\Users\\159286\\Downloads\\26年11月目标拆解.xlsx",
+   "source_md5": "4bd7548074ead9e8923e7f00fe846826",
+   "month": "2026-11",
+   "days": 30,
+   "total_ton": 84776.88,
+   "prev_total_ton": 86349.63,
+   "diff_ton": -1572.75,
+   "applied_at": "2026-10-30T17:29:35",
+   "avg_item_weight_kg": 2.6,
+   "note": "2026-11 改为运营下发目标拆解，权威性高于模型预测；其余月份仍为 风控看板模型 × 偏差系数。cargo_forecast 单位 kg。"
+  }
+ },
+ "source_files": {
+  "2026-11": "26年11月目标拆解.xlsx",
+  "2026-12": "26年12月目标拆解.xlsx"
  }
 }
