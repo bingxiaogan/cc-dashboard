@@ -1,18 +1,18 @@
 {
- "ts": 1796047469398,
- "collectedAtCn": "2026/11/30 22:04:29",
+ "ts": 1796047707821,
+ "collectedAtCn": "2026/11/30 22:08:27",
  "overview": {
   "总排队数": "技能组",
   "坐席空闲数": "0",
   "坐席忙碌数": "0 (0)",
   "接通率": "29.24%",
-  "满意率": "0%",
-  "呼入总数": "0",
+  "满意率": "99.10%",
+  "呼入总数": "8866",
   "当前呼入数": "呼入平均通话时长",
   "外呼总数": "外呼成功数",
   "当前外呼数": "0",
-  "呼入平均通话时长": "00:00:00",
-  "AI通话数": "0 (0)"
+  "呼入平均通话时长": "00:02:55",
+  "AI通话数": "0 (3)"
  },
  "skillGroups": [
   {
@@ -1155,8 +1155,8 @@
   "from": "08:00",
   "to": "20:30",
   "allDay": 81.47,
-  "at": 1796046322644,
-  "agedMin": 21,
+  "at": 1796047617813,
+  "agedMin": 3,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1328,7 +1328,7 @@
     "done": 57,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 9,
+    "voicemail": 11,
     "satisfactionRate": 100
    },
    {
@@ -1435,7 +1435,7 @@
     "assigned": 231,
     "current": 12,
     "max": 70,
-    "queue": 10,
+    "queue": 11,
     "onlineSeats": "2(周鑫,刘谊鸽)",
     "done": 219,
     "answerRate": 93.9,
@@ -1487,15 +1487,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1347,
-    "assigned": 1304,
-    "current": 78,
+    "sessions": 1351,
+    "assigned": 1307,
+    "current": 73,
     "max": 70,
-    "queue": 10,
+    "queue": 8,
     "onlineSeats": "2(周鑫,刘谊鸽)",
-    "done": 1165,
-    "answerRate": 96.81,
-    "abandon": 43,
+    "done": 1173,
+    "answerRate": 96.74,
+    "abandon": 44,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -1811,11 +1811,11 @@
     "name": "官网严选寄卖售前咨询",
     "sessions": 75,
     "assigned": 73,
-    "current": 6,
+    "current": 5,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(周鑫,刘谊鸽)",
-    "done": 67,
+    "done": 68,
     "answerRate": 97.33,
     "abandon": 2,
     "voicemail": 0,
@@ -1937,11 +1937,11 @@
     "name": "官网严选自营售前咨询",
     "sessions": 518,
     "assigned": 509,
-    "current": 40,
+    "current": 37,
     "max": 70,
-    "queue": 5,
+    "queue": 7,
     "onlineSeats": "2(周鑫,刘谊鸽)",
-    "done": 459,
+    "done": 462,
     "answerRate": 98.26,
     "abandon": 9,
     "voicemail": 0,
@@ -2558,15 +2558,6 @@
   "rate400": 78.3
  },
  "history": [
-  {
-   "ts": 1795960195278,
-   "skillRate400": 78.42,
-   "skillQueue400": 1,
-   "callIn400": 1441,
-   "signIn400": 1,
-   "onlineSessions": 979,
-   "onlineSeat": 0
-  },
   {
    "ts": 1795960433166,
    "skillRate400": 78.42,
@@ -7051,6 +7042,15 @@
   },
   {
    "ts": 1796047469398,
+   "skillRate400": 81.47,
+   "skillQueue400": 0,
+   "callIn400": 1306,
+   "signIn400": 1,
+   "onlineSessions": 901,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796047707821,
    "skillRate400": 81.47,
    "skillQueue400": 0,
    "callIn400": 1306,
