@@ -236,6 +236,16 @@ h1 em{font-style:normal;font-size:12px;font-weight:500;color:var(--tx3);letter-s
 .dlpick .dli .tag{font-size:9.5px;font-weight:400;color:var(--tx3)}
 .dlpick .dli.fut .tag{color:var(--amber)}
 
+/* ── 人工进线量趋势的日期区间筛选（2026-12-01 用户要求：固定近 30 天 → 自选起止） ── */
+.rngbox{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--tx3);flex-wrap:wrap}
+.rngbox input[type=date]{font:inherit;font-size:11.5px;line-height:1;padding:4px 7px;border-radius:8px;border:1px solid rgba(126,166,226,.32);background:rgba(13,26,48,.66);color:var(--tx2);color-scheme:dark;font-variant-numeric:tabular-nums;cursor:pointer}
+.rngbox input[type=date]:hover{border-color:var(--blue2);color:var(--tx)}
+.rngbox input[type=date]:focus{outline:none;border-color:var(--blue2);box-shadow:0 0 0 2px rgba(126,166,226,.16)}
+.rngbox .sep{opacity:.45;font-size:11px}
+.rngbox .rbtn{font:inherit;font-size:11.5px;line-height:1;padding:4px 9px;border-radius:8px;border:1px solid rgba(126,166,226,.32);background:transparent;color:var(--tx3);cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.rngbox .rbtn:hover{background:rgba(74,107,154,.22);color:var(--tx)}
+.rngbox .rbtn.on{border-color:var(--blue2);color:var(--tx);background:rgba(74,107,154,.22)}
+
 /* ── 表格 ── */
 .tbl{width:100%;border-collapse:collapse;font-size:12.5px}
 .tbl th{
@@ -713,15 +723,21 @@ svg{display:block;width:100%;overflow:visible}
     <!-- 切片 ② 30 天数据及预测 -->
     <div class="view" data-view="d30">
       <div class="zone">
-        <div class="zonetag"><i></i>现场 <span>近 30 天实际 + 未来 7 天预测 · 人工进线量 = 呼入 − IVR · 接听量 = 已接通量</span></div>
+        <div class="zonetag"><i></i>现场 <span>可选区间的实际 + 未来 7 天预测 · 人工进线量 = 呼入 − IVR · 接听量 = 已接通量</span></div>
         <div class="panels">
           <div class="panel wide">
             <div class="phead">
-              <h3>近 30 天人工进线量 · 现场</h3>
+              <h3>人工进线量 · 现场</h3>
               <div class="lgd">
                 <span><em style="background:#4a6b9a"></em>人工进线量</span>
                 <span><em style="background:#a0c4e6"></em>接听量</span>
                 <span><em style="background:var(--amber)"></em>预测进线量</span>
+              </div>
+              <div class="rngbox" id="tr400Rng">
+                <input type="date" id="tr400From" title="起始日期" aria-label="起始日期">
+                <span class="sep">~</span>
+                <input type="date" id="tr400To" title="结束日期" aria-label="结束日期">
+                <button class="rbtn" id="tr400Reset" type="button" title="回到最近 30 天">近 30 天</button>
               </div>
               <span class="hint" id="note400tr">人工进线量 = 呼入 − IVR</span>
             </div>
