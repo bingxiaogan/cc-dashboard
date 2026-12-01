@@ -1,11 +1,11 @@
 {
  "date": "2026-12-01",
- "collectedAtCn": "2026/12/1 10:43:30",
- "updatedTs": 1796093010603,
+ "collectedAtCn": "2026/12/1 10:56:32",
+ "updatedTs": 1796093792959,
  "sum": {
-  "total": 295,
-  "answered": 139,
-  "ivr": 140
+  "total": 412,
+  "answered": 194,
+  "ivr": 194
  },
  "slots": [
   {
@@ -49,6 +49,17 @@
    "queueAbandon": 1,
    "ringMissed": 0,
    "ans20": 44,
+   "blacklist": 0,
+   "voicemail": 0
+  },
+  {
+   "t": "2026-12-01 10:00:00",
+   "total": 117,
+   "answered": 55,
+   "ivr": 54,
+   "queueAbandon": 7,
+   "ringMissed": 1,
+   "ans20": 55,
    "blacklist": 0,
    "voicemail": 0
   }
