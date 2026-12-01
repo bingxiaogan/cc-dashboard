@@ -1812,21 +1812,100 @@ function renderHh400() {
   } else $('#ch400hhRate').innerHTML = '<div class="empty">今日接通率待采集</div>';
 }
 
-/* ── 近 30 天：实际人工进线量 + 预测人工进线量 + 每日接通率 ── */
+/* ── 人工进线量趋势：日期区间（2026-12-01 用户要求「固定近 30 天」改成自选起止）
+     · 默认 = 数据最后一天往前 30 天（与原来完全一致）
+     · 选择存 localStorage，刷新后保留；「近 30 天」按钮一键回到默认
+     · 只有区间末端就是数据最后一天时，才在后面接未来 7 天预测（否则会跳着接，误导） ── */
+const TR400_KEY = 'cc_tr400_rng';
+
+function tr400Days() {
+  return (((D.tr || {}).days) || []).slice().sort();
+}
+
+function tr400DefRange() {
+  const all = tr400Days();
+  if (!all.length) return null;
+  return { from: all[Math.max(0, all.length - 30)], to: all[all.length - 1] };
+}
+
+function tr400Range() {
+  const all = tr400Days();
+  if (!all.length) return { all, from: null, to: null, sel: [] };
+  const d0 = tr400DefRange();
+  let mem = null;
+  try { mem = JSON.parse(localStorage.getItem(TR400_KEY) || 'null'); } catch (e) { mem = null; }
+  let f = (mem && mem.from) || d0.from, t = (mem && mem.to) || d0.to;
+  if (f < all[0]) f = all[0];
+  if (t > d0.to) t = d0.to;
+  if (f > t) { const x = f; f = t; t = x; }          // 起止填反了就自动对调
+  return { all, from: f, to: t, sel: all.filter(d => d >= f && d <= t) };
+}
+
+function syncTr400Inputs(R) {
+  const fi = $('#tr400From'), ti = $('#tr400To');
+  if (!fi || !ti || !R.from) return;
+  fi.min = ti.min = R.all[0];
+  fi.max = ti.max = R.all[R.all.length - 1];
+  if (fi.value !== R.from) fi.value = R.from;
+  if (ti.value !== R.to) ti.value = R.to;
+  const d0 = tr400DefRange(), btn = $('#tr400Reset');
+  if (btn && d0) btn.classList.toggle('on', !(R.from === d0.from && R.to === d0.to));
+}
+
+function initTr400Rng() {
+  const fi = $('#tr400From'), ti = $('#tr400To'), btn = $('#tr400Reset');
+  /* 支持 ?tr400=2026-11-01:2026-11-15 直接锁定区间（方便收藏/分享某一段，也便于自测） */
+  try {
+    const m = (location.search.match(/[?&]tr400=([^&]+)/) || [])[1];
+    if (m) {
+      const p = decodeURIComponent(m).split(/[,:]/);
+      if (p.length === 2 && /^\d{4}-\d{2}-\d{2}$/.test(p[0]) && /^\d{4}-\d{2}-\d{2}$/.test(p[1]))
+        localStorage.setItem(TR400_KEY, JSON.stringify({ from: p[0], to: p[1] }));
+    }
+  } catch (e) { }
+  if (!fi || !ti || fi.dataset.bound) return;
+  fi.dataset.bound = '1';
+  const onPick = () => {
+    let f = fi.value, t = ti.value;
+    if (!f || !t) return;
+    if (f > t) { const x = f; f = t; t = x; fi.value = f; ti.value = t; }
+    try { localStorage.setItem(TR400_KEY, JSON.stringify({ from: f, to: t })); } catch (e) { }
+    renderTr400();
+  };
+  fi.addEventListener('change', onPick);
+  ti.addEventListener('change', onPick);
+  if (btn) btn.addEventListener('click', () => {
+    const d0 = tr400DefRange();
+    if (!d0) return;
+    try { localStorage.removeItem(TR400_KEY); } catch (e) { }
+    fi.value = d0.from; ti.value = d0.to;
+    renderTr400();
+  });
+}
+
+/* ── 人工进线量趋势：实际人工进线量 + 预测人工进线量 + 每日接通率 ── */
 function renderTr400() {
   const tr = D.tr || {}, c400 = tr.call400 || {}, a400 = tr.ans400 || {};
-  const last30 = (tr.days || []).slice(-30);
-  if (!last30.length) {
+  initTr400Rng();
+  const R = tr400Range();
+  syncTr400Inputs(R);
+  const sel = R.sel, lastAvail = R.all.length ? R.all[R.all.length - 1] : null;
+  if (!sel.length) {
     $('#ch400tr').innerHTML = '<div class="empty">趋势数据未生成</div>';
     $('#ch400trRate').innerHTML = ''; return;
   }
-  const today = todayCn(), lastD = last30[last30.length - 1];
-  const future = (((D.plan && D.plan.days) || []).filter(d => d.date > lastD).slice(0, 7)).map(d => d.date);
-  const labels = last30.concat(future);
+  const today = todayCn(), lastD = sel[sel.length - 1];
+  /* 未来 7 天只在「区间选到今天/最新一天」时接在后面；选历史区间就纯历史 */
+  const future = lastD >= lastAvail
+    ? (((D.plan && D.plan.days) || []).filter(d => d.date > lastD).slice(0, 7)).map(d => d.date)
+    : [];
+  const labels = sel.concat(future);
+  const many = labels.length > 45;      // 段数多时不再每根柱标数值，否则糊成一片
   const planTurn = {}; ((D.plan && D.plan.days) || []).forEach(d => planTurn[d.date] = d.turn);
   const km = (D.drate && D.drate.k_meta) || null;
   if ($('#note400tr')) {
-    $('#note400tr').textContent = '人工进线量 = 呼入 − IVR · 接听量 = 已接通'
+    $('#note400tr').textContent = sel.length + ' 天 · 人工进线量 = 呼入 − IVR · 接听量 = 已接通'
+      + (future.length ? ' · 末段接未来 ' + future.length + ' 天预测' : '')
       + (D.k && D.k !== 1 ? ` · 预测已按 7x24cc 实测校正 ×${D.k.toFixed(3)}` +
         (km ? `（近两周 ${km.n} 个完整采集日，平均偏差 ${km.mape_before}% → ${km.mape_after}%）` : '') : '');
   }
@@ -1844,7 +1923,7 @@ function renderTr400() {
       { data: ans, overlay: true, width: 1, color: '#a0c4e6', showVals: false, tipFmt: v => n0(v) + ' 通（接听量）' }
     ],
     lines: [{ name: '预测', data: fc, color: '#fbbf24', dash: '5 4', sameScale: true, tipFmt: v => n0(v) + ' 通' }],
-    showVals: true, valFmt: v => n0(v)
+    showVals: !many, valFmt: v => n0(v)
   });
 
   const dr = (D.drate && D.drate.rate) || {};
@@ -1853,7 +1932,7 @@ function renderTr400() {
     const rLast = rate.filter(v => v != null).pop();
     drawLine($('#ch400trRate'), {
       labels: labels.map(d => d.slice(5)), h: 158, yFmt: v => Math.round(v) + '%', tipFmt: v => (+v).toFixed(1) + '%',
-      showVals: true, valFmt: v => n0(v) + '%',
+      showVals: !many, valFmt: v => n0(v) + '%',
       series: [{ name: '接通率', data: rate, color: '#22d3ee', areaFill: 'rgba(34,211,238,.10)', label: n0(rLast) + '%' }]
     });
   } else $('#ch400trRate').innerHTML = '<div class="empty">暂无每日接通率</div>';
