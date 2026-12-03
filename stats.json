@@ -1,17 +1,17 @@
 {
- "ts": 1796256336247,
- "collectedAtCn": "2026/12/3 08:05:36",
+ "ts": 1796256629622,
+ "collectedAtCn": "2026/12/3 08:10:29",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "6",
+  "坐席空闲数": "5",
   "坐席忙碌数": "0 (0)",
-  "接通率": "2.53%",
+  "接通率": "7.95%",
   "满意率": "100.00%",
-  "呼入总数": "79",
+  "呼入总数": "88",
   "当前呼入数": "2",
   "外呼总数": "0",
   "当前外呼数": "0",
-  "呼入平均通话时长": "00:02:32",
+  "呼入平均通话时长": "00:01:37",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -22,12 +22,12 @@
    "members": "孟佳欢,刘菲,周贝儿,黄天琦",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 0,
+   "todayAnswered": 3,
    "missed": 0,
-   "rate": 0,
-   "total": 0,
+   "rate": 100,
+   "total": 3,
    "current": 0,
-   "avgDuration": "00:00:00",
+   "avgDuration": "00:01:36",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -118,12 +118,12 @@
    "members": "孟佳欢,刘菲,周贝儿,黄天琦",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 1,
+   "todayAnswered": 2,
    "missed": 0,
    "rate": 100,
-   "total": 1,
+   "total": 2,
    "current": 0,
-   "avgDuration": "00:01:49",
+   "avgDuration": "00:01:38",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -166,12 +166,12 @@
    "members": "孟佳欢,刘菲,周贝儿,黄天琦",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 1,
+   "todayAnswered": 2,
    "missed": 0,
-   "rate": 100,
-   "total": 1,
-   "current": 0,
-   "avgDuration": "00:03:17",
+   "rate": 50,
+   "total": 2,
+   "current": 1,
+   "avgDuration": "00:01:39",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -274,10 +274,10 @@
  ],
  "skillSummary": {
   "idleSeats": 32,
-  "answered": 2,
+  "answered": 7,
   "missed": 0,
   "rate": 100,
-  "total": 2,
+  "total": 7,
   "queue": 0,
   "signIn": 4
  },
@@ -464,11 +464,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 35,
-   "ivr": 33,
+   "callIn": 39,
+   "ivr": 32,
    "ringMissed": 0,
    "queueAbandon": 0,
-   "answered": 2,
+   "answered": 7,
    "other": 0,
    "transferred": 0
   },
@@ -694,8 +694,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 2,
-   "ivr": 2,
+   "callIn": 4,
+   "ivr": 4,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -744,8 +744,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1113,11 +1113,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 35,
-    "ivr": 33,
+    "callIn": 39,
+    "ivr": 32,
     "ringMissed": 0,
     "queueAbandon": 0,
-    "answered": 2,
+    "answered": 7,
     "other": 0,
     "transferred": 0
    },
@@ -1132,10 +1132,21 @@
     "transferred": 0
    }
   ],
-  "total": 36,
-  "answered": 2,
-  "ivr": 34,
+  "total": 40,
+  "answered": 7,
+  "ivr": 33,
   "connectRate": 100
+ },
+ "callRtWork": {
+  "from": "08:01",
+  "at": "2026/12/3 08:10:29",
+  "total": 7,
+  "ivr": 2,
+  "answered": 5,
+  "turn": 5,
+  "rate": 100,
+  "totalAllDay": 40,
+  "answeredAllDay": 7
  },
  "online": {
   "groups": [
@@ -1407,9 +1418,9 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 3,
-    "assigned": 3,
-    "current": 3,
+    "sessions": 5,
+    "assigned": 5,
+    "current": 5,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(陈可,张慧敏)",
@@ -1463,14 +1474,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 6,
-    "assigned": 1,
-    "current": 1,
+    "sessions": 8,
+    "assigned": 3,
+    "current": 3,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(陈可,张慧敏)",
     "done": 0,
-    "answerRate": 16.67,
+    "answerRate": 37.5,
     "abandon": 5,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1785,14 +1796,14 @@
    },
    {
     "name": "官网严选寄卖售前咨询",
-    "sessions": 0,
-    "assigned": 0,
-    "current": 0,
+    "sessions": 1,
+    "assigned": 1,
+    "current": 1,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(陈可,张慧敏)",
     "done": 0,
-    "answerRate": 0,
+    "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1911,14 +1922,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 0,
-    "assigned": 0,
-    "current": 0,
+    "sessions": 1,
+    "assigned": 1,
+    "current": 1,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(陈可,张慧敏)",
     "done": 0,
-    "answerRate": 0,
+    "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2533,24 +2544,6 @@
   "rate400": 81.1
  },
  "history": [
-  {
-   "ts": 1796167583943,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1796167790713,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796168189786,
    "skillRate400": null,
@@ -7029,6 +7022,24 @@
    "skillRate400": 100,
    "skillQueue400": 0,
    "callIn400": 2,
+   "signIn400": 4,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796256509440,
+   "skillRate400": 100,
+   "skillQueue400": 0,
+   "callIn400": 6,
+   "signIn400": 4,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796256629622,
+   "skillRate400": 100,
+   "skillQueue400": 0,
+   "callIn400": 7,
    "signIn400": 4,
    "onlineSessions": 0,
    "onlineSeat": 0
