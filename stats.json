@@ -1,14 +1,14 @@
 {
- "ts": 1796303361845,
- "collectedAtCn": "2026/12/3 21:09:21",
+ "ts": 1796303481297,
+ "collectedAtCn": "2026/12/3 21:11:21",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "22.07%",
   "满意率": "99.87%",
-  "呼入总数": "9853",
-  "当前呼入数": "1",
+  "呼入总数": "9867",
+  "当前呼入数": "2",
   "外呼总数": "4039",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:44",
@@ -1140,7 +1140,7 @@
   "to": "20:00",
   "allDay": 85,
   "at": 1796302863779,
-  "agedMin": 9,
+  "agedMin": 12,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1207,7 +1207,7 @@
     "name": "官网严选瑕疵挽单",
     "sessions": 31,
     "assigned": 31,
-    "current": 5,
+    "current": 4,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(小欣)",
@@ -1270,7 +1270,7 @@
     "done": 0,
     "answerRate": 0,
     "abandon": 0,
-    "voicemail": 0,
+    "voicemail": 1,
     "satisfactionRate": 0
    },
    {
@@ -1284,7 +1284,7 @@
     "done": 5,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 0,
+    "voicemail": 1,
     "satisfactionRate": 0
    },
    {
@@ -1415,14 +1415,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 236,
-    "assigned": 231,
+    "sessions": 237,
+    "assigned": 232,
     "current": 16,
     "max": 140,
     "queue": 0,
     "onlineSeats": "4(刘梓爱,王鹏,黄益群,张馨月)",
-    "done": 215,
-    "answerRate": 97.88,
+    "done": 216,
+    "answerRate": 97.89,
     "abandon": 5,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1471,14 +1471,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1294,
-    "assigned": 1262,
-    "current": 91,
+    "sessions": 1299,
+    "assigned": 1267,
+    "current": 94,
     "max": 140,
-    "queue": 0,
+    "queue": 1,
     "onlineSeats": "4(刘梓爱,王鹏,黄益群,张馨月)",
-    "done": 1107,
-    "answerRate": 97.53,
+    "done": 1109,
+    "answerRate": 97.54,
     "abandon": 32,
     "voicemail": 0,
     "satisfactionRate": 6.67
@@ -1919,14 +1919,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 514,
-    "assigned": 498,
+    "sessions": 516,
+    "assigned": 500,
     "current": 29,
     "max": 140,
     "queue": 0,
     "onlineSeats": "4(刘梓爱,王鹏,黄益群,张馨月)",
-    "done": 458,
-    "answerRate": 96.89,
+    "done": 460,
+    "answerRate": 96.9,
     "abandon": 16,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2519,37 +2519,28 @@
   "date": "2026-12-03",
   "p400": 8,
   "pOn": 2,
-  "cap400": 1039,
+  "cap400": 1040,
   "capOn": 1710,
   "capOnDay": 1710,
   "onHoursDay": 57,
-  "in400": 1205,
+  "in400": 1207,
   "inOn": 794,
-  "load400": 116,
+  "load400": 116.1,
   "loadOn": 46.4,
-  "rate400": 85.1
+  "rate400": 85
  },
  "capacity_week": {
   "wDays": 5,
   "wIn400": 6655,
-  "wAns400": 5398,
+  "wAns400": 5399,
   "wInOn": 4340,
-  "wExp400": 5979,
+  "wExp400": 5980,
   "wExpOn": 7350,
   "load400": 111.3,
   "loadOn": 59,
   "rate400": 81.1
  },
  "history": [
-  {
-   "ts": 1796216349931,
-   "skillRate400": 87.46,
-   "skillQueue400": 0,
-   "callIn400": 1340,
-   "signIn400": 6,
-   "onlineSessions": 795,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796216469945,
    "skillRate400": 87.46,
@@ -7034,6 +7025,15 @@
   },
   {
    "ts": 1796303361845,
+   "skillRate400": 85,
+   "skillQueue400": 0,
+   "callIn400": 1207,
+   "signIn400": 1,
+   "onlineSessions": 794,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796303481297,
    "skillRate400": 85,
    "skillQueue400": 0,
    "callIn400": 1207,
