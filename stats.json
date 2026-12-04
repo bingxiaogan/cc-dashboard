@@ -1,14 +1,14 @@
 {
- "ts": 1796426817312,
- "collectedAtCn": "2026/12/5 07:26:57",
+ "ts": 1796427022927,
+ "collectedAtCn": "2026/12/5 07:30:22",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "0%",
-  "呼入总数": "25",
-  "当前呼入数": "0",
+  "呼入总数": "29",
+  "当前呼入数": "1",
   "外呼总数": "0",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:00:00",
@@ -207,8 +207,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 11,
-   "ivr": 11,
+   "callIn": 12,
+   "ivr": 12,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -851,8 +851,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 11,
-    "ivr": 11,
+    "callIn": 12,
+    "ivr": 12,
     "ringMissed": 0,
     "queueAbandon": 0,
     "answered": 0,
@@ -870,9 +870,9 @@
     "transferred": 0
    }
   ],
-  "total": 11,
+  "total": 12,
   "answered": 0,
-  "ivr": 11,
+  "ivr": 12,
   "connectRate": 100
  },
  "online": {
@@ -2272,15 +2272,6 @@
   "rate400": 80.6
  },
  "history": [
-  {
-   "ts": 1796345225731,
-   "skillRate400": 69.39,
-   "skillQueue400": 0,
-   "callIn400": 49,
-   "signIn400": 7,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796345345158,
    "skillRate400": 70.59,
@@ -6765,6 +6756,15 @@
   },
   {
    "ts": 1796426817312,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796427022927,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
