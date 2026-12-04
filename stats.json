@@ -1,14 +1,14 @@
 {
- "ts": 1796392073014,
- "collectedAtCn": "2026/12/4 21:47:53",
+ "ts": 1796392279364,
+ "collectedAtCn": "2026/12/4 21:51:19",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "21.37%",
   "满意率": "100.00%",
-  "呼入总数": "11045",
-  "当前呼入数": "0",
+  "呼入总数": "11050",
+  "当前呼入数": "1",
   "外呼总数": "3675",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:53",
@@ -1140,7 +1140,7 @@
   "to": "20:30",
   "allDay": 79.83,
   "at": 1796391983003,
-  "agedMin": 3,
+  "agedMin": 7,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1205,9 +1205,9 @@
    },
    {
     "name": "官网严选瑕疵挽单",
-    "sessions": 42,
-    "assigned": 42,
-    "current": 1,
+    "sessions": 43,
+    "assigned": 43,
+    "current": 2,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(佩佩)",
@@ -1415,14 +1415,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 312,
-    "assigned": 279,
+    "sessions": 313,
+    "assigned": 280,
     "current": 23,
     "max": 105,
-    "queue": 4,
+    "queue": 3,
     "onlineSeats": "3(刘亚森,刘梓爱,沈东升)",
-    "done": 255,
-    "answerRate": 89.42,
+    "done": 256,
+    "answerRate": 89.46,
     "abandon": 33,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1471,14 +1471,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1415,
-    "assigned": 1281,
-    "current": 79,
+    "sessions": 1417,
+    "assigned": 1283,
+    "current": 76,
     "max": 105,
     "queue": 24,
     "onlineSeats": "3(刘亚森,刘梓爱,沈东升)",
-    "done": 1121,
-    "answerRate": 90.53,
+    "done": 1125,
+    "answerRate": 90.54,
     "abandon": 134,
     "voicemail": 0,
     "satisfactionRate": 5.56
@@ -1921,11 +1921,11 @@
     "name": "官网严选自营售前咨询",
     "sessions": 552,
     "assigned": 514,
-    "current": 45,
+    "current": 43,
     "max": 105,
-    "queue": 0,
+    "queue": 1,
     "onlineSeats": "3(刘亚森,刘梓爱,沈东升)",
-    "done": 460,
+    "done": 462,
     "answerRate": 93.12,
     "abandon": 38,
     "voicemail": 0,
@@ -2491,7 +2491,8 @@
    "邵燕萍",
    "赵晓晓",
    "刘菲",
-   "徐叶晨"
+   "徐叶晨",
+   "郑好"
   ],
   "dutyOnline": [
    "曹张祺",
@@ -2507,7 +2508,8 @@
    "邵燕萍",
    "赵晓晓",
    "刘菲",
-   "徐叶晨"
+   "徐叶晨",
+   "郑好"
   ],
   "onOnline": [],
   "offOnline": [
@@ -2541,15 +2543,6 @@
   "rate400": 80.6
  },
  "history": [
-  {
-   "ts": 1796312578147,
-   "skillRate400": 85,
-   "skillQueue400": 0,
-   "callIn400": 1207,
-   "signIn400": 1,
-   "onlineSessions": 794,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796312783749,
    "skillRate400": 85,
@@ -7034,6 +7027,15 @@
   },
   {
    "ts": 1796392073014,
+   "skillRate400": 79.83,
+   "skillQueue400": 0,
+   "callIn400": 1378,
+   "signIn400": 1,
+   "onlineSessions": 753,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796392279364,
    "skillRate400": 79.83,
    "skillQueue400": 0,
    "callIn400": 1378,
