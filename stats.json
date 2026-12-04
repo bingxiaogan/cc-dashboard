@@ -1,17 +1,17 @@
 {
- "ts": 1796344036932,
- "collectedAtCn": "2026/12/4 08:27:16",
+ "ts": 1796344156727,
+ "collectedAtCn": "2026/12/4 08:29:16",
  "overview": {
-  "总排队数": "1",
-  "坐席空闲数": "7",
+  "总排队数": "0",
+  "坐席空闲数": "6",
   "坐席忙碌数": "0 (0)",
-  "接通率": "14.58%",
+  "接通率": "14.97%",
   "满意率": "100.00%",
-  "呼入总数": "144",
+  "呼入总数": "147",
   "当前呼入数": "7",
-  "外呼总数": "10",
-  "当前外呼数": "0",
-  "呼入平均通话时长": "00:02:19",
+  "外呼总数": "12",
+  "当前外呼数": "1",
+  "呼入平均通话时长": "00:02:16",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -261,24 +261,24 @@
    "signIn": 4,
    "members": "孟佳欢,刘菲,周贝儿,黄天琦",
    "ring": 0,
-   "queue": 1,
-   "todayAnswered": 4,
-   "missed": 2,
-   "rate": 42.86,
-   "total": 7,
-   "current": 2,
-   "avgDuration": "00:02:53",
+   "queue": 0,
+   "todayAnswered": 5,
+   "missed": 4,
+   "rate": 55.56,
+   "total": 9,
+   "current": 1,
+   "avgDuration": "00:02:33",
    "transferIn": 0,
    "transferOut": 0
   }
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 21,
-  "missed": 5,
-  "rate": 77.78,
-  "total": 27,
-  "queue": 1,
+  "answered": 22,
+  "missed": 7,
+  "rate": 75.86,
+  "total": 29,
+  "queue": 0,
   "signIn": 4
  },
  "services": [
@@ -464,11 +464,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 78,
+   "callIn": 81,
    "ivr": 54,
    "ringMissed": 0,
-   "queueAbandon": 4,
-   "answered": 20,
+   "queueAbandon": 6,
+   "answered": 21,
    "other": 0,
    "transferred": 0
   },
@@ -1113,11 +1113,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 78,
+    "callIn": 81,
     "ivr": 54,
     "ringMissed": 0,
-    "queueAbandon": 4,
-    "answered": 20,
+    "queueAbandon": 6,
+    "answered": 21,
     "other": 0,
     "transferred": 0
    },
@@ -1132,21 +1132,21 @@
     "transferred": 0
    }
   ],
-  "total": 78,
-  "answered": 20,
+  "total": 81,
+  "answered": 21,
   "ivr": 54,
-  "connectRate": 94.87
+  "connectRate": 92.59
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/4 08:27:16",
-  "total": 42,
+  "at": "2026/12/4 08:29:16",
+  "total": 45,
   "ivr": 18,
-  "answered": 20,
-  "turn": 24,
-  "rate": 83.33,
-  "totalAllDay": 78,
-  "answeredAllDay": 20
+  "answered": 21,
+  "turn": 27,
+  "rate": 77.78,
+  "totalAllDay": 81,
+  "answeredAllDay": 21
  },
  "online": {
   "groups": [
@@ -1474,14 +1474,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 26,
-    "assigned": 16,
-    "current": 16,
+    "sessions": 30,
+    "assigned": 20,
+    "current": 20,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(张慧敏,周鑫)",
     "done": 0,
-    "answerRate": 61.54,
+    "answerRate": 66.67,
     "abandon": 10,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2544,15 +2544,6 @@
   "rate400": 81.1
  },
  "history": [
-  {
-   "ts": 1796256749257,
-   "skillRate400": 100,
-   "skillQueue400": 0,
-   "callIn400": 7,
-   "signIn400": 4,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796256959104,
    "skillRate400": 100,
@@ -7040,6 +7031,15 @@
    "skillRate400": 77.78,
    "skillQueue400": 1,
    "callIn400": 27,
+   "signIn400": 4,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796344156727,
+   "skillRate400": 75.86,
+   "skillQueue400": 0,
+   "callIn400": 29,
    "signIn400": 4,
    "onlineSessions": 0,
    "onlineSeat": 0
