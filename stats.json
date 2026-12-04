@@ -1,16 +1,16 @@
 {
- "ts": 1796390098341,
- "collectedAtCn": "2026/12/4 21:14:58",
+ "ts": 1796390304685,
+ "collectedAtCn": "2026/12/4 21:18:24",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "21.37%",
   "满意率": "100.00%",
-  "呼入总数": "10921",
-  "当前呼入数": "0",
+  "呼入总数": "10936",
+  "当前呼入数": "2",
   "外呼总数": "3675",
-  "当前外呼数": "31",
+  "当前外呼数": "0",
   "呼入平均通话时长": "00:02:53",
   "AI通话数": "0 (3)"
  },
@@ -1140,7 +1140,7 @@
   "to": "20:00",
   "allDay": 79.83,
   "at": 1796389531113,
-  "agedMin": 11,
+  "agedMin": 14,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1312,7 +1312,7 @@
     "done": 41,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 2,
+    "voicemail": 3,
     "satisfactionRate": 100
    },
    {
@@ -1415,14 +1415,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 289,
-    "assigned": 260,
-    "current": 16,
+    "sessions": 290,
+    "assigned": 261,
+    "current": 15,
     "max": 105,
-    "queue": 17,
+    "queue": 19,
     "onlineSeats": "3(黄益群,刘亚森,刘梓爱)",
-    "done": 243,
-    "answerRate": 89.97,
+    "done": 245,
+    "answerRate": 90,
     "abandon": 29,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1471,14 +1471,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1367,
-    "assigned": 1237,
-    "current": 88,
+    "sessions": 1374,
+    "assigned": 1244,
+    "current": 92,
     "max": 105,
-    "queue": 32,
+    "queue": 27,
     "onlineSeats": "3(黄益群,刘亚森,刘梓爱)",
-    "done": 1075,
-    "answerRate": 90.49,
+    "done": 1078,
+    "answerRate": 90.54,
     "abandon": 130,
     "voicemail": 0,
     "satisfactionRate": 5.88
@@ -1793,14 +1793,14 @@
    },
    {
     "name": "官网严选寄卖售前咨询",
-    "sessions": 53,
-    "assigned": 51,
-    "current": 4,
+    "sessions": 54,
+    "assigned": 52,
+    "current": 5,
     "max": 105,
     "queue": 0,
     "onlineSeats": "3(黄益群,刘亚森,刘梓爱)",
     "done": 47,
-    "answerRate": 96.23,
+    "answerRate": 96.3,
     "abandon": 2,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1921,11 +1921,11 @@
     "name": "官网严选自营售前咨询",
     "sessions": 534,
     "assigned": 496,
-    "current": 41,
+    "current": 40,
     "max": 105,
     "queue": 2,
     "onlineSeats": "3(黄益群,刘亚森,刘梓爱)",
-    "done": 448,
+    "done": 449,
     "answerRate": 92.88,
     "abandon": 38,
     "voicemail": 0,
@@ -2541,15 +2541,6 @@
   "rate400": 80.6
  },
  "history": [
-  {
-   "ts": 1796310633299,
-   "skillRate400": 85,
-   "skillQueue400": 0,
-   "callIn400": 1207,
-   "signIn400": 1,
-   "onlineSessions": 794,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796310839059,
    "skillRate400": 85,
@@ -7034,6 +7025,15 @@
   },
   {
    "ts": 1796390098341,
+   "skillRate400": 79.83,
+   "skillQueue400": 0,
+   "callIn400": 1378,
+   "signIn400": 1,
+   "onlineSessions": 753,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796390304685,
    "skillRate400": 79.83,
    "skillQueue400": 0,
    "callIn400": 1378,
