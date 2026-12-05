@@ -1,15 +1,15 @@
 {
- "ts": 1796485514039,
- "collectedAtCn": "2026/12/5 23:45:14",
+ "ts": 1796485717765,
+ "collectedAtCn": "2026/12/5 23:48:37",
  "overview": {
-  "总排队数": "技能组",
-  "坐席空闲数": "0",
+  "总排队数": "0",
+  "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "21.18%",
   "满意率": "100.00%",
-  "呼入总数": "11960",
-  "当前呼入数": "呼入平均通话时长",
-  "外呼总数": "外呼成功数",
+  "呼入总数": "11961",
+  "当前呼入数": "0",
+  "外呼总数": "3785",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:34",
   "AI通话数": "0 (3)"
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 81.59,
   "at": 1796485424018,
-  "agedMin": 3,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1435,7 +1435,7 @@
     "assigned": 267,
     "current": 12,
     "max": 0,
-    "queue": 5,
+    "queue": 4,
     "onlineSeats": "0",
     "done": 255,
     "answerRate": 86.97,
@@ -1489,11 +1489,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1499,
     "assigned": 1416,
-    "current": 25,
+    "current": 19,
     "max": 0,
-    "queue": 20,
+    "queue": 21,
     "onlineSeats": "0",
-    "done": 1328,
+    "done": 1334,
     "answerRate": 94.46,
     "abandon": 83,
     "voicemail": 0,
@@ -1944,7 +1944,7 @@
     "done": 552,
     "answerRate": 96.94,
     "abandon": 18,
-    "voicemail": 2,
+    "voicemail": 3,
     "satisfactionRate": 0
    },
    {
@@ -2559,15 +2559,6 @@
   "rate400": 80.5
  },
  "history": [
-  {
-   "ts": 1796409610690,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796409816577,
    "skillRate400": null,
@@ -7052,6 +7043,15 @@
   },
   {
    "ts": 1796485514039,
+   "skillRate400": 81.59,
+   "skillQueue400": 0,
+   "callIn400": 1222,
+   "signIn400": 1,
+   "onlineSessions": 748,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796485717765,
    "skillRate400": 81.59,
    "skillQueue400": 0,
    "callIn400": 1222,
