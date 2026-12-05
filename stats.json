@@ -1,16 +1,16 @@
 {
- "ts": 1796478366970,
- "collectedAtCn": "2026/12/5 21:46:06",
+ "ts": 1796478573311,
+ "collectedAtCn": "2026/12/5 21:49:33",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "2",
+  "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "21.18%",
   "满意率": "100.00%",
-  "呼入总数": "11853",
-  "当前呼入数": "2",
-  "外呼总数": "3784",
-  "当前外呼数": "0",
+  "呼入总数": "11858",
+  "当前呼入数": "0",
+  "外呼总数": "3785",
+  "当前外呼数": "1",
   "呼入平均通话时长": "00:02:34",
   "AI通话数": "0 (3)"
  },
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 81.59,
   "at": 1796477625808,
-  "agedMin": 14,
+  "agedMin": 17,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1221,9 +1221,9 @@
    },
    {
     "name": "官网严选瑕疵挽单",
-    "sessions": 63,
-    "assigned": 63,
-    "current": 11,
+    "sessions": 64,
+    "assigned": 64,
+    "current": 12,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(佩佩)",
@@ -1431,15 +1431,15 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 266,
-    "assigned": 246,
-    "current": 9,
+    "sessions": 270,
+    "assigned": 249,
+    "current": 11,
     "max": 105,
-    "queue": 15,
+    "queue": 14,
     "onlineSeats": "3(沈东升,刘亚森,黄益群)",
-    "done": 237,
-    "answerRate": 92.48,
-    "abandon": 20,
+    "done": 238,
+    "answerRate": 92.22,
+    "abandon": 21,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -1487,15 +1487,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1404,
-    "assigned": 1328,
+    "sessions": 1413,
+    "assigned": 1336,
     "current": 76,
     "max": 105,
-    "queue": 18,
+    "queue": 15,
     "onlineSeats": "3(沈东升,刘亚森,黄益群)",
-    "done": 1192,
-    "answerRate": 94.59,
-    "abandon": 76,
+    "done": 1200,
+    "answerRate": 94.55,
+    "abandon": 77,
     "voicemail": 0,
     "satisfactionRate": 5.26
    },
@@ -1935,13 +1935,13 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 538,
-    "assigned": 527,
-    "current": 21,
+    "sessions": 540,
+    "assigned": 529,
+    "current": 22,
     "max": 105,
     "queue": 2,
     "onlineSeats": "3(沈东升,刘亚森,黄益群)",
-    "done": 498,
+    "done": 499,
     "answerRate": 97.96,
     "abandon": 11,
     "voicemail": 0,
@@ -2508,7 +2508,6 @@
    "邵燕萍",
    "彭静",
    "程露芹",
-   "王婧",
    "许玉娟"
   ],
   "dutyOnline": [
@@ -2526,7 +2525,6 @@
    "邵燕萍",
    "彭静",
    "程露芹",
-   "王婧",
    "许玉娟"
   ],
   "onOnline": [],
@@ -2561,15 +2559,6 @@
   "rate400": 80.5
  },
  "history": [
-  {
-   "ts": 1796402010874,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796402215950,
    "skillRate400": null,
@@ -7054,6 +7043,15 @@
   },
   {
    "ts": 1796478366970,
+   "skillRate400": 81.59,
+   "skillQueue400": 0,
+   "callIn400": 1222,
+   "signIn400": 1,
+   "onlineSessions": 748,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796478573311,
    "skillRate400": 81.59,
    "skillQueue400": 0,
    "callIn400": 1222,
