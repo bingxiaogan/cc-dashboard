@@ -1,14 +1,14 @@
 {
- "ts": 1796476825944,
- "collectedAtCn": "2026/12/5 21:20:25",
+ "ts": 1796477061961,
+ "collectedAtCn": "2026/12/5 21:24:21",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "21.18%",
   "满意率": "100.00%",
-  "呼入总数": "11771",
-  "当前呼入数": "0",
+  "呼入总数": "11785",
+  "当前呼入数": "3",
   "外呼总数": "3784",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:34",
@@ -1156,7 +1156,7 @@
   "to": "20:00",
   "allDay": 81.59,
   "at": 1796476322178,
-  "agedMin": 10,
+  "agedMin": 14,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1431,14 +1431,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 258,
-    "assigned": 239,
-    "current": 6,
+    "sessions": 259,
+    "assigned": 240,
+    "current": 7,
     "max": 70,
-    "queue": 17,
+    "queue": 16,
     "onlineSeats": "2(沈东升,刘亚森)",
     "done": 233,
-    "answerRate": 92.64,
+    "answerRate": 92.66,
     "abandon": 19,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1487,17 +1487,17 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1351,
-    "assigned": 1278,
-    "current": 57,
+    "sessions": 1357,
+    "assigned": 1283,
+    "current": 59,
     "max": 70,
-    "queue": 41,
+    "queue": 37,
     "onlineSeats": "2(沈东升,刘亚森)",
-    "done": 1165,
-    "answerRate": 94.6,
-    "abandon": 73,
+    "done": 1167,
+    "answerRate": 94.55,
+    "abandon": 74,
     "voicemail": 0,
-    "satisfactionRate": 5.56
+    "satisfactionRate": 5.26
    },
    {
     "name": "寄卖商服理赔",
@@ -1678,7 +1678,7 @@
     "done": 16,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 0,
+    "voicemail": 1,
     "satisfactionRate": 0
    },
    {
@@ -1809,14 +1809,14 @@
    },
    {
     "name": "官网严选寄卖售前咨询",
-    "sessions": 50,
-    "assigned": 48,
-    "current": 5,
+    "sessions": 51,
+    "assigned": 49,
+    "current": 4,
     "max": 70,
-    "queue": 1,
+    "queue": 0,
     "onlineSeats": "2(沈东升,刘亚森)",
-    "done": 43,
-    "answerRate": 96,
+    "done": 45,
+    "answerRate": 96.08,
     "abandon": 2,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1935,15 +1935,15 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 524,
-    "assigned": 515,
-    "current": 27,
+    "sessions": 527,
+    "assigned": 517,
+    "current": 25,
     "max": 70,
     "queue": 3,
     "onlineSeats": "2(沈东升,刘亚森)",
-    "done": 480,
-    "answerRate": 98.28,
-    "abandon": 9,
+    "done": 484,
+    "answerRate": 98.1,
+    "abandon": 10,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2561,15 +2561,6 @@
   "rate400": 80.5
  },
  "history": [
-  {
-   "ts": 1796400324689,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796400602493,
    "skillRate400": null,
@@ -7054,6 +7045,15 @@
   },
   {
    "ts": 1796476825944,
+   "skillRate400": 81.59,
+   "skillQueue400": 0,
+   "callIn400": 1222,
+   "signIn400": 1,
+   "onlineSessions": 748,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796477061961,
    "skillRate400": 81.59,
    "skillQueue400": 0,
    "callIn400": 1222,
