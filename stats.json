@@ -1,18 +1,18 @@
 {
- "ts": 1796514991629,
- "collectedAtCn": "2026/12/6 07:56:31",
+ "ts": 1796515297105,
+ "collectedAtCn": "2026/12/6 08:01:37",
  "overview": {
   "总排队数": "技能组",
   "坐席空闲数": "0",
   "坐席忙碌数": "0 (0)",
   "接通率": "呼入总数",
   "满意率": "0%",
-  "呼入总数": "56",
+  "呼入总数": "0",
   "当前呼入数": "呼入平均通话时长",
   "外呼总数": "外呼成功数",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:00:00",
-  "AI通话数": "0 (3)"
+  "AI通话数": "0 (0)"
  },
  "skillGroups": [],
  "skillSummary": {
@@ -26,19 +26,9 @@
  },
  "services": [
   {
-   "service": "4001581707(4001581707)",
-   "callIn": 24,
-   "ivr": 24,
-   "ringMissed": 0,
-   "queueAbandon": 0,
-   "answered": 0,
-   "other": 0,
-   "transferred": 0
-  },
-  {
    "service": "合计",
-   "callIn": 24,
-   "ivr": 24,
+   "callIn": 0,
+   "ivr": 0,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -48,22 +38,11 @@
  ],
  "signInAgents400": [],
  "keyServices": {
-  "list": [
-   {
-    "service": "4001581707(4001581707)",
-    "callIn": 24,
-    "ivr": 24,
-    "ringMissed": 0,
-    "queueAbandon": 0,
-    "answered": 0,
-    "other": 0,
-    "transferred": 0
-   }
-  ],
-  "total": 24,
+  "list": [],
+  "total": 0,
   "answered": 0,
-  "ivr": 24,
-  "connectRate": 100
+  "ivr": 0,
+  "connectRate": null
  },
  "online": {
   "groups": [
@@ -338,9 +317,9 @@
     "sessions": 4,
     "assigned": 0,
     "current": 0,
-    "max": 0,
+    "max": 70,
     "queue": 0,
-    "onlineSeats": "0",
+    "onlineSeats": "2(周鑫,张馨月)",
     "done": 0,
     "answerRate": 0,
     "abandon": 4,
@@ -391,14 +370,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 18,
-    "assigned": 0,
-    "current": 0,
-    "max": 0,
+    "sessions": 21,
+    "assigned": 3,
+    "current": 3,
+    "max": 70,
     "queue": 0,
-    "onlineSeats": "0",
+    "onlineSeats": "2(周鑫,张馨月)",
     "done": 0,
-    "answerRate": 0,
+    "answerRate": 14.29,
     "abandon": 18,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -674,9 +653,9 @@
     "sessions": 0,
     "assigned": 0,
     "current": 0,
-    "max": 0,
+    "max": 70,
     "queue": 0,
-    "onlineSeats": "0",
+    "onlineSeats": "2(周鑫,张馨月)",
     "done": 0,
     "answerRate": 0,
     "abandon": 0,
@@ -716,9 +695,9 @@
     "sessions": 5,
     "assigned": 0,
     "current": 0,
-    "max": 0,
+    "max": 70,
     "queue": 0,
-    "onlineSeats": "0",
+    "onlineSeats": "2(周鑫,张馨月)",
     "done": 0,
     "answerRate": 0,
     "abandon": 5,
@@ -825,14 +804,14 @@
    },
    {
     "name": "官网严选-夜间留言",
-    "sessions": 0,
-    "assigned": 0,
-    "current": 0,
-    "max": 0,
+    "sessions": 2,
+    "assigned": 2,
+    "current": 2,
+    "max": 70,
     "queue": 0,
-    "onlineSeats": "0",
+    "onlineSeats": "2(周鑫,张馨月)",
     "done": 0,
-    "answerRate": 0,
+    "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -842,9 +821,9 @@
     "sessions": 11,
     "assigned": 0,
     "current": 0,
-    "max": 0,
+    "max": 70,
     "queue": 0,
-    "onlineSeats": "0",
+    "onlineSeats": "2(周鑫,张馨月)",
     "done": 0,
     "answerRate": 0,
     "abandon": 11,
@@ -1402,16 +1381,17 @@
  "onlineAgents": [],
  "satisfaction": null,
  "attendance": {
-  "today": "2026-12-05",
+  "today": "2026-12-06",
   "duty400": [
    "马艳",
    "朱静珏",
    "王雅雯",
    "胡洁",
    "王轩",
-   "邵燕萍",
+   "赵晓晓",
    "彭静",
    "程露芹",
+   "王婧",
    "许玉娟"
   ],
   "dutyOnline": [
@@ -1425,9 +1405,10 @@
    "王雅雯",
    "胡洁",
    "王轩",
-   "邵燕萍",
+   "赵晓晓",
    "彭静",
    "程露芹",
+   "王婧",
    "许玉娟"
   ],
   "onOnline": [],
@@ -1462,15 +1443,6 @@
   "rate400": 80.5
  },
  "history": [
-  {
-   "ts": 1796434564304,
-   "skillRate400": 94.44,
-   "skillQueue400": 0,
-   "callIn400": 90,
-   "signIn400": 11,
-   "onlineSessions": 29,
-   "onlineSeat": 2
-  },
   {
    "ts": 1796434766079,
    "skillRate400": 93,
@@ -5955,6 +5927,15 @@
   },
   {
    "ts": 1796514991629,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796515297105,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
