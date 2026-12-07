@@ -1,16 +1,16 @@
 {
- "ts": 1796649265329,
- "collectedAtCn": "2026/12/7 21:14:25",
+ "ts": 1796649471181,
+ "collectedAtCn": "2026/12/7 21:17:51",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "4",
   "坐席忙碌数": "0 (0)",
   "接通率": "19.40%",
   "满意率": "99.88%",
-  "呼入总数": "11314",
+  "呼入总数": "11327",
   "当前呼入数": "0",
   "外呼总数": "3963",
-  "当前外呼数": "13",
+  "当前外呼数": "0",
   "呼入平均通话时长": "00:02:39",
   "AI通话数": "0 (3)"
  },
@@ -1140,7 +1140,7 @@
   "to": "20:00",
   "allDay": 89.05,
   "at": 1796649175315,
-  "agedMin": 3,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1471,14 +1471,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1473,
-    "assigned": 1403,
-    "current": 89,
+    "sessions": 1478,
+    "assigned": 1408,
+    "current": 90,
     "max": 140,
-    "queue": 4,
+    "queue": 0,
     "onlineSeats": "4(刘亚森,刘梓爱,陈可,沈东升)",
-    "done": 1236,
-    "answerRate": 95.25,
+    "done": 1240,
+    "answerRate": 95.26,
     "abandon": 70,
     "voicemail": 0,
     "satisfactionRate": 6.25
@@ -1919,14 +1919,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 527,
-    "assigned": 497,
-    "current": 40,
+    "sessions": 531,
+    "assigned": 501,
+    "current": 41,
     "max": 140,
-    "queue": 2,
+    "queue": 3,
     "onlineSeats": "4(刘亚森,刘梓爱,陈可,沈东升)",
-    "done": 453,
-    "answerRate": 94.31,
+    "done": 456,
+    "answerRate": 94.35,
     "abandon": 30,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2543,15 +2543,6 @@
   "rate400": 87.4
  },
  "history": [
-  {
-   "ts": 1796561722126,
-   "skillRate400": 88.83,
-   "skillQueue400": 0,
-   "callIn400": 1200,
-   "signIn400": 6,
-   "onlineSessions": 813,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796561844997,
    "skillRate400": 88.86,
@@ -7036,6 +7027,15 @@
   },
   {
    "ts": 1796649265329,
+   "skillRate400": 89.05,
+   "skillQueue400": 0,
+   "callIn400": 968,
+   "signIn400": 1,
+   "onlineSessions": 774,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796649471181,
    "skillRate400": 89.05,
    "skillQueue400": 0,
    "callIn400": 968,
