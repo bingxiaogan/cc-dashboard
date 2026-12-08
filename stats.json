@@ -1,18 +1,18 @@
 {
- "ts": 1796749118290,
- "collectedAtCn": "2026/12/9 00:58:38",
+ "ts": 1796749322150,
+ "collectedAtCn": "2026/12/9 01:02:02",
  "overview": {
   "总排队数": "技能组",
   "坐席空闲数": "0",
   "坐席忙碌数": "0 (0)",
   "接通率": "呼入总数",
   "满意率": "0%",
-  "呼入总数": "0",
+  "呼入总数": "11",
   "当前呼入数": "呼入平均通话时长",
   "外呼总数": "外呼成功数",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:00:00",
-  "AI通话数": "0 (0)"
+  "AI通话数": "0 (3)"
  },
  "skillGroups": [],
  "skillSummary": {
@@ -26,9 +26,19 @@
  },
  "services": [
   {
+   "service": "82359(上门未接转接)",
+   "callIn": 1,
+   "ivr": 1,
+   "ringMissed": 0,
+   "queueAbandon": 0,
+   "answered": 0,
+   "other": 0,
+   "transferred": 0
+  },
+  {
    "service": "合计",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -818,15 +828,15 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 3,
+    "sessions": 4,
     "assigned": 0,
     "current": 0,
     "max": 0,
-    "queue": 1,
+    "queue": 0,
     "onlineSeats": "0",
     "done": 0,
     "answerRate": 0,
-    "abandon": 3,
+    "abandon": 4,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -1415,15 +1425,6 @@
   "rate400": 87.3
  },
  "history": [
-  {
-   "ts": 1796666157413,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796666362401,
    "skillRate400": null,
@@ -5908,6 +5909,15 @@
   },
   {
    "ts": 1796749118290,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796749322150,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
