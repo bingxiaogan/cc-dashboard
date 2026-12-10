@@ -1,18 +1,18 @@
 {
- "ts": 1796946180464,
- "collectedAtCn": "2026/12/11 07:43:00",
+ "ts": 1796946384188,
+ "collectedAtCn": "2026/12/11 07:46:24",
  "overview": {
   "总排队数": "技能组",
   "坐席空闲数": "0",
   "坐席忙碌数": "0 (0)",
   "接通率": "呼入总数",
   "满意率": "0%",
-  "呼入总数": "0",
+  "呼入总数": "60",
   "当前呼入数": "呼入平均通话时长",
   "外呼总数": "外呼成功数",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:00:00",
-  "AI通话数": "0 (0)"
+  "AI通话数": "0 (3)"
  },
  "skillGroups": [],
  "skillSummary": {
@@ -26,9 +26,19 @@
  },
  "services": [
   {
+   "service": "4001581707(4001581707)",
+   "callIn": 25,
+   "ivr": 25,
+   "ringMissed": 0,
+   "queueAbandon": 0,
+   "answered": 0,
+   "other": 0,
+   "transferred": 0
+  },
+  {
    "service": "合计",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 25,
+   "ivr": 25,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -38,11 +48,22 @@
  ],
  "signInAgents400": [],
  "keyServices": {
-  "list": [],
-  "total": 0,
+  "list": [
+   {
+    "service": "4001581707(4001581707)",
+    "callIn": 25,
+    "ivr": 25,
+    "ringMissed": 0,
+    "queueAbandon": 0,
+    "answered": 0,
+    "other": 0,
+    "transferred": 0
+   }
+  ],
+  "total": 25,
   "answered": 0,
-  "ivr": 0,
-  "connectRate": null
+  "ivr": 25,
+  "connectRate": 100
  },
  "online": {
   "groups": [
@@ -1415,15 +1436,6 @@
   "rate400": 86
  },
  "history": [
-  {
-   "ts": 1796863886361,
-   "skillRate400": 94.29,
-   "skillQueue400": 0,
-   "callIn400": 35,
-   "signIn400": 9,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796864006385,
    "skillRate400": 97.37,
@@ -5908,6 +5920,15 @@
   },
   {
    "ts": 1796946180464,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796946384188,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
