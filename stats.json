@@ -1,16 +1,16 @@
 {
- "ts": 1796909687614,
- "collectedAtCn": "2026/12/10 21:34:47",
+ "ts": 1796909916330,
+ "collectedAtCn": "2026/12/10 21:38:36",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.91%",
   "满意率": "100.00%",
-  "呼入总数": "12507",
-  "当前呼入数": "1",
+  "呼入总数": "12523",
+  "当前呼入数": "0",
   "外呼总数": "3775",
-  "当前外呼数": "19",
+  "当前外呼数": "23",
   "呼入平均通话时长": "00:02:43",
   "AI通话数": "0 (3)"
  },
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 87.47,
   "at": 1796908943231,
-  "agedMin": 14,
+  "agedMin": 18,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1223,7 +1223,7 @@
     "name": "官网严选瑕疵挽单",
     "sessions": 78,
     "assigned": 78,
-    "current": 9,
+    "current": 6,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(佩佩)",
@@ -1487,15 +1487,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1412,
-    "assigned": 1400,
-    "current": 75,
+    "sessions": 1416,
+    "assigned": 1403,
+    "current": 76,
     "max": 105,
     "queue": 7,
     "onlineSeats": "3(陈可,黄益群,张慧敏)",
-    "done": 1246,
-    "answerRate": 99.15,
-    "abandon": 12,
+    "done": 1248,
+    "answerRate": 99.08,
+    "abandon": 13,
     "voicemail": 0,
     "satisfactionRate": 7.69
    },
@@ -1935,29 +1935,29 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 469,
-    "assigned": 455,
-    "current": 39,
+    "sessions": 472,
+    "assigned": 458,
+    "current": 40,
     "max": 105,
     "queue": 2,
     "onlineSeats": "3(陈可,黄益群,张慧敏)",
-    "done": 407,
-    "answerRate": 97.01,
+    "done": 409,
+    "answerRate": 97.03,
     "abandon": 14,
     "voicemail": 0,
     "satisfactionRate": 0
    },
    {
     "name": "分类在线技能组",
-    "sessions": 776,
+    "sessions": 782,
     "assigned": 718,
     "current": 0,
     "max": 0,
-    "queue": 24,
+    "queue": 18,
     "onlineSeats": "0",
     "done": 715,
-    "answerRate": 92.53,
-    "abandon": 58,
+    "answerRate": 91.82,
+    "abandon": 64,
     "voicemail": 0,
     "satisfactionRate": 100
    },
@@ -2468,15 +2468,15 @@
   ],
   "fenlei": {
    "name": "分类在线技能组",
-   "sessions": 776,
+   "sessions": 782,
    "assigned": 718,
    "current": 0,
    "max": 0,
-   "queue": 24,
+   "queue": 18,
    "onlineSeats": "0",
    "done": 715,
-   "answerRate": 92.53,
-   "abandon": 58,
+   "answerRate": 91.82,
+   "abandon": 64,
    "voicemail": 0,
    "satisfactionRate": 100
   },
@@ -2557,15 +2557,6 @@
   "rate400": 86
  },
  "history": [
-  {
-   "ts": 1796828574756,
-   "skillRate400": 84.38,
-   "skillQueue400": 0,
-   "callIn400": 1210,
-   "signIn400": 2,
-   "onlineSessions": 684,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796828782330,
    "skillRate400": 84.38,
@@ -7055,6 +7046,15 @@
    "callIn400": 1213,
    "signIn400": 1,
    "onlineSessions": 776,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796909916330,
+   "skillRate400": 87.47,
+   "skillQueue400": 0,
+   "callIn400": 1213,
+   "signIn400": 1,
+   "onlineSessions": 782,
    "onlineSeat": 0
   }
  ]
