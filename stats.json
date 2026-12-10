@@ -1,6 +1,6 @@
 {
- "ts": 1796916506752,
- "collectedAtCn": "2026/12/10 23:28:26",
+ "ts": 1796916711056,
+ "collectedAtCn": "2026/12/10 23:31:51",
  "overview": {
   "总排队数": "技能组",
   "坐席空闲数": "0",
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 87.47,
   "at": 1796915561115,
-  "agedMin": 17,
+  "agedMin": 21,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1489,11 +1489,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1509,
     "assigned": 1496,
-    "current": 8,
+    "current": 4,
     "max": 0,
     "queue": 5,
     "onlineSeats": "0",
-    "done": 1408,
+    "done": 1412,
     "answerRate": 99.14,
     "abandon": 13,
     "voicemail": 0,
@@ -1944,7 +1944,7 @@
     "done": 485,
     "answerRate": 97.28,
     "abandon": 14,
-    "voicemail": 2,
+    "voicemail": 4,
     "satisfactionRate": 0
    },
    {
@@ -2540,16 +2540,16 @@
   "capOnDay": 1140,
   "onHoursDay": 38,
   "in400": 1213,
-  "inOn": 800,
+  "inOn": 801,
   "load400": 103.7,
-  "loadOn": 70.2,
+  "loadOn": 70.3,
   "rate400": 87.5
  },
  "capacity_week": {
   "wDays": 5,
   "wIn400": 5737,
   "wAns400": 4935,
-  "wInOn": 3740,
+  "wInOn": 3741,
   "wExp400": 5980,
   "wExpOn": 6540,
   "load400": 95.9,
@@ -2557,15 +2557,6 @@
   "rate400": 86
  },
  "history": [
-  {
-   "ts": 1796835933539,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1796836139818,
    "skillRate400": null,
@@ -7050,6 +7041,15 @@
   },
   {
    "ts": 1796916506752,
+   "skillRate400": 87.47,
+   "skillQueue400": 0,
+   "callIn400": 1213,
+   "signIn400": 1,
+   "onlineSessions": 800,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1796916711056,
    "skillRate400": 87.47,
    "skillQueue400": 0,
    "callIn400": 1213,
