@@ -12,8 +12,8 @@
     "lv": 0,
     "rv": 2
    },
-   "ts": 1797004698237,
-   "tsCn": "2026/12/11 23:58:18",
+   "ts": 1797004940831,
+   "tsCn": "2026/12/12 00:02:20",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
@@ -24,18 +24,18 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "load": 77,
-    "rate": 86.2,
+    "load": 79.3,
+    "rate": 85.6,
     "lv": 0,
     "rv": 1,
     "src": "周报口径(今实时)",
-    "wDays": 6,
+    "wDays": 7,
     "sum": {
-     "call": 5720,
-     "ans": 4987,
-     "den400": 7425,
-     "on": 4511,
-     "denOn": 7905
+     "call": 6850,
+     "ans": 5932,
+     "den400": 8640,
+     "on": 5281,
+     "denOn": 8895
     },
     "wplan": {
      "days": [
@@ -43,7 +43,8 @@
        "date": "2026-12-12",
        "wd": "周六",
        "turn": 1094,
-       "est": false
+       "est": false,
+       "isToday": true
       }
      ],
      "remainTurn": 1094,
@@ -65,17 +66,17 @@
        "status": "ok"
       }
      ],
-     "todayKey": "2026-12-11",
-     "lastDay": false,
-     "todayIn": 0,
-     "todayAns": 0,
+     "todayKey": "2026-12-12",
+     "lastDay": true,
+     "todayIn": 1130,
+     "todayAns": 945,
      "from": "12-12",
      "to": "12-12",
      "weekEnd": "2026-12-12"
     }
    },
-   "ts": 1797004698237,
-   "tsCn": "2026/12/11 23:58:18",
+   "ts": 1797005218816,
+   "tsCn": "2026/12/12 00:06:58",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
@@ -88,8 +89,8 @@
    "vals": {
     "load": 56.4
    },
-   "ts": 1797004698237,
-   "tsCn": "2026/12/11 23:58:18",
+   "ts": 1797005218816,
+   "tsCn": "2026/12/12 00:06:58",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -99,19 +100,19 @@
    "levelName": "低负荷",
    "color": "绿",
    "vals": {
-    "load": 57.1,
+    "load": 59.4,
     "src": "周报口径(今实时)",
-    "wDays": 6,
+    "wDays": 7,
     "sum": {
-     "call": 5720,
-     "ans": 4987,
-     "den400": 7425,
-     "on": 4511,
-     "denOn": 7905
+     "call": 6850,
+     "ans": 5932,
+     "den400": 8640,
+     "on": 5281,
+     "denOn": 8895
     }
    },
-   "ts": 1797004698237,
-   "tsCn": "2026/12/11 23:58:18",
+   "ts": 1797005218816,
+   "tsCn": "2026/12/12 00:06:58",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -129,8 +130,8 @@
     "rv": 1,
     "agents": 2
    },
-   "ts": 1797004698237,
-   "tsCn": "2026/12/11 23:58:18",
+   "ts": 1797005218816,
+   "tsCn": "2026/12/12 00:06:58",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
@@ -150,6 +151,6 @@
    "minLevel": 99
   }
  },
- "updated": "2026/12/11 23:58:18",
- "updatedTs": 1797004698237
+ "updated": "2026/12/12 00:06:58",
+ "updatedTs": 1797005218816
 }
