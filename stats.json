@@ -1,13 +1,13 @@
 {
- "ts": 1797200712719,
- "collectedAtCn": "2026/12/14 06:25:12",
+ "ts": 1797200918034,
+ "collectedAtCn": "2026/12/14 06:28:38",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "0%",
-  "呼入总数": "23",
+  "呼入总数": "24",
   "当前呼入数": "0",
   "外呼总数": "0",
   "当前外呼数": "0",
@@ -447,8 +447,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -2232,15 +2232,6 @@
   "rate400": 82.2
  },
  "history": [
-  {
-   "ts": 1797123045168,
-   "skillRate400": 100,
-   "skillQueue400": 0,
-   "callIn400": 23,
-   "signIn400": 8,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797123253899,
    "skillRate400": 100,
@@ -6725,6 +6716,15 @@
   },
   {
    "ts": 1797200712719,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797200918034,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
