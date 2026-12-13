@@ -1,14 +1,14 @@
 {
- "ts": 1797177922715,
- "collectedAtCn": "2026/12/14 00:05:22",
+ "ts": 1797178146648,
+ "collectedAtCn": "2026/12/14 00:09:06",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "0%",
-  "呼入总数": "1",
-  "当前呼入数": "0",
+  "呼入总数": "3",
+  "当前呼入数": "1",
   "外呼总数": "0",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:00:00",
@@ -487,8 +487,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 2,
+   "ivr": 2,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1201,15 +1201,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1,
+    "sessions": 2,
     "assigned": 0,
     "current": 0,
     "max": 0,
-    "queue": 11,
+    "queue": 10,
     "onlineSeats": "0",
     "done": 0,
     "answerRate": 0,
-    "abandon": 1,
+    "abandon": 2,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2258,15 +2258,6 @@
   "rate400": 82.2
  },
  "history": [
-  {
-   "ts": 1797102457439,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797102663384,
    "skillRate400": null,
@@ -6751,6 +6742,15 @@
   },
   {
    "ts": 1797177922715,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797178146648,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
