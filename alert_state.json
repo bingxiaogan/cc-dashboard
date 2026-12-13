@@ -24,18 +24,18 @@
    "levelName": "低负荷",
    "color": "绿",
    "vals": {
-    "load": 48.1,
-    "rate": 99,
+    "load": 54.4,
+    "rate": 96.4,
     "lv": 0,
     "rv": 0,
     "src": "周报口径(今实时)",
     "wDays": 1,
     "sum": {
-     "call": 23,
-     "ans": 23,
-     "den400": 48,
-     "on": 0,
-     "denOn": 0
+     "call": 39,
+     "ans": 38,
+     "den400": 72,
+     "on": 10,
+     "denOn": 660
     },
     "wplan": {
      "days": [
@@ -114,22 +114,22 @@
      "weekEnd": "2026-12-19"
     }
    },
-   "ts": 1797123891017,
-   "tsCn": "2026/12/13 09:04:51",
+   "ts": 1797124093716,
+   "tsCn": "2026/12/13 09:08:13",
    "lastLevel": 0,
    "muted": false,
    "minLevel": 2,
    "lastAlertTs": 1795929601881
   },
   "onld": {
-   "level": 0,
-   "levelName": "低负荷",
-   "color": "绿",
+   "level": 2,
+   "levelName": "一级",
+   "color": "黄",
    "vals": {
-    "load": 77
+    "load": 125
    },
-   "ts": 1797090994211,
-   "tsCn": "2026/12/12 23:56:34",
+   "ts": 1797124093716,
+   "tsCn": "2026/12/13 09:08:13",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -139,11 +139,19 @@
    "levelName": "低负荷",
    "color": "绿",
    "vals": {
-    "load": 0,
-    "src": "滚动周"
+    "load": 1.5,
+    "src": "周报口径(今实时)",
+    "wDays": 1,
+    "sum": {
+     "call": 39,
+     "ans": 38,
+     "den400": 72,
+     "on": 10,
+     "denOn": 660
+    }
    },
-   "ts": 1797123891017,
-   "tsCn": "2026/12/13 09:04:51",
+   "ts": 1797124093716,
+   "tsCn": "2026/12/13 09:08:13",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -161,8 +169,8 @@
     "rv": 1,
     "agents": 2
    },
-   "ts": 1797123891017,
-   "tsCn": "2026/12/13 09:04:51",
+   "ts": 1797124093716,
+   "tsCn": "2026/12/13 09:08:13",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
@@ -182,6 +190,6 @@
    "minLevel": 99
   }
  },
- "updated": "2026/12/13 09:04:51",
- "updatedTs": 1797123891017
+ "updated": "2026/12/13 09:08:13",
+ "updatedTs": 1797124093716
 }
