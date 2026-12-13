@@ -1,6 +1,6 @@
 {
- "ts": 1797176120043,
- "collectedAtCn": "2026/12/13 23:35:20",
+ "ts": 1797176325903,
+ "collectedAtCn": "2026/12/13 23:38:45",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
@@ -1194,7 +1194,7 @@
   "to": "20:30",
   "allDay": 82.22,
   "at": 1797175822227,
-  "agedMin": 7,
+  "agedMin": 10,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1261,11 +1261,11 @@
     "name": "官网严选瑕疵挽单",
     "sessions": 58,
     "assigned": 58,
-    "current": 3,
+    "current": 2,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(丁雅玲)",
-    "done": 13,
+    "done": 14,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1527,11 +1527,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1588,
     "assigned": 1565,
-    "current": 27,
+    "current": 26,
     "max": 0,
-    "queue": 0,
+    "queue": 1,
     "onlineSeats": "0",
-    "done": 1429,
+    "done": 1430,
     "answerRate": 98.55,
     "abandon": 23,
     "voicemail": 0,
@@ -1835,11 +1835,11 @@
     "name": "官网严选寄卖售前咨询",
     "sessions": 17,
     "assigned": 17,
-    "current": 1,
+    "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 16,
+    "done": 17,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1968,7 +1968,7 @@
     "done": 531,
     "answerRate": 96.86,
     "abandon": 18,
-    "voicemail": 0,
+    "voicemail": 1,
     "satisfactionRate": 0
    },
    {
@@ -2583,15 +2583,6 @@
   "rate400": 82.2
  },
  "history": [
-  {
-   "ts": 1797100612510,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797100818006,
    "skillRate400": null,
@@ -7076,6 +7067,15 @@
   },
   {
    "ts": 1797176120043,
+   "skillRate400": 82.22,
+   "skillQueue400": 0,
+   "callIn400": 1232,
+   "signIn400": 7,
+   "onlineSessions": 807,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797176325903,
    "skillRate400": 82.22,
    "skillQueue400": 0,
    "callIn400": 1232,
