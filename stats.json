@@ -1,14 +1,14 @@
 {
- "ts": 1797176325903,
- "collectedAtCn": "2026/12/13 23:38:45",
+ "ts": 1797176561649,
+ "collectedAtCn": "2026/12/13 23:42:41",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "18.96%",
   "满意率": "100.00%",
-  "呼入总数": "15316",
-  "当前呼入数": "0",
+  "呼入总数": "15317",
+  "当前呼入数": "1",
   "外呼总数": "3857",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:25",
@@ -1194,7 +1194,7 @@
   "to": "20:30",
   "allDay": 82.22,
   "at": 1797175822227,
-  "agedMin": 10,
+  "agedMin": 14,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1261,11 +1261,11 @@
     "name": "官网严选瑕疵挽单",
     "sessions": 58,
     "assigned": 58,
-    "current": 2,
+    "current": 0,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(丁雅玲)",
-    "done": 14,
+    "done": 16,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1366,7 +1366,7 @@
     "done": 40,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 16,
+    "voicemail": 17,
     "satisfactionRate": 100
    },
    {
@@ -1529,7 +1529,7 @@
     "assigned": 1565,
     "current": 26,
     "max": 0,
-    "queue": 1,
+    "queue": 5,
     "onlineSeats": "0",
     "done": 1430,
     "answerRate": 98.55,
@@ -1968,7 +1968,7 @@
     "done": 531,
     "answerRate": 96.86,
     "abandon": 18,
-    "voicemail": 1,
+    "voicemail": 2,
     "satisfactionRate": 0
    },
    {
@@ -2583,15 +2583,6 @@
   "rate400": 82.2
  },
  "history": [
-  {
-   "ts": 1797100818006,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797101077944,
    "skillRate400": null,
@@ -7076,6 +7067,15 @@
   },
   {
    "ts": 1797176325903,
+   "skillRate400": 82.22,
+   "skillQueue400": 0,
+   "callIn400": 1232,
+   "signIn400": 7,
+   "onlineSessions": 807,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797176561649,
    "skillRate400": 82.22,
    "skillQueue400": 0,
    "callIn400": 1232,
