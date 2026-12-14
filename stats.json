@@ -1,13 +1,13 @@
 {
- "ts": 1797253787597,
- "collectedAtCn": "2026/12/14 21:09:47",
+ "ts": 1797253912903,
+ "collectedAtCn": "2026/12/14 21:11:52",
  "overview": {
   "总排队数": "1",
-  "坐席空闲数": "3",
+  "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
-  "接通率": "17.99%",
+  "接通率": "17.95%",
   "满意率": "100.00%",
-  "呼入总数": "14144",
+  "呼入总数": "14155",
   "当前呼入数": "0",
   "外呼总数": "4630",
   "当前外呼数": "0",
@@ -664,8 +664,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 298,
-   "ivr": 222,
+   "callIn": 299,
+   "ivr": 223,
    "ringMissed": 2,
    "queueAbandon": 15,
    "answered": 61,
@@ -694,8 +694,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 438,
-   "ivr": 224,
+   "callIn": 441,
+   "ivr": 227,
    "ringMissed": 6,
    "queueAbandon": 17,
    "answered": 205,
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 576,
-   "ivr": 338,
+   "callIn": 578,
+   "ivr": 340,
    "ringMissed": 3,
    "queueAbandon": 40,
    "answered": 218,
@@ -834,8 +834,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 860,
-   "ivr": 860,
+   "callIn": 870,
+   "ivr": 870,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1136,7 +1136,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/14 21:09:47",
+  "at": "2026/12/14 21:11:52",
   "total": 1520,
   "ivr": 591,
   "answered": 784,
@@ -1156,7 +1156,7 @@
   "to": "20:00",
   "allDay": 84.57,
   "at": 1797253697588,
-  "agedMin": 2,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1328,7 +1328,7 @@
     "done": 46,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 8,
+    "voicemail": 6,
     "satisfactionRate": 100
    },
    {
@@ -1487,14 +1487,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1362,
-    "assigned": 1318,
-    "current": 108,
+    "sessions": 1368,
+    "assigned": 1324,
+    "current": 111,
     "max": 105,
-    "queue": 10,
+    "queue": 7,
     "onlineSeats": "3(刘谊鸽,周鑫,张馨月)",
-    "done": 1141,
-    "answerRate": 96.77,
+    "done": 1144,
+    "answerRate": 96.78,
     "abandon": 44,
     "voicemail": 0,
     "satisfactionRate": 20
@@ -1921,14 +1921,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 482,
-    "assigned": 474,
-    "current": 32,
+    "sessions": 485,
+    "assigned": 477,
+    "current": 34,
     "max": 105,
-    "queue": 2,
+    "queue": 0,
     "onlineSeats": "3(刘谊鸽,周鑫,张馨月)",
-    "done": 435,
-    "answerRate": 98.34,
+    "done": 436,
+    "answerRate": 98.35,
     "abandon": 8,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2543,15 +2543,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797165091847,
-   "skillRate400": 81.99,
-   "skillQueue400": 0,
-   "callIn400": 1205,
-   "signIn400": 7,
-   "onlineSessions": 747,
-   "onlineSeat": 1
-  },
   {
    "ts": 1797165203235,
    "skillRate400": 82.1,
@@ -7036,6 +7027,15 @@
   },
   {
    "ts": 1797253787597,
+   "skillRate400": 84.57,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 742,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797253912903,
    "skillRate400": 84.57,
    "skillQueue400": 0,
    "callIn400": 1160,
