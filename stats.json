@@ -1,6 +1,6 @@
 {
- "ts": 1797262419780,
- "collectedAtCn": "2026/12/14 23:33:39",
+ "ts": 1797262539598,
+ "collectedAtCn": "2026/12/14 23:35:39",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "2",
@@ -1136,7 +1136,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/14 23:33:39",
+  "at": "2026/12/14 23:35:39",
   "total": 1563,
   "ivr": 634,
   "answered": 784,
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 84.57,
   "at": 1797262329765,
-  "agedMin": 2,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1433,11 +1433,11 @@
     "name": "官网严选寄卖售后咨询",
     "sessions": 204,
     "assigned": 203,
-    "current": 8,
+    "current": 6,
     "max": 35,
     "queue": 1,
     "onlineSeats": "1(刘谊鸽)",
-    "done": 195,
+    "done": 197,
     "answerRate": 99.51,
     "abandon": 1,
     "voicemail": 0,
@@ -1489,11 +1489,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1494,
     "assigned": 1442,
-    "current": 35,
+    "current": 34,
     "max": 35,
-    "queue": 3,
+    "queue": 4,
     "onlineSeats": "1(刘谊鸽)",
-    "done": 1331,
+    "done": 1332,
     "answerRate": 96.52,
     "abandon": 52,
     "voicemail": 0,
@@ -1923,11 +1923,11 @@
     "name": "官网严选自营售前咨询",
     "sessions": 539,
     "assigned": 527,
-    "current": 9,
+    "current": 8,
     "max": 35,
-    "queue": 3,
+    "queue": 4,
     "onlineSeats": "1(刘谊鸽)",
-    "done": 509,
+    "done": 510,
     "answerRate": 97.77,
     "abandon": 12,
     "voicemail": 0,
@@ -2543,15 +2543,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797178146648,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797178363982,
    "skillRate400": null,
@@ -7036,6 +7027,15 @@
   },
   {
    "ts": 1797262419780,
+   "skillRate400": 84.57,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 788,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797262539598,
    "skillRate400": 84.57,
    "skillQueue400": 0,
    "callIn400": 1160,
