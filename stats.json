@@ -1,6 +1,6 @@
 {
- "ts": 1797265913407,
- "collectedAtCn": "2026/12/15 00:31:53",
+ "ts": 1797266180579,
+ "collectedAtCn": "2026/12/15 00:36:20",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "2",
@@ -1460,15 +1460,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1,
+    "sessions": 2,
     "assigned": 0,
     "current": 0,
     "max": 0,
-    "queue": 5,
+    "queue": 4,
     "onlineSeats": "0",
     "done": 0,
     "answerRate": 0,
-    "abandon": 1,
+    "abandon": 2,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -1894,15 +1894,15 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 2,
+    "sessions": 4,
     "assigned": 0,
     "current": 0,
     "max": 0,
-    "queue": 5,
+    "queue": 3,
     "onlineSeats": "0",
     "done": 0,
     "answerRate": 0,
-    "abandon": 2,
+    "abandon": 4,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2458,37 +2458,12 @@
  "satisfaction": null,
  "attendance": {
   "today": "2026-12-14",
-  "duty400": [
-   "马艳",
-   "朱静珏",
-   "王雅雯",
-   "胡洁",
-   "王轩",
-   "彭静",
-   "程露芹",
-   "王婧",
-   "许玉娟"
-  ],
-  "dutyOnline": [
-   "陈孝正"
-  ],
-  "on400": [
-   "马艳"
-  ],
-  "off400": [
-   "朱静珏",
-   "王雅雯",
-   "胡洁",
-   "王轩",
-   "彭静",
-   "程露芹",
-   "王婧",
-   "许玉娟"
-  ],
+  "duty400": [],
+  "dutyOnline": [],
+  "on400": [],
+  "off400": [],
   "onOnline": [],
-  "offOnline": [
-   "陈孝正"
-  ]
+  "offOnline": []
  },
  "capacity": {
   "date": "2026-12-14",
@@ -2516,24 +2491,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797184176208,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1797184381633,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797184586847,
    "skillRate400": null,
@@ -7009,6 +6966,24 @@
   },
   {
    "ts": 1797265913407,
+   "skillRate400": 0,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797266061133,
+   "skillRate400": 0,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797266180579,
    "skillRate400": 0,
    "skillQueue400": 0,
    "callIn400": 1160,
