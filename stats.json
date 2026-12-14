@@ -1,13 +1,13 @@
 {
- "ts": 1797260854700,
- "collectedAtCn": "2026/12/14 23:07:34",
+ "ts": 1797260974331,
+ "collectedAtCn": "2026/12/14 23:09:34",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.70%",
   "满意率": "100.00%",
-  "呼入总数": "14347",
+  "呼入总数": "14349",
   "当前呼入数": "0",
   "外呼总数": "4630",
   "当前外呼数": "0",
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1499,
-   "ivr": 623,
+   "callIn": 1500,
+   "ivr": 624,
    "ringMissed": 4,
    "queueAbandon": 137,
    "answered": 735,
@@ -524,8 +524,8 @@
   },
   {
    "service": "88236634(88236634)",
-   "callIn": 102,
-   "ivr": 102,
+   "callIn": 103,
+   "ivr": 103,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1110,8 +1110,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1499,
-    "ivr": 623,
+    "callIn": 1500,
+    "ivr": 624,
     "ringMissed": 4,
     "queueAbandon": 137,
     "answered": 735,
@@ -1129,20 +1129,20 @@
     "transferred": 0
    }
   ],
-  "total": 1589,
+  "total": 1590,
   "answered": 787,
-  "ivr": 657,
-  "connectRate": 90.87
+  "ivr": 658,
+  "connectRate": 90.88
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/14 23:07:34",
-  "total": 1560,
-  "ivr": 631,
+  "at": "2026/12/14 23:09:34",
+  "total": 1561,
+  "ivr": 632,
   "answered": 784,
   "turn": 929,
   "rate": 84.39,
-  "totalAllDay": 1589,
+  "totalAllDay": 1590,
   "answeredAllDay": 787
  },
  "call400Work": {
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 84.57,
   "at": 1797260764680,
-  "agedMin": 2,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1487,14 +1487,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1477,
-    "assigned": 1427,
+    "sessions": 1479,
+    "assigned": 1429,
     "current": 36,
     "max": 35,
-    "queue": 7,
+    "queue": 9,
     "onlineSeats": "1(刘谊鸽)",
-    "done": 1315,
-    "answerRate": 96.61,
+    "done": 1317,
+    "answerRate": 96.62,
     "abandon": 50,
     "voicemail": 0,
     "satisfactionRate": 20
@@ -2543,15 +2543,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797175466917,
-   "skillRate400": 82.22,
-   "skillQueue400": 0,
-   "callIn400": 1232,
-   "signIn400": 7,
-   "onlineSessions": 807,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797175672391,
    "skillRate400": 82.22,
@@ -7036,6 +7027,15 @@
   },
   {
    "ts": 1797260854700,
+   "skillRate400": 84.57,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 788,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797260974331,
    "skillRate400": 84.57,
    "skillQueue400": 0,
    "callIn400": 1160,
