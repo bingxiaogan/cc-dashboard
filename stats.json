@@ -1,13 +1,13 @@
 {
- "ts": 1797258630935,
- "collectedAtCn": "2026/12/14 22:30:30",
+ "ts": 1797258750823,
+ "collectedAtCn": "2026/12/14 22:32:30",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.74%",
   "满意率": "100.00%",
-  "呼入总数": "14318",
+  "呼入总数": "14319",
   "当前呼入数": "0",
   "外呼总数": "4630",
   "当前外呼数": "0",
@@ -744,8 +744,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 262,
-   "ivr": 109,
+   "callIn": 263,
+   "ivr": 110,
    "ringMissed": 1,
    "queueAbandon": 20,
    "answered": 150,
@@ -1136,7 +1136,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/14 22:30:30",
+  "at": "2026/12/14 22:32:30",
   "total": 1552,
   "ivr": 623,
   "answered": 784,
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 84.57,
   "at": 1797258420760,
-  "agedMin": 4,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1435,7 +1435,7 @@
     "assigned": 197,
     "current": 15,
     "max": 105,
-    "queue": 2,
+    "queue": 3,
     "onlineSeats": "3(刘谊鸽,沈东升,张馨月)",
     "done": 182,
     "answerRate": 99.49,
@@ -1489,11 +1489,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1446,
     "assigned": 1399,
-    "current": 83,
+    "current": 81,
     "max": 105,
-    "queue": 7,
+    "queue": 11,
     "onlineSeats": "3(刘谊鸽,沈东升,张馨月)",
-    "done": 1241,
+    "done": 1243,
     "answerRate": 96.75,
     "abandon": 47,
     "voicemail": 0,
@@ -1921,14 +1921,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 520,
-    "assigned": 512,
-    "current": 34,
+    "sessions": 522,
+    "assigned": 514,
+    "current": 36,
     "max": 105,
-    "queue": 2,
+    "queue": 0,
     "onlineSeats": "3(刘谊鸽,沈东升,张馨月)",
     "done": 469,
-    "answerRate": 98.46,
+    "answerRate": 98.47,
     "abandon": 8,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2543,15 +2543,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797171772941,
-   "skillRate400": 82.22,
-   "skillQueue400": 0,
-   "callIn400": 1232,
-   "signIn400": 7,
-   "onlineSessions": 807,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797172013507,
    "skillRate400": 82.22,
@@ -7036,6 +7027,15 @@
   },
   {
    "ts": 1797258630935,
+   "skillRate400": 84.57,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 787,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797258750823,
    "skillRate400": 84.57,
    "skillQueue400": 0,
    "callIn400": 1160,
