@@ -1,13 +1,13 @@
 {
- "ts": 1797256390855,
- "collectedAtCn": "2026/12/14 21:53:10",
+ "ts": 1797256659111,
+ "collectedAtCn": "2026/12/14 21:57:39",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.78%",
   "满意率": "100.00%",
-  "呼入总数": "14287",
+  "呼入总数": "14288",
   "当前呼入数": "0",
   "外呼总数": "4630",
   "当前外呼数": "0",
@@ -524,8 +524,8 @@
   },
   {
    "service": "88236634(88236634)",
-   "callIn": 101,
-   "ivr": 101,
+   "callIn": 102,
+   "ivr": 102,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1136,7 +1136,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/14 21:53:10",
+  "at": "2026/12/14 21:57:39",
   "total": 1539,
   "ivr": 610,
   "answered": 784,
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 84.57,
   "at": 1797256061639,
-  "agedMin": 6,
+  "agedMin": 10,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1223,7 +1223,7 @@
     "name": "官网严选瑕疵挽单",
     "sessions": 46,
     "assigned": 46,
-    "current": 4,
+    "current": 3,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(佩佩)",
@@ -1431,9 +1431,9 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 193,
-    "assigned": 192,
-    "current": 15,
+    "sessions": 194,
+    "assigned": 193,
+    "current": 16,
     "max": 140,
     "queue": 1,
     "onlineSeats": "4(周鑫,张馨月,刘谊鸽,沈东升)",
@@ -1487,14 +1487,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1415,
-    "assigned": 1368,
-    "current": 106,
+    "sessions": 1420,
+    "assigned": 1373,
+    "current": 104,
     "max": 140,
     "queue": 2,
     "onlineSeats": "4(周鑫,张馨月,刘谊鸽,沈东升)",
-    "done": 1188,
-    "answerRate": 96.68,
+    "done": 1195,
+    "answerRate": 96.69,
     "abandon": 47,
     "voicemail": 0,
     "satisfactionRate": 20
@@ -1921,29 +1921,29 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 503,
-    "assigned": 495,
-    "current": 34,
+    "sessions": 505,
+    "assigned": 497,
+    "current": 31,
     "max": 140,
     "queue": 2,
     "onlineSeats": "4(周鑫,张馨月,刘谊鸽,沈东升)",
-    "done": 452,
-    "answerRate": 98.41,
+    "done": 457,
+    "answerRate": 98.42,
     "abandon": 8,
     "voicemail": 0,
     "satisfactionRate": 0
    },
    {
     "name": "分类在线技能组",
-    "sessions": 776,
+    "sessions": 779,
     "assigned": 711,
     "current": 0,
     "max": 0,
-    "queue": 12,
+    "queue": 9,
     "onlineSeats": "0",
     "done": 709,
-    "answerRate": 91.62,
-    "abandon": 65,
+    "answerRate": 91.27,
+    "abandon": 68,
     "voicemail": 0,
     "satisfactionRate": 100
    },
@@ -2454,15 +2454,15 @@
   ],
   "fenlei": {
    "name": "分类在线技能组",
-   "sessions": 776,
+   "sessions": 779,
    "assigned": 711,
    "current": 0,
    "max": 0,
-   "queue": 12,
+   "queue": 9,
    "onlineSeats": "0",
    "done": 709,
-   "answerRate": 91.62,
-   "abandon": 65,
+   "answerRate": 91.27,
+   "abandon": 68,
    "voicemail": 0,
    "satisfactionRate": 100
   },
@@ -2543,24 +2543,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797168112379,
-   "skillRate400": 82.22,
-   "skillQueue400": 0,
-   "callIn400": 1232,
-   "signIn400": 7,
-   "onlineSessions": 780,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1797168319461,
-   "skillRate400": 82.22,
-   "skillQueue400": 0,
-   "callIn400": 1232,
-   "signIn400": 7,
-   "onlineSessions": 782,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797168525577,
    "skillRate400": 82.22,
@@ -7041,6 +7023,24 @@
    "callIn400": 1160,
    "signIn400": 1,
    "onlineSessions": 776,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797256539446,
+   "skillRate400": 84.57,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 778,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797256659111,
+   "skillRate400": 84.57,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 779,
    "onlineSeat": 0
   }
  ]
