@@ -1,14 +1,14 @@
 {
- "ts": 1797292271643,
- "collectedAtCn": "2026/12/15 07:51:11",
+ "ts": 1797292391883,
+ "collectedAtCn": "2026/12/15 07:53:11",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "100.00%",
-  "呼入总数": "44",
-  "当前呼入数": "1",
+  "呼入总数": "47",
+  "当前呼入数": "2",
   "外呼总数": "0",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:00:00",
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 26,
-   "ivr": 26,
+   "callIn": 28,
+   "ivr": 28,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -744,8 +744,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1112,8 +1112,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 26,
-    "ivr": 26,
+    "callIn": 28,
+    "ivr": 28,
     "ringMissed": 0,
     "queueAbandon": 0,
     "answered": 0,
@@ -1131,9 +1131,9 @@
     "transferred": 0
    }
   ],
-  "total": 27,
+  "total": 29,
   "answered": 0,
-  "ivr": 27,
+  "ivr": 29,
   "connectRate": 100
  },
  "online": {
@@ -2493,15 +2493,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797223254231,
-   "skillRate400": 87.1,
-   "skillQueue400": 0,
-   "callIn400": 442,
-   "signIn400": 14,
-   "onlineSessions": 229,
-   "onlineSeat": 1
-  },
   {
    "ts": 1797223367344,
    "skillRate400": 87.13,
@@ -6986,6 +6977,15 @@
   },
   {
    "ts": 1797292271643,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 3,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797292391883,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
