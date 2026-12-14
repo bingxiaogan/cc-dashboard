@@ -1,13 +1,13 @@
 {
- "ts": 1797263832422,
- "collectedAtCn": "2026/12/14 23:57:12",
+ "ts": 1797263984298,
+ "collectedAtCn": "2026/12/14 23:59:44",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.68%",
   "满意率": "100.00%",
-  "呼入总数": "14364",
+  "呼入总数": "14365",
   "当前呼入数": "0",
   "外呼总数": "4630",
   "当前外呼数": "0",
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 621,
-   "ivr": 383,
+   "callIn": 622,
+   "ivr": 384,
    "ringMissed": 3,
    "queueAbandon": 40,
    "answered": 218,
@@ -1136,7 +1136,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/14 23:57:12",
+  "at": "2026/12/14 23:59:44",
   "total": 1564,
   "ivr": 635,
   "answered": 784,
@@ -1155,8 +1155,8 @@
   "from": "08:00",
   "to": "20:30",
   "allDay": 84.57,
-  "at": 1797263116481,
-  "agedMin": 12,
+  "at": 1797263894289,
+  "agedMin": 2,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1433,11 +1433,11 @@
     "name": "官网严选寄卖售后咨询",
     "sessions": 205,
     "assigned": 203,
-    "current": 5,
+    "current": 4,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 198,
+    "done": 199,
     "answerRate": 99.02,
     "abandon": 2,
     "voicemail": 0,
@@ -1489,11 +1489,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1501,
     "assigned": 1449,
-    "current": 24,
+    "current": 21,
     "max": 0,
     "queue": 6,
     "onlineSeats": "0",
-    "done": 1349,
+    "done": 1352,
     "answerRate": 96.54,
     "abandon": 52,
     "voicemail": 0,
@@ -1804,7 +1804,7 @@
     "done": 16,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 0,
+    "voicemail": 1,
     "satisfactionRate": 0
    },
    {
@@ -1921,16 +1921,16 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 541,
+    "sessions": 542,
     "assigned": 529,
-    "current": 7,
+    "current": 4,
     "max": 0,
-    "queue": 8,
+    "queue": 7,
     "onlineSeats": "0",
-    "done": 513,
-    "answerRate": 97.78,
-    "abandon": 12,
-    "voicemail": 0,
+    "done": 516,
+    "answerRate": 97.6,
+    "abandon": 13,
+    "voicemail": 1,
     "satisfactionRate": 0
    },
    {
@@ -2543,15 +2543,6 @@
   "rate400": 81.5
  },
  "history": [
-  {
-   "ts": 1797180710916,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797180916904,
    "skillRate400": null,
@@ -7036,6 +7027,15 @@
   },
   {
    "ts": 1797263832422,
+   "skillRate400": 84.57,
+   "skillQueue400": 0,
+   "callIn400": 1160,
+   "signIn400": 1,
+   "onlineSessions": 788,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797263984298,
    "skillRate400": 84.57,
    "skillQueue400": 0,
    "callIn400": 1160,
