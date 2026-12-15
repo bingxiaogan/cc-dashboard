@@ -1,13 +1,13 @@
 {
- "ts": 1797376829433,
- "collectedAtCn": "2026/12/16 07:20:29",
+ "ts": 1797377035024,
+ "collectedAtCn": "2026/12/16 07:23:55",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "0%",
-  "呼入总数": "25",
+  "呼入总数": "29",
   "当前呼入数": "0",
   "外呼总数": "0",
   "当前外呼数": "0",
@@ -377,8 +377,8 @@
   },
   {
    "service": "88236609(88236609)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -507,8 +507,8 @@
   },
   {
    "service": "88236605(违法信息不良举报)",
-   "callIn": 2,
-   "ivr": 2,
+   "callIn": 3,
+   "ivr": 3,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -2258,15 +2258,6 @@
   "rate400": 82.4
  },
  "history": [
-  {
-   "ts": 1797295777584,
-   "skillRate400": 78.43,
-   "skillQueue400": 1,
-   "callIn400": 51,
-   "signIn400": 8,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797295987949,
    "skillRate400": 81.13,
@@ -6751,6 +6742,15 @@
   },
   {
    "ts": 1797376829433,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797377035024,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
