@@ -1,14 +1,14 @@
 {
- "ts": 1797428215639,
- "collectedAtCn": "2026/12/16 21:36:55",
+ "ts": 1797428335902,
+ "collectedAtCn": "2026/12/16 21:38:55",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "16.47%",
   "满意率": "100.00%",
-  "呼入总数": "12479",
-  "当前呼入数": "0",
+  "呼入总数": "12484",
+  "当前呼入数": "2",
   "外呼总数": "3771",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:40",
@@ -694,8 +694,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 322,
-   "ivr": 171,
+   "callIn": 323,
+   "ivr": 172,
    "ringMissed": 0,
    "queueAbandon": 18,
    "answered": 139,
@@ -834,8 +834,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 846,
-   "ivr": 846,
+   "callIn": 848,
+   "ivr": 848,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1137,7 +1137,7 @@
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/16 21:36:55",
+  "at": "2026/12/16 21:38:55",
   "total": 1475,
   "ivr": 699,
   "answered": 672,
@@ -1157,7 +1157,7 @@
   "to": "20:30",
   "allDay": 87.65,
   "at": 1797427726266,
-  "agedMin": 8,
+  "agedMin": 10,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1329,7 +1329,7 @@
     "done": 42,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 4,
+    "voicemail": 5,
     "satisfactionRate": 100
    },
    {
@@ -1432,14 +1432,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 181,
-    "assigned": 177,
-    "current": 20,
+    "sessions": 182,
+    "assigned": 178,
+    "current": 21,
     "max": 140,
     "queue": 0,
     "onlineSeats": "4(张馨月,黄益群,陈可,刘亚森)",
     "done": 156,
-    "answerRate": 97.79,
+    "answerRate": 97.8,
     "abandon": 4,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1490,11 +1490,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1577,
     "assigned": 1539,
-    "current": 81,
+    "current": 66,
     "max": 140,
     "queue": 0,
     "onlineSeats": "4(张馨月,黄益群,陈可,刘亚森)",
-    "done": 1349,
+    "done": 1363,
     "answerRate": 97.59,
     "abandon": 38,
     "voicemail": 0,
@@ -1922,9 +1922,9 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 505,
-    "assigned": 495,
-    "current": 24,
+    "sessions": 506,
+    "assigned": 496,
+    "current": 25,
     "max": 140,
     "queue": 0,
     "onlineSeats": "4(张馨月,黄益群,陈可,刘亚森)",
@@ -2544,15 +2544,6 @@
   "rate400": 82.9
  },
  "history": [
-  {
-   "ts": 1797343987385,
-   "skillRate400": 86.76,
-   "skillQueue400": 0,
-   "callIn400": 1088,
-   "signIn400": 1,
-   "onlineSessions": 772,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797344194596,
    "skillRate400": 86.76,
@@ -7037,6 +7028,15 @@
   },
   {
    "ts": 1797428215639,
+   "skillRate400": 87.65,
+   "skillQueue400": 0,
+   "callIn400": 988,
+   "signIn400": 2,
+   "onlineSessions": 759,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797428335902,
    "skillRate400": 87.65,
    "skillQueue400": 0,
    "callIn400": 988,
