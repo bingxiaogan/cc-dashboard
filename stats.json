@@ -1,16 +1,16 @@
 {
- "ts": 1797412566722,
- "collectedAtCn": "2026/12/16 17:16:06",
+ "ts": 1797412680113,
+ "collectedAtCn": "2026/12/16 17:18:00",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "40",
   "坐席忙碌数": "0 (0)",
-  "接通率": "15.14%",
+  "接通率": "15.12%",
   "满意率": "100.00%",
-  "呼入总数": "10365",
+  "呼入总数": "10409",
   "当前呼入数": "16",
-  "外呼总数": "3001",
-  "当前外呼数": "49",
+  "外呼总数": "3025",
+  "当前外呼数": "69",
   "呼入平均通话时长": "00:02:37",
   "AI通话数": "0 (3)"
  },
@@ -22,12 +22,12 @@
    "members": "李华,孟佳欢,魏玲慧,刘菲,周贝儿,邵燕萍,罗熠,黄天琦,魏梦飞,徐叶晨,何烨枫,王芸,郑好",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 377,
+   "todayAnswered": 379,
    "missed": 41,
-   "rate": 90.19,
-   "total": 418,
-   "current": 15,
-   "avgDuration": "00:03:11",
+   "rate": 90.24,
+   "total": 420,
+   "current": 17,
+   "avgDuration": "00:03:10",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -65,7 +65,7 @@
   },
   {
    "name": "分类回收400-4品牌活动",
-   "idleSeats": 0,
+   "idleSeats": 1,
    "signIn": 1,
    "members": "梁鑫怡",
    "ring": 0,
@@ -241,7 +241,7 @@
   },
   {
    "name": "95分类回收400-4品牌活动",
-   "idleSeats": 0,
+   "idleSeats": 1,
    "signIn": 1,
    "members": "梁鑫怡",
    "ring": 0,
@@ -294,22 +294,22 @@
    "members": "李华,孟佳欢,魏玲慧,刘菲,周贝儿,邵燕萍,罗熠,黄天琦,魏梦飞,徐叶晨,何烨枫,王芸,郑好",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 153,
+   "todayAnswered": 154,
    "missed": 26,
-   "rate": 85.47,
-   "total": 165,
+   "rate": 85.56,
+   "total": 166,
    "current": 20,
-   "avgDuration": "00:03:05",
+   "avgDuration": "00:03:04",
    "transferIn": 14,
    "transferOut": 0
   }
  ],
  "skillSummary": {
-  "idleSeats": 0,
-  "answered": 679,
+  "idleSeats": 2,
+  "answered": 682,
   "missed": 129,
-  "rate": 85.62,
-  "total": 793,
+  "rate": 85.68,
+  "total": 796,
   "queue": 0,
   "signIn": 14
  },
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1073,
-   "ivr": 520,
+   "callIn": 1075,
+   "ivr": 521,
    "ringMissed": 2,
    "queueAbandon": 64,
-   "answered": 487,
+   "answered": 488,
    "other": 0,
    "transferred": 0
   },
@@ -696,11 +696,11 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 212,
+   "callIn": 213,
    "ivr": 154,
    "ringMissed": 0,
    "queueAbandon": 9,
-   "answered": 54,
+   "answered": 55,
    "other": 0,
    "transferred": 5
   },
@@ -726,8 +726,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 249,
-   "ivr": 133,
+   "callIn": 250,
+   "ivr": 134,
    "ringMissed": 0,
    "queueAbandon": 12,
    "answered": 109,
@@ -736,11 +736,11 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 283,
+   "callIn": 284,
    "ivr": 162,
    "ringMissed": 1,
    "queueAbandon": 37,
-   "answered": 89,
+   "answered": 90,
    "other": 0,
    "transferred": 6
   },
@@ -896,8 +896,8 @@
   },
   {
    "service": "88236619(京东智能数码店)",
-   "callIn": 10,
-   "ivr": 10,
+   "callIn": 11,
+   "ivr": 11,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1155,11 +1155,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1073,
-    "ivr": 520,
+    "callIn": 1075,
+    "ivr": 521,
     "ringMissed": 2,
     "queueAbandon": 64,
-    "answered": 487,
+    "answered": 488,
     "other": 0,
     "transferred": 0
    },
@@ -1174,21 +1174,21 @@
     "transferred": 0
    }
   ],
-  "total": 1157,
-  "answered": 518,
-  "ivr": 569,
-  "connectRate": 93.95
+  "total": 1159,
+  "answered": 519,
+  "ivr": 570,
+  "connectRate": 93.96
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/16 17:16:06",
-  "total": 1137,
-  "ivr": 549,
-  "answered": 518,
-  "turn": 588,
-  "rate": 88.1,
-  "totalAllDay": 1157,
-  "answeredAllDay": 518
+  "at": "2026/12/16 17:18:00",
+  "total": 1139,
+  "ivr": 550,
+  "answered": 519,
+  "turn": 589,
+  "rate": 88.12,
+  "totalAllDay": 1159,
+  "answeredAllDay": 519
  },
  "call400Work": {
   "rate": 91,
@@ -1199,9 +1199,9 @@
   "slots": 15,
   "from": "09:00",
   "to": "16:00",
-  "allDay": 85.62,
+  "allDay": 85.68,
   "at": 1797412476705,
-  "agedMin": 2,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1532,14 +1532,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1101,
-    "assigned": 1073,
-    "current": 87,
-    "max": 138,
+    "sessions": 1106,
+    "assigned": 1078,
+    "current": 88,
+    "max": 113,
     "queue": 0,
-    "onlineSeats": "5(韩娜,王鹏,陈可,李欣宇,刘谊鸽)",
-    "done": 920,
-    "answerRate": 97.46,
+    "onlineSeats": "4(韩娜,王鹏,陈可,刘谊鸽)",
+    "done": 923,
+    "answerRate": 97.47,
     "abandon": 28,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1966,14 +1966,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 367,
-    "assigned": 359,
-    "current": 24,
-    "max": 138,
+    "sessions": 370,
+    "assigned": 362,
+    "current": 27,
+    "max": 113,
     "queue": 0,
-    "onlineSeats": "5(韩娜,王鹏,陈可,李欣宇,刘谊鸽)",
+    "onlineSeats": "4(韩娜,王鹏,陈可,刘谊鸽)",
     "done": 330,
-    "answerRate": 97.82,
+    "answerRate": 97.84,
     "abandon": 8,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2134,17 +2134,17 @@
    },
    {
     "name": "爱回收官网接待组",
-    "sessions": 575,
-    "assigned": 575,
-    "current": 20,
+    "sessions": 576,
+    "assigned": 576,
+    "current": 19,
     "max": 90,
     "queue": 0,
     "onlineSeats": "3(程道旭,常静,俞志雄)",
-    "done": 550,
+    "done": 552,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
-    "satisfactionRate": 96.55
+    "satisfactionRate": 94.92
    },
    {
     "name": "基础服务部-黑龙江、天津省地区",
@@ -2590,15 +2590,6 @@
   "rate400": 82.9
  },
  "history": [
-  {
-   "ts": 1797326741377,
-   "skillRate400": 84.82,
-   "skillQueue400": 0,
-   "callIn400": 922,
-   "signIn400": 14,
-   "onlineSessions": 519,
-   "onlineSeat": 3
-  },
   {
    "ts": 1797326857244,
    "skillRate400": 84.97,
@@ -7086,6 +7077,15 @@
    "skillRate400": 85.62,
    "skillQueue400": 0,
    "callIn400": 793,
+   "signIn400": 14,
+   "onlineSessions": 516,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1797412680113,
+   "skillRate400": 85.68,
+   "skillQueue400": 0,
+   "callIn400": 796,
    "signIn400": 14,
    "onlineSessions": 516,
    "onlineSeat": 2
