@@ -1,6 +1,6 @@
 {
- "ts": 1797435996524,
- "collectedAtCn": "2026/12/16 23:46:36",
+ "ts": 1797436236817,
+ "collectedAtCn": "2026/12/16 23:50:36",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
@@ -1139,8 +1139,8 @@
   "from": "08:00",
   "to": "20:30",
   "allDay": 87.65,
-  "at": 1797434847885,
-  "agedMin": 21,
+  "at": 1797436146800,
+  "agedMin": 3,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1419,7 +1419,7 @@
     "assigned": 196,
     "current": 9,
     "max": 35,
-    "queue": 0,
+    "queue": 2,
     "onlineSeats": "1(张馨月)",
     "done": 186,
     "answerRate": 98,
@@ -1473,11 +1473,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1680,
     "assigned": 1642,
-    "current": 24,
+    "current": 22,
     "max": 35,
-    "queue": 0,
+    "queue": 3,
     "onlineSeats": "1(张馨月)",
-    "done": 1507,
+    "done": 1509,
     "answerRate": 97.74,
     "abandon": 38,
     "voicemail": 0,
@@ -1907,11 +1907,11 @@
     "name": "官网严选自营售前咨询",
     "sessions": 564,
     "assigned": 553,
-    "current": 12,
+    "current": 10,
     "max": 35,
-    "queue": 0,
+    "queue": 3,
     "onlineSeats": "1(张馨月)",
-    "done": 534,
+    "done": 536,
     "answerRate": 98.05,
     "abandon": 11,
     "voicemail": 0,
@@ -2527,15 +2527,6 @@
   "rate400": 82.9
  },
  "history": [
-  {
-   "ts": 1797352650793,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797352856278,
    "skillRate400": null,
@@ -7020,6 +7011,15 @@
   },
   {
    "ts": 1797435996524,
+   "skillRate400": 87.65,
+   "skillQueue400": 0,
+   "callIn400": 988,
+   "signIn400": 1,
+   "onlineSessions": 759,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797436236817,
    "skillRate400": 87.65,
    "skillQueue400": 0,
    "callIn400": 988,
