@@ -24,18 +24,18 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "load": 71.4,
-    "rate": 83.8,
+    "load": 71.7,
+    "rate": 83.4,
     "lv": 0,
     "rv": 2,
     "src": "周报口径(今实时)",
-    "wDays": 6,
+    "wDays": 7,
     "sum": {
-     "call": 5205,
-     "ans": 4413,
-     "den400": 7287,
-     "on": 4415,
-     "denOn": 7020
+     "call": 6093,
+     "ans": 5141,
+     "den400": 8502,
+     "on": 5002,
+     "denOn": 8010
     },
     "wplan": {
      "days": [
@@ -43,7 +43,8 @@
        "date": "2026-12-19",
        "wd": "周六",
        "turn": 1078,
-       "est": false
+       "est": false,
+       "isToday": true
       }
      ],
      "remainTurn": 1078,
@@ -65,17 +66,17 @@
        "status": "ok"
       }
      ],
-     "todayKey": "2026-12-18",
-     "lastDay": false,
-     "todayIn": 0,
-     "todayAns": 0,
+     "todayKey": "2026-12-19",
+     "lastDay": true,
+     "todayIn": 888,
+     "todayAns": 728,
      "from": "12-19",
      "to": "12-19",
      "weekEnd": "2026-12-19"
     }
    },
-   "ts": 1797607674142,
-   "tsCn": "2026/12/18 23:27:54",
+   "ts": 1797616076603,
+   "tsCn": "2026/12/19 01:47:56",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
@@ -88,8 +89,8 @@
    "vals": {
     "load": 47.7
    },
-   "ts": 1797607674142,
-   "tsCn": "2026/12/18 23:27:54",
+   "ts": 1797616076603,
+   "tsCn": "2026/12/19 01:47:56",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -99,19 +100,19 @@
    "levelName": "低负荷",
    "color": "绿",
    "vals": {
-    "load": 62.9,
+    "load": 62.4,
     "src": "周报口径(今实时)",
-    "wDays": 6,
+    "wDays": 7,
     "sum": {
-     "call": 5205,
-     "ans": 4413,
-     "den400": 7287,
-     "on": 4415,
-     "denOn": 7020
+     "call": 6093,
+     "ans": 5141,
+     "den400": 8502,
+     "on": 5002,
+     "denOn": 8010
     }
    },
-   "ts": 1797607674142,
-   "tsCn": "2026/12/18 23:27:54",
+   "ts": 1797616076603,
+   "tsCn": "2026/12/19 01:47:56",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -129,8 +130,8 @@
     "rv": 1,
     "agents": 2
    },
-   "ts": 1797607674142,
-   "tsCn": "2026/12/18 23:27:54",
+   "ts": 1797616076603,
+   "tsCn": "2026/12/19 01:47:56",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
@@ -150,6 +151,6 @@
    "minLevel": 99
   }
  },
- "updated": "2026/12/18 23:27:54",
- "updatedTs": 1797607674142
+ "updated": "2026/12/19 01:47:56",
+ "updatedTs": 1797616076603
 }
