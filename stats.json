@@ -1,17 +1,17 @@
 {
- "ts": 1797639556868,
- "collectedAtCn": "2026/12/19 08:19:16",
+ "ts": 1797639676580,
+ "collectedAtCn": "2026/12/19 08:21:16",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "3",
+  "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
-  "接通率": "14.49%",
+  "接通率": "16.00%",
   "满意率": "100.00%",
-  "呼入总数": "69",
-  "当前呼入数": "1",
-  "外呼总数": "5",
+  "呼入总数": "75",
+  "当前呼入数": "3",
+  "外呼总数": "6",
   "当前外呼数": "0",
-  "呼入平均通话时长": "00:02:17",
+  "呼入平均通话时长": "00:02:06",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -22,12 +22,12 @@
    "members": "孟佳欢,刘菲,周贝儿,黄天琦",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 5,
+   "todayAnswered": 7,
    "missed": 2,
-   "rate": 71.43,
-   "total": 7,
-   "current": 1,
-   "avgDuration": "00:01:43",
+   "rate": 77.78,
+   "total": 9,
+   "current": 2,
+   "avgDuration": "00:01:34",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -274,10 +274,10 @@
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 10,
+  "answered": 12,
   "missed": 2,
-  "rate": 83.33,
-  "total": 12,
+  "rate": 85.71,
+  "total": 14,
   "queue": 0,
   "signIn": 4
  },
@@ -464,11 +464,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 33,
+   "callIn": 35,
    "ivr": 22,
    "ringMissed": 0,
    "queueAbandon": 2,
-   "answered": 9,
+   "answered": 11,
    "other": 0,
    "transferred": 0
   },
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 4,
-   "ivr": 4,
+   "callIn": 5,
+   "ivr": 5,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1113,11 +1113,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 33,
+    "callIn": 35,
     "ivr": 22,
     "ringMissed": 0,
     "queueAbandon": 2,
-    "answered": 9,
+    "answered": 11,
     "other": 0,
     "transferred": 0
    },
@@ -1132,21 +1132,21 @@
     "transferred": 0
    }
   ],
-  "total": 33,
-  "answered": 9,
+  "total": 35,
+  "answered": 11,
   "ivr": 22,
-  "connectRate": 93.94
+  "connectRate": 94.29
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/19 08:19:16",
-  "total": 18,
+  "at": "2026/12/19 08:21:16",
+  "total": 20,
   "ivr": 7,
-  "answered": 9,
-  "turn": 11,
-  "rate": 81.82,
-  "totalAllDay": 33,
-  "answeredAllDay": 9
+  "answered": 11,
+  "turn": 13,
+  "rate": 84.62,
+  "totalAllDay": 35,
+  "answeredAllDay": 11
  },
  "online": {
   "groups": [
@@ -1474,14 +1474,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 17,
-    "assigned": 12,
-    "current": 12,
+    "sessions": 18,
+    "assigned": 13,
+    "current": 13,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(王鹏,周悬)",
     "done": 0,
-    "answerRate": 70.59,
+    "answerRate": 72.22,
     "abandon": 5,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2514,37 +2514,28 @@
   "date": "2026-12-19",
   "p400": 11,
   "pOn": 2,
-  "cap400": 5,
+  "cap400": 21,
   "capOn": 0,
   "capOnDay": 990,
   "onHoursDay": 33,
-  "in400": 8,
+  "in400": 14,
   "inOn": 0,
-  "load400": 160,
+  "load400": 66.7,
   "loadOn": null,
-  "rate400": 62.5
+  "rate400": 85.7
  },
  "capacity_week": {
   "wDays": 7,
-  "wIn400": 6670,
-  "wAns400": 5493,
+  "wIn400": 6676,
+  "wAns400": 5500,
   "wInOn": 4415,
-  "wExp400": 7022,
+  "wExp400": 7038,
   "wExpOn": 8010,
-  "load400": 95,
+  "load400": 94.9,
   "loadOn": 55.1,
   "rate400": 82.4
  },
  "history": [
-  {
-   "ts": 1797495147033,
-   "skillRate400": 82.02,
-   "skillQueue400": 4,
-   "callIn400": 723,
-   "signIn400": 13,
-   "onlineSessions": 388,
-   "onlineSeat": 2
-  },
   {
    "ts": 1797495260554,
    "skillRate400": 81.82,
@@ -7032,6 +7023,15 @@
    "skillRate400": 83.33,
    "skillQueue400": 0,
    "callIn400": 12,
+   "signIn400": 4,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797639676580,
+   "skillRate400": 85.71,
+   "skillQueue400": 0,
+   "callIn400": 14,
    "signIn400": 4,
    "onlineSessions": 0,
    "onlineSeat": 0
