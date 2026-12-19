@@ -1,13 +1,13 @@
 {
- "ts": 1797687997144,
- "collectedAtCn": "2026/12/19 21:46:37",
+ "ts": 1797688197468,
+ "collectedAtCn": "2026/12/19 21:49:57",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.42%",
   "满意率": "100.00%",
-  "呼入总数": "13158",
+  "呼入总数": "13162",
   "当前呼入数": "0",
   "外呼总数": "3685",
   "当前外呼数": "0",
@@ -1140,7 +1140,7 @@
   "to": "20:30",
   "allDay": 87.36,
   "at": 1797687706500,
-  "agedMin": 6,
+  "agedMin": 10,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1207,7 +1207,7 @@
     "name": "官网严选瑕疵挽单",
     "sessions": 71,
     "assigned": 71,
-    "current": 5,
+    "current": 4,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(丁雅玲)",
@@ -1419,7 +1419,7 @@
     "assigned": 146,
     "current": 13,
     "max": 70,
-    "queue": 0,
+    "queue": 1,
     "onlineSeats": "2(刘梓爱,黄益群)",
     "done": 133,
     "answerRate": 94.81,
@@ -1471,13 +1471,13 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1420,
-    "assigned": 1351,
-    "current": 75,
+    "sessions": 1421,
+    "assigned": 1352,
+    "current": 73,
     "max": 70,
-    "queue": 0,
+    "queue": 1,
     "onlineSeats": "2(刘梓爱,黄益群)",
-    "done": 1186,
+    "done": 1189,
     "answerRate": 95.14,
     "abandon": 69,
     "voicemail": 0,
@@ -1909,7 +1909,7 @@
     "assigned": 499,
     "current": 23,
     "max": 70,
-    "queue": 1,
+    "queue": 2,
     "onlineSeats": "2(刘梓爱,黄益群)",
     "done": 471,
     "answerRate": 96.71,
@@ -2533,15 +2533,6 @@
   "rate400": 82.6
  },
  "history": [
-  {
-   "ts": 1797602025363,
-   "skillRate400": 81.98,
-   "skillQueue400": 0,
-   "callIn400": 888,
-   "signIn400": 2,
-   "onlineSessions": null,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797602452766,
    "skillRate400": 81.98,
@@ -7026,6 +7017,15 @@
   },
   {
    "ts": 1797687997144,
+   "skillRate400": 87.36,
+   "skillQueue400": 0,
+   "callIn400": 989,
+   "signIn400": 1,
+   "onlineSessions": 694,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797688197468,
    "skillRate400": 87.36,
    "skillQueue400": 0,
    "callIn400": 989,
