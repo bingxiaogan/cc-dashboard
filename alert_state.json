@@ -24,17 +24,17 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "load": 71.2,
+    "load": 71.3,
     "rate": 83.8,
     "lv": 0,
     "rv": 2,
     "src": "周报口径(今实时)",
     "wDays": 7,
     "sum": {
-     "call": 5231,
-     "ans": 4437,
-     "den400": 7343,
-     "on": 4416,
+     "call": 5251,
+     "ans": 4455,
+     "den400": 7369,
+     "on": 4430,
      "denOn": 8010
     },
     "wplan": {
@@ -68,29 +68,29 @@
      ],
      "todayKey": "2026-12-19",
      "lastDay": true,
-     "todayIn": 26,
-     "todayAns": 24,
+     "todayIn": 46,
+     "todayAns": 42,
      "from": "12-19",
      "to": "12-19",
      "weekEnd": "2026-12-19"
     }
    },
-   "ts": 1797642358121,
-   "tsCn": "2026/12/19 09:05:58",
+   "ts": 1797642620807,
+   "tsCn": "2026/12/19 09:10:20",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
    "lastAlertTs": 1797292868453
   },
   "onld": {
-   "level": 0,
-   "levelName": "低负荷",
-   "color": "绿",
+   "level": 1,
+   "levelName": "正常",
+   "color": "蓝",
    "vals": {
-    "load": 47.7
+    "load": 100
    },
-   "ts": 1797638517873,
-   "tsCn": "2026/12/19 08:01:57",
+   "ts": 1797642620807,
+   "tsCn": "2026/12/19 09:10:20",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -100,19 +100,19 @@
    "levelName": "低负荷",
    "color": "绿",
    "vals": {
-    "load": 55.1,
+    "load": 55.3,
     "src": "周报口径(今实时)",
     "wDays": 7,
     "sum": {
-     "call": 5231,
-     "ans": 4437,
-     "den400": 7343,
-     "on": 4416,
+     "call": 5251,
+     "ans": 4455,
+     "den400": 7369,
+     "on": 4430,
      "denOn": 8010
     }
    },
-   "ts": 1797642358121,
-   "tsCn": "2026/12/19 09:05:58",
+   "ts": 1797642620807,
+   "tsCn": "2026/12/19 09:10:20",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -130,8 +130,8 @@
     "rv": 1,
     "agents": 2
    },
-   "ts": 1797642358121,
-   "tsCn": "2026/12/19 09:05:58",
+   "ts": 1797642620807,
+   "tsCn": "2026/12/19 09:10:20",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
@@ -151,6 +151,6 @@
    "minLevel": 99
   }
  },
- "updated": "2026/12/19 09:05:58",
- "updatedTs": 1797642358121
+ "updated": "2026/12/19 09:10:20",
+ "updatedTs": 1797642620807
 }
