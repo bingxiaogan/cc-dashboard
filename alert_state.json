@@ -25,16 +25,16 @@
    "color": "蓝",
    "vals": {
     "load": 71.3,
-    "rate": 83.8,
+    "rate": 83.9,
     "lv": 0,
     "rv": 2,
     "src": "周报口径(今实时)",
     "wDays": 7,
     "sum": {
-     "call": 5251,
-     "ans": 4455,
-     "den400": 7369,
-     "on": 4430,
+     "call": 5274,
+     "ans": 4477,
+     "den400": 7400,
+     "on": 4438,
      "denOn": 8010
     },
     "wplan": {
@@ -68,29 +68,29 @@
      ],
      "todayKey": "2026-12-19",
      "lastDay": true,
-     "todayIn": 46,
-     "todayAns": 42,
+     "todayIn": 69,
+     "todayAns": 64,
      "from": "12-19",
      "to": "12-19",
      "weekEnd": "2026-12-19"
     }
    },
-   "ts": 1797643310400,
-   "tsCn": "2026/12/19 09:21:50",
+   "ts": 1797643535256,
+   "tsCn": "2026/12/19 09:25:35",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
    "lastAlertTs": 1797292868453
   },
   "onld": {
-   "level": 1,
-   "levelName": "正常",
-   "color": "蓝",
+   "level": 0,
+   "levelName": "低负荷",
+   "color": "绿",
    "vals": {
-    "load": 100
+    "load": 62.2
    },
-   "ts": 1797643310400,
-   "tsCn": "2026/12/19 09:21:50",
+   "ts": 1797643535256,
+   "tsCn": "2026/12/19 09:25:35",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
@@ -100,19 +100,19 @@
    "levelName": "低负荷",
    "color": "绿",
    "vals": {
-    "load": 55.3,
+    "load": 55.4,
     "src": "周报口径(今实时)",
     "wDays": 7,
     "sum": {
-     "call": 5251,
-     "ans": 4455,
-     "den400": 7369,
-     "on": 4430,
+     "call": 5274,
+     "ans": 4477,
+     "den400": 7400,
+     "on": 4438,
      "denOn": 8010
     }
    },
-   "ts": 1797643310400,
-   "tsCn": "2026/12/19 09:21:50",
+   "ts": 1797643535256,
+   "tsCn": "2026/12/19 09:25:35",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -130,8 +130,8 @@
     "rv": 1,
     "agents": 2
    },
-   "ts": 1797643310400,
-   "tsCn": "2026/12/19 09:21:50",
+   "ts": 1797643535256,
+   "tsCn": "2026/12/19 09:25:35",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
@@ -151,6 +151,6 @@
    "minLevel": 99
   }
  },
- "updated": "2026/12/19 09:21:50",
- "updatedTs": 1797643310400
+ "updated": "2026/12/19 09:25:35",
+ "updatedTs": 1797643535256
 }
