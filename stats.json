@@ -1,13 +1,13 @@
 {
- "ts": 1797870891674,
- "collectedAtCn": "2026/12/22 00:34:51",
+ "ts": 1797871091581,
+ "collectedAtCn": "2026/12/22 00:38:11",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "0%",
-  "呼入总数": "4",
+  "呼入总数": "5",
   "当前呼入数": "0",
   "外呼总数": "0",
   "当前外呼数": "0",
@@ -207,8 +207,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 3,
-   "ivr": 3,
+   "callIn": 4,
+   "ivr": 4,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -851,8 +851,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 3,
-    "ivr": 3,
+    "callIn": 4,
+    "ivr": 4,
     "ringMissed": 0,
     "queueAbandon": 0,
     "answered": 0,
@@ -870,9 +870,9 @@
     "transferred": 0
    }
   ],
-  "total": 4,
+  "total": 5,
   "answered": 0,
-  "ivr": 4,
+  "ivr": 5,
   "connectRate": 100
  },
  "online": {
@@ -2199,36 +2199,12 @@
  "satisfaction": null,
  "attendance": {
   "today": "2026-12-21",
-  "duty400": [
-   "马艳",
-   "王雅雯",
-   "胡洁",
-   "王轩",
-   "彭静",
-   "程露芹",
-   "王婧",
-   "许玉娟"
-  ],
-  "dutyOnline": [
-   "陈孝正",
-   "翁艾佳"
-  ],
+  "duty400": [],
+  "dutyOnline": [],
   "on400": [],
-  "off400": [
-   "马艳",
-   "王雅雯",
-   "胡洁",
-   "王轩",
-   "彭静",
-   "程露芹",
-   "王婧",
-   "许玉娟"
-  ],
+  "off400": [],
   "onOnline": [],
-  "offOnline": [
-   "陈孝正",
-   "翁艾佳"
-  ]
+  "offOnline": []
  },
  "capacity": {
   "date": "2026-12-21",
@@ -2256,15 +2232,6 @@
   "rate400": 78.3
  },
  "history": [
-  {
-   "ts": 1797788794960,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797788994811,
    "skillRate400": null,
@@ -6749,6 +6716,15 @@
   },
   {
    "ts": 1797870891674,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797871091581,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
