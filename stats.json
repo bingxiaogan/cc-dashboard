@@ -1,13 +1,13 @@
 {
- "ts": 1797865486152,
- "collectedAtCn": "2026/12/21 23:04:46",
+ "ts": 1797865605696,
+ "collectedAtCn": "2026/12/21 23:06:45",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.83%",
   "满意率": "99.89%",
-  "呼入总数": "12803",
+  "呼入总数": "12805",
   "当前呼入数": "0",
   "外呼总数": "3936",
   "当前外呼数": "0",
@@ -744,8 +744,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 196,
-   "ivr": 83,
+   "callIn": 198,
+   "ivr": 85,
    "ringMissed": 1,
    "queueAbandon": 14,
    "answered": 109,
@@ -1136,7 +1136,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/21 23:04:46",
+  "at": "2026/12/21 23:06:45",
   "total": 1823,
   "ivr": 863,
   "answered": 786,
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 81.35,
   "at": 1797864887148,
-  "agedMin": 10,
+  "agedMin": 12,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1221,9 +1221,9 @@
    },
    {
     "name": "官网严选瑕疵挽单",
-    "sessions": 98,
-    "assigned": 98,
-    "current": 4,
+    "sessions": 99,
+    "assigned": 99,
+    "current": 5,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(小与)",
@@ -1489,11 +1489,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1480,
     "assigned": 1461,
-    "current": 29,
+    "current": 28,
     "max": 35,
     "queue": 0,
     "onlineSeats": "1(刘亚森)",
-    "done": 1322,
+    "done": 1323,
     "answerRate": 98.72,
     "abandon": 19,
     "voicemail": 0,
@@ -2542,15 +2542,6 @@
   "rate400": 78.3
  },
  "history": [
-  {
-   "ts": 1797782231100,
-   "skillRate400": 80.85,
-   "skillQueue400": 0,
-   "callIn400": 1488,
-   "signIn400": 2,
-   "onlineSessions": 863,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797782765599,
    "skillRate400": null,
@@ -7035,6 +7026,15 @@
   },
   {
    "ts": 1797865486152,
+   "skillRate400": 81.35,
+   "skillQueue400": 0,
+   "callIn400": 1260,
+   "signIn400": 1,
+   "onlineSessions": 836,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797865605696,
    "skillRate400": 81.35,
    "skillQueue400": 0,
    "callIn400": 1260,
