@@ -1,13 +1,13 @@
 {
- "ts": 1797865757443,
- "collectedAtCn": "2026/12/21 23:09:17",
+ "ts": 1797865997185,
+ "collectedAtCn": "2026/12/21 23:13:17",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
-  "接通率": "17.83%",
+  "接通率": "17.82%",
   "满意率": "99.89%",
-  "呼入总数": "12807",
+  "呼入总数": "12809",
   "当前呼入数": "0",
   "外呼总数": "3936",
   "当前外呼数": "0",
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1749,
-   "ivr": 832,
+   "callIn": 1750,
+   "ivr": 833,
    "ringMissed": 4,
    "queueAbandon": 162,
    "answered": 752,
@@ -1110,8 +1110,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1749,
-    "ivr": 832,
+    "callIn": 1750,
+    "ivr": 833,
     "ringMissed": 4,
     "queueAbandon": 162,
     "answered": 752,
@@ -1129,20 +1129,20 @@
     "transferred": 0
    }
   ],
-  "total": 1851,
+  "total": 1852,
   "answered": 787,
-  "ivr": 890,
+  "ivr": 891,
   "connectRate": 90.6
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/21 23:09:17",
-  "total": 1823,
-  "ivr": 863,
+  "at": "2026/12/21 23:13:17",
+  "total": 1824,
+  "ivr": 864,
   "answered": 786,
   "turn": 960,
   "rate": 81.88,
-  "totalAllDay": 1851,
+  "totalAllDay": 1852,
   "answeredAllDay": 787
  },
  "call400Work": {
@@ -1156,7 +1156,7 @@
   "to": "20:30",
   "allDay": 81.35,
   "at": 1797865667433,
-  "agedMin": 2,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1223,11 +1223,11 @@
     "name": "官网严选瑕疵挽单",
     "sessions": 100,
     "assigned": 100,
-    "current": 6,
+    "current": 4,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(小与)",
-    "done": 14,
+    "done": 15,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1487,13 +1487,13 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1482,
-    "assigned": 1463,
-    "current": 27,
+    "sessions": 1485,
+    "assigned": 1466,
+    "current": 28,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(刘亚森,刘谊鸽)",
-    "done": 1326,
+    "done": 1328,
     "answerRate": 98.72,
     "abandon": 19,
     "voicemail": 0,
@@ -1921,13 +1921,13 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 578,
-    "assigned": 574,
-    "current": 18,
+    "sessions": 580,
+    "assigned": 576,
+    "current": 17,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(刘亚森,刘谊鸽)",
-    "done": 548,
+    "done": 551,
     "answerRate": 99.31,
     "abandon": 4,
     "voicemail": 0,
@@ -2542,24 +2542,6 @@
   "rate400": 78.3
  },
  "history": [
-  {
-   "ts": 1797782965847,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1797783165496,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797783419406,
    "skillRate400": null,
@@ -7035,6 +7017,24 @@
   },
   {
    "ts": 1797865757443,
+   "skillRate400": 81.35,
+   "skillQueue400": 0,
+   "callIn400": 1260,
+   "signIn400": 1,
+   "onlineSessions": 836,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797865877166,
+   "skillRate400": 81.35,
+   "skillQueue400": 0,
+   "callIn400": 1260,
+   "signIn400": 1,
+   "onlineSessions": 836,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1797865997185,
    "skillRate400": 81.35,
    "skillQueue400": 0,
    "callIn400": 1260,
