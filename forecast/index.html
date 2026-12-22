@@ -162,6 +162,7 @@
   #planTbl tbody tr.sel{background:rgba(147,197,253,.13);box-shadow:inset 3px 0 0 var(--accent)}
   #planTbl tbody tr.sel td:first-child{color:var(--accent);font-weight:600}
   td.wk{color:var(--warn)}
+  .of{font-size:10px;opacity:.6;margin-left:4px;font-weight:400}
   .tip{position:fixed;pointer-events:none;background:#0b1220;border:1px solid var(--line);
        border-radius:6px;padding:7px 10px;font-size:12px;line-height:1.6;opacity:0;
        transition:opacity .12s;z-index:99;white-space:nowrap}
@@ -923,15 +924,28 @@ function renderPlan() {
   }
   const nFc = PLAN.days.filter(d => d.orders_src === '货量预测').length;
   const avgAll = (PLAN.days.reduce((a, d) => a + (d.avg_hours || 11), 0) / PLAN.days.length).toFixed(1);
-  // 订单量来源：人工下发的货量预测版本（cargo_override）优先，其未覆盖的日期才回落自动抓取的看板快照。
-  // 2026-09-18 加 —— 运营侧现在按节假日单独下发货量表，来源必须说准，否则页面上写着旧快照会误导。
+  // 订单量来源：2026-12-22 起「运营《目标拆解》」与「风控 V11 模型」逐日取量小者（pick_min），
+  // 由 plan.json 每日 orders_from 标明当天用了哪边；之前日期仍是下发版覆盖。
   const ov = PLAN.cargo_override;
-  const nOv = ov ? PLAN.days.filter(x => x.date >= ov.from && x.date <= ov.to).length : 0;
-  const ovName = ov ? String(ov.source).replace(/\.xlsx$/, '') : '';
-  const cargoSrcTxt = (ov && nOv)
-    ? '<b>' + ovName + '</b>（覆盖 ' + nOv + '/' + PLAN.days.length + ' 天）'
-    : '<b>' + (PLAN.cargo_src || '风控人效预测看板') + '</b>' +
-      (PLAN.cargo_snapshot ? '（快照 ' + PLAN.cargo_snapshot + '）' : '');
+  let nOv = 0, cargoSrcTxt;
+  if (ov && ov.mode === 'pick_min') {
+    const ovDays = PLAN.days.filter(x => x.orders_from === '目标拆解');
+    const nPick = ovDays.length;
+    const nModel = PLAN.days.filter(x => x.orders_from === 'V11模型').length;
+    const nExt = PLAN.days.filter(x => /周内中位/.test(x.orders_from || '')).length;
+    nOv = nPick;
+    cargoSrcTxt = (ov.pick_min_from || '') + ' 起逐日取小（目标拆解 vs V11 模型）：<b>' +
+      (ov.label || '运营《目标拆解》') + '</b> ' + nPick + ' 天' +
+      (nPick ? '（' + ovDays.map(x => x.date.slice(5)).join('、') + '）' : '') +
+      '　其余 <b>' + (ov.model_label || '风控 V11 模型') + '</b> ' + nModel + ' 天' +
+      (nExt ? '（另 ' + nExt + ' 天为 2027 年按模型同周几中位外推）' : '');
+  } else {
+    nOv = ov ? PLAN.days.filter(x => x.date >= ov.from && x.date <= ov.to).length : 0;
+    cargoSrcTxt = (ov && nOv)
+      ? '<b>' + String(ov.source).replace(/\.xlsx$/, '') + '</b>（覆盖 ' + nOv + '/' + PLAN.days.length + ' 天）'
+      : '<b>' + (PLAN.cargo_src || '风控人效预测看板') + '</b>' +
+        (PLAN.cargo_snapshot ? '（快照 ' + PLAN.cargo_snapshot + '）' : '');
+  }
   $('planSub').innerHTML = '订单量：' + cargoSrcTxt +
     '　·　<b>需求人力</b> = 转人工量 ÷ <b>' + CAP + ' 通/人/时</b> ÷ 人均出勤 <b>' + avgAll + ' h</b>（向上取整）' +
     '　·　<b>出勤人力</b> = <b>' + (PLAN_MODE === 'schedule' ? 'HR 班表出勤人数' : '运营分时段表（折人数）') + '</b>' +
@@ -954,11 +968,16 @@ function renderPlan() {
     const ratio = needPh ? onPh / needPh * 100 : null;
     const gc = gap < 0 ? 'gap-bad' : (gap > 0 ? 'gap-good' : '');
     const rc = ratio === null ? '' : (ratio < 98 ? 'load-hot' : '');
+    // 当天订单量来自哪个目标（逐日取小的胜出方）：目标拆解 → 拆解 / V11 模型 → 模型
+    const ofTag = d.orders_from === '目标拆解' ? '拆解'
+      : (/V11|周内中位/.test(d.orders_from || '') ? '模型' : '');
+    const ofTip = ofTag ? ' title="逐日取小（目标拆解 vs V11 模型，取订单量小者）· 本日来自 ' + d.orders_from + '"' : '';
     const tip = (PLAN_MODE === 'schedule' && names.length)
       ? ' title="班表 ' + names.length + ' 人（人均 ' + avgH + ' h）：' + names.join('、') + '"' : '';
     h += '<tr data-d="' + d.date + '"' + tip + '><td>' + d.date.slice(5) + '</td>' +
          '<td class="' + (/六|日/.test(d.wd) ? 'wk' : '') + '">' + d.wd + '</td>' +
-         '<td>' + fmt(d.orders) + '</td><td>' + fmt(d.inbound) + '</td><td>' + fmt(d.turn) + '</td>' +
+         '<td>' + fmt(d.orders) + (ofTag ? '<span class="of"' + ofTip + '>' + ofTag + '</span>' : '') + '</td>' +
+         '<td>' + fmt(d.inbound) + '</td><td>' + fmt(d.turn) + '</td>' +
          '<td>' + needHc + '</td><td>' + onHc + '</td>' +
          '<td class="' + gc + '">' + (gap > 0 ? '+' : '') + gap + '</td>' +
          '<td class="' + rc + '">' + (ratio === null ? '-' : ratio.toFixed(0) + '%') + '</td></tr>';
