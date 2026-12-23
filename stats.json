@@ -1,14 +1,14 @@
 {
- "ts": 1798034485805,
- "collectedAtCn": "2026/12/23 22:01:25",
+ "ts": 1798034605382,
+ "collectedAtCn": "2026/12/23 22:03:25",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
-  "接通率": "16.55%",
+  "接通率": "16.54%",
   "满意率": "99.87%",
-  "呼入总数": "12256",
-  "当前呼入数": "0",
+  "呼入总数": "12258",
+  "当前呼入数": "1",
   "外呼总数": "4110",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:44",
@@ -1169,7 +1169,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/23 22:01:25",
+  "at": "2026/12/23 22:03:25",
   "total": 1629,
   "ivr": 792,
   "answered": 751,
@@ -1189,7 +1189,7 @@
   "to": "20:30",
   "allDay": 84.22,
   "at": 1798034008638,
-  "agedMin": 8,
+  "agedMin": 10,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1464,14 +1464,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 135,
-    "assigned": 133,
-    "current": 6,
+    "sessions": 136,
+    "assigned": 134,
+    "current": 7,
     "max": 35,
     "queue": 6,
     "onlineSeats": "1(张慧敏)",
     "done": 127,
-    "answerRate": 98.52,
+    "answerRate": 98.53,
     "abandon": 2,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1522,11 +1522,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1488,
     "assigned": 1435,
-    "current": 54,
+    "current": 50,
     "max": 35,
-    "queue": 37,
+    "queue": 39,
     "onlineSeats": "1(张慧敏)",
-    "done": 1297,
+    "done": 1301,
     "answerRate": 96.44,
     "abandon": 53,
     "voicemail": 0,
@@ -2581,15 +2581,6 @@
   "rate400": 79.1
  },
  "history": [
-  {
-   "ts": 1797960653275,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 2,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797960774919,
    "skillRate400": null,
@@ -7074,6 +7065,15 @@
   },
   {
    "ts": 1798034485805,
+   "skillRate400": 84.22,
+   "skillQueue400": 0,
+   "callIn400": 1166,
+   "signIn400": 2,
+   "onlineSessions": 696,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798034605382,
    "skillRate400": 84.22,
    "skillQueue400": 0,
    "callIn400": 1166,
