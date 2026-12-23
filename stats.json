@@ -1,14 +1,14 @@
 {
- "ts": 1798039307893,
- "collectedAtCn": "2026/12/23 23:21:47",
+ "ts": 1798039427369,
+ "collectedAtCn": "2026/12/23 23:23:47",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
-  "接通率": "16.49%",
+  "接通率": "16.48%",
   "满意率": "99.87%",
-  "呼入总数": "12302",
-  "当前呼入数": "1",
+  "呼入总数": "12303",
+  "当前呼入数": "0",
   "外呼总数": "4110",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:44",
@@ -912,7 +912,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/23 23:21:47",
+  "at": "2026/12/23 23:23:47",
   "total": 1645,
   "ivr": 808,
   "answered": 751,
@@ -932,7 +932,7 @@
   "to": "20:30",
   "allDay": 24.1,
   "at": 1798038703415,
-  "agedMin": 10,
+  "agedMin": 12,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1263,15 +1263,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1574,
-    "assigned": 1514,
-    "current": 58,
+    "sessions": 1582,
+    "assigned": 1521,
+    "current": 63,
     "max": 70,
-    "queue": 30,
+    "queue": 22,
     "onlineSeats": "2(张慧敏,刘谊鸽)",
-    "done": 1372,
-    "answerRate": 96.19,
-    "abandon": 60,
+    "done": 1374,
+    "answerRate": 96.14,
+    "abandon": 61,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2324,15 +2324,6 @@
   "rate400": 79.1
  },
  "history": [
-  {
-   "ts": 1797966660314,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797966783502,
    "skillRate400": null,
@@ -6817,6 +6808,15 @@
   },
   {
    "ts": 1798039307893,
+   "skillRate400": 24.1,
+   "skillQueue400": 0,
+   "callIn400": 83,
+   "signIn400": 1,
+   "onlineSessions": 696,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798039427369,
    "skillRate400": 24.1,
    "skillQueue400": 0,
    "callIn400": 83,
