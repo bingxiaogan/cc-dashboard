@@ -1,14 +1,14 @@
 {
- "ts": 1798034098648,
- "collectedAtCn": "2026/12/23 21:54:58",
+ "ts": 1798034218083,
+ "collectedAtCn": "2026/12/23 21:56:58",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
   "接通率": "16.56%",
   "满意率": "99.87%",
-  "呼入总数": "12246",
-  "当前呼入数": "1",
+  "呼入总数": "12249",
+  "当前呼入数": "0",
   "外呼总数": "4109",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:44",
@@ -866,8 +866,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 942,
-   "ivr": 942,
+   "callIn": 945,
+   "ivr": 945,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1169,7 +1169,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/23 21:54:58",
+  "at": "2026/12/23 21:56:58",
   "total": 1628,
   "ivr": 791,
   "answered": 751,
@@ -1189,7 +1189,7 @@
   "to": "20:30",
   "allDay": 84.22,
   "at": 1798034008638,
-  "agedMin": 2,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1466,11 +1466,11 @@
     "name": "官网严选寄卖售后咨询",
     "sessions": 135,
     "assigned": 133,
-    "current": 8,
+    "current": 6,
     "max": 35,
     "queue": 5,
     "onlineSeats": "1(张慧敏)",
-    "done": 125,
+    "done": 127,
     "answerRate": 98.52,
     "abandon": 2,
     "voicemail": 0,
@@ -1520,15 +1520,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1482,
+    "sessions": 1486,
     "assigned": 1433,
-    "current": 71,
+    "current": 67,
     "max": 35,
     "queue": 33,
     "onlineSeats": "1(张慧敏)",
-    "done": 1278,
-    "answerRate": 96.69,
-    "abandon": 49,
+    "done": 1282,
+    "answerRate": 96.43,
+    "abandon": 53,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -1956,11 +1956,11 @@
     "name": "官网严选自营售前咨询",
     "sessions": 474,
     "assigned": 461,
-    "current": 23,
+    "current": 21,
     "max": 35,
     "queue": 8,
     "onlineSeats": "1(张慧敏)",
-    "done": 433,
+    "done": 435,
     "answerRate": 97.26,
     "abandon": 13,
     "voicemail": 0,
@@ -2563,11 +2563,11 @@
   "capOn": 660,
   "capOnDay": 660,
   "onHoursDay": 22,
-  "in400": 83,
+  "in400": 1166,
   "inOn": 696,
-  "load400": 5.8,
+  "load400": 81.5,
   "loadOn": 105.5,
-  "rate400": 24.1
+  "rate400": 84.2
  },
  "capacity_week": {
   "wDays": 4,
@@ -2581,15 +2581,6 @@
   "rate400": 79.1
  },
  "history": [
-  {
-   "ts": 1797960200887,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 2,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797960322362,
    "skillRate400": null,
@@ -7074,6 +7065,15 @@
   },
   {
    "ts": 1798034098648,
+   "skillRate400": 84.22,
+   "skillQueue400": 0,
+   "callIn400": 1166,
+   "signIn400": 2,
+   "onlineSessions": 696,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798034218083,
    "skillRate400": 84.22,
    "skillQueue400": 0,
    "callIn400": 1166,
