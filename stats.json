@@ -1,6 +1,6 @@
 {
- "ts": 1797999248537,
- "collectedAtCn": "2026/12/23 12:14:08",
+ "ts": 1797999508337,
+ "collectedAtCn": "2026/12/23 12:18:28",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "47",
@@ -1182,7 +1182,7 @@
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2026/12/23 12:14:08",
+  "at": "2026/12/23 12:18:28",
   "total": 592,
   "ivr": 265,
   "answered": 292,
@@ -1201,8 +1201,8 @@
   "from": "09:00",
   "to": "11:00",
   "allDay": 85.75,
-  "at": 1797998510300,
-  "agedMin": 13,
+  "at": 1797999305127,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -2576,46 +2576,28 @@
   "date": "2026-12-23",
   "p400": 11,
   "pOn": 2,
-  "cap400": 417,
-  "capOn": 180,
+  "cap400": 449,
+  "capOn": 196,
   "capOnDay": 660,
   "onHoursDay": 22,
-  "in400": 433,
-  "inOn": 182,
-  "load400": 103.8,
-  "loadOn": 101.1,
-  "rate400": 85.9
+  "in400": 442,
+  "inOn": 187,
+  "load400": 98.4,
+  "loadOn": 95.4,
+  "rate400": 85.7
  },
  "capacity_week": {
   "wDays": 4,
-  "wIn400": 4572,
-  "wAns400": 3588,
-  "wInOn": 2622,
-  "wExp400": 3927,
+  "wIn400": 4581,
+  "wAns400": 3595,
+  "wInOn": 2627,
+  "wExp400": 3959,
   "wExpOn": 3540,
-  "load400": 116.4,
-  "loadOn": 74.1,
+  "load400": 115.7,
+  "loadOn": 74.2,
   "rate400": 78.5
  },
  "history": [
-  {
-   "ts": 1797919619855,
-   "skillRate400": 76.9,
-   "skillQueue400": 0,
-   "callIn400": 593,
-   "signIn400": 12,
-   "onlineSessions": 306,
-   "onlineSeat": 2
-  },
-  {
-   "ts": 1797919734012,
-   "skillRate400": 77.14,
-   "skillQueue400": 0,
-   "callIn400": 595,
-   "signIn400": 12,
-   "onlineSessions": 309,
-   "onlineSeat": 0
-  },
   {
    "ts": 1797919900948,
    "skillRate400": 76.74,
@@ -7091,6 +7073,24 @@
   },
   {
    "ts": 1797999248537,
+   "skillRate400": 85.75,
+   "skillQueue400": 0,
+   "callIn400": 442,
+   "signIn400": 15,
+   "onlineSessions": 187,
+   "onlineSeat": 1
+  },
+  {
+   "ts": 1797999395162,
+   "skillRate400": 85.75,
+   "skillQueue400": 0,
+   "callIn400": 442,
+   "signIn400": 15,
+   "onlineSessions": 187,
+   "onlineSeat": 1
+  },
+  {
+   "ts": 1797999508337,
    "skillRate400": 85.75,
    "skillQueue400": 0,
    "callIn400": 442,
