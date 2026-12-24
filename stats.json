@@ -1,6 +1,6 @@
 {
- "ts": 1798122486342,
- "collectedAtCn": "2026/12/24 22:28:06",
+ "ts": 1798122638131,
+ "collectedAtCn": "2026/12/24 22:30:38",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
@@ -1169,7 +1169,7 @@
  },
  "callRtWork": {
   "from": "08:03",
-  "at": "2026/12/24 22:28:06",
+  "at": "2026/12/24 22:30:38",
   "total": 1496,
   "ivr": 731,
   "answered": 694,
@@ -1188,8 +1188,8 @@
   "from": "08:00",
   "to": "20:30",
   "allDay": 85.35,
-  "at": 1798121770044,
-  "agedMin": 12,
+  "at": 1798122548112,
+  "agedMin": 2,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1466,11 +1466,11 @@
     "name": "官网严选寄卖售后咨询",
     "sessions": 160,
     "assigned": 147,
-    "current": 6,
+    "current": 4,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(陈可,张慧敏)",
-    "done": 140,
+    "done": 142,
     "answerRate": 91.88,
     "abandon": 13,
     "voicemail": 0,
@@ -1522,11 +1522,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1350,
     "assigned": 1273,
-    "current": 16,
+    "current": 15,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(陈可,张慧敏)",
-    "done": 1142,
+    "done": 1143,
     "answerRate": 94.3,
     "abandon": 77,
     "voicemail": 0,
@@ -2583,15 +2583,6 @@
   "rate400": 80.2
  },
  "history": [
-  {
-   "ts": 1798055110985,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798055230392,
    "skillRate400": null,
@@ -7076,6 +7067,15 @@
   },
   {
    "ts": 1798122486342,
+   "skillRate400": 85.35,
+   "skillQueue400": 0,
+   "callIn400": 1092,
+   "signIn400": 2,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798122638131,
    "skillRate400": 85.35,
    "skillQueue400": 0,
    "callIn400": 1092,
