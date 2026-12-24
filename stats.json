@@ -1,17 +1,17 @@
 {
- "ts": 1798073124399,
- "collectedAtCn": "2026/12/24 08:45:24",
+ "ts": 1798073244802,
+ "collectedAtCn": "2026/12/24 08:47:24",
  "overview": {
   "总排队数": "1",
-  "坐席空闲数": "5",
+  "坐席空闲数": "8",
   "坐席忙碌数": "0 (0)",
-  "接通率": "18.29%",
+  "接通率": "18.89%",
   "满意率": "216.67%",
-  "呼入总数": "175",
-  "当前呼入数": "4",
-  "外呼总数": "27",
-  "当前外呼数": "1",
-  "呼入平均通话时长": "00:02:51",
+  "呼入总数": "180",
+  "当前呼入数": "5",
+  "外呼总数": "28",
+  "当前外呼数": "0",
+  "呼入平均通话时长": "00:02:41",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -21,12 +21,12 @@
    "signIn": 5,
    "members": "孟佳欢,刘菲,周贝儿,黄天琦,魏梦飞",
    "ring": 0,
-   "queue": 0,
+   "queue": 1,
    "todayAnswered": 23,
    "missed": 2,
-   "rate": 92,
-   "total": 25,
-   "current": 1,
+   "rate": 88.46,
+   "total": 26,
+   "current": 2,
    "avgDuration": "00:03:04",
    "transferIn": 0,
    "transferOut": 0
@@ -66,8 +66,8 @@
   {
    "name": "分类回收400-4品牌活动",
    "idleSeats": 0,
-   "signIn": 1,
-   "members": "李彤",
+   "signIn": 2,
+   "members": "李彤,梁鑫怡",
    "ring": 0,
    "queue": 0,
    "todayAnswered": 0,
@@ -181,13 +181,13 @@
    "signIn": 5,
    "members": "孟佳欢,刘菲,周贝儿,黄天琦,魏梦飞",
    "ring": 0,
-   "queue": 1,
-   "todayAnswered": 2,
+   "queue": 0,
+   "todayAnswered": 4,
    "missed": 0,
-   "rate": 66.67,
-   "total": 3,
-   "current": 1,
-   "avgDuration": "00:01:31",
+   "rate": 100,
+   "total": 4,
+   "current": 2,
+   "avgDuration": "00:00:46",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -242,8 +242,8 @@
   {
    "name": "95分类回收400-4品牌活动",
    "idleSeats": 0,
-   "signIn": 1,
-   "members": "李彤",
+   "signIn": 2,
+   "members": "李彤,梁鑫怡",
    "ring": 0,
    "queue": 0,
    "todayAnswered": 0,
@@ -306,12 +306,12 @@
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 32,
+  "answered": 34,
   "missed": 5,
-  "rate": 84.21,
-  "total": 38,
+  "rate": 85,
+  "total": 40,
   "queue": 1,
-  "signIn": 6
+  "signIn": 7
  },
  "services": [
   {
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 81,
-   "ivr": 50,
+   "callIn": 85,
+   "ivr": 52,
    "ringMissed": 0,
    "queueAbandon": 5,
-   "answered": 26,
+   "answered": 28,
    "other": 0,
    "transferred": 0
   },
@@ -1121,7 +1121,8 @@
   "周贝儿",
   "黄天琦",
   "魏梦飞",
-  "李彤"
+  "李彤",
+  "梁鑫怡"
  ],
  "keyServices": {
   "list": [
@@ -1147,11 +1148,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 81,
-    "ivr": 50,
+    "callIn": 85,
+    "ivr": 52,
     "ringMissed": 0,
     "queueAbandon": 5,
-    "answered": 26,
+    "answered": 28,
     "other": 0,
     "transferred": 0
    },
@@ -1166,21 +1167,21 @@
     "transferred": 0
    }
   ],
-  "total": 82,
-  "answered": 26,
-  "ivr": 51,
-  "connectRate": 93.9
+  "total": 86,
+  "answered": 28,
+  "ivr": 53,
+  "connectRate": 94.19
  },
  "callRtWork": {
   "from": "08:03",
-  "at": "2026/12/24 08:45:24",
-  "total": 55,
-  "ivr": 25,
-  "answered": 25,
-  "turn": 30,
-  "rate": 83.33,
-  "totalAllDay": 82,
-  "answeredAllDay": 26
+  "at": "2026/12/24 08:47:24",
+  "total": 59,
+  "ivr": 27,
+  "answered": 27,
+  "turn": 32,
+  "rate": 84.38,
+  "totalAllDay": 86,
+  "answeredAllDay": 28
  },
  "online": {
   "groups": [
@@ -1452,14 +1453,14 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 7,
-    "assigned": 3,
-    "current": 3,
+    "sessions": 8,
+    "assigned": 4,
+    "current": 4,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(张馨月,黄益群)",
     "done": 0,
-    "answerRate": 42.86,
+    "answerRate": 50,
     "abandon": 4,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2572,15 +2573,6 @@
   "rate400": 79.2
  },
  "history": [
-  {
-   "ts": 1798002973296,
-   "skillRate400": 85.31,
-   "skillQueue400": 0,
-   "callIn400": 531,
-   "signIn400": 14,
-   "onlineSessions": 257,
-   "onlineSeat": 2
-  },
   {
    "ts": 1798003091370,
    "skillRate400": 85.21,
@@ -7069,6 +7061,15 @@
    "skillQueue400": 1,
    "callIn400": 38,
    "signIn400": 6,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798073244802,
+   "skillRate400": 85,
+   "skillQueue400": 1,
+   "callIn400": 40,
+   "signIn400": 7,
    "onlineSessions": 0,
    "onlineSeat": 0
   }
