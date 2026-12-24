@@ -1,16 +1,16 @@
 {
- "ts": 1798118727845,
- "collectedAtCn": "2026/12/24 21:25:27",
+ "ts": 1798118847939,
+ "collectedAtCn": "2026/12/24 21:27:27",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "3",
+  "坐席空闲数": "4",
   "坐席忙碌数": "0 (0)",
   "接通率": "16.81%",
   "满意率": "99.65%",
-  "呼入总数": "12424",
-  "当前呼入数": "2",
+  "呼入总数": "12425",
+  "当前呼入数": "0",
   "外呼总数": "3986",
-  "当前外呼数": "1",
+  "当前外呼数": "0",
   "呼入平均通话时长": "00:02:43",
   "AI通话数": "0 (3)"
  },
@@ -480,8 +480,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1422,
-   "ivr": 688,
+   "callIn": 1423,
+   "ivr": 689,
    "ringMissed": 6,
    "queueAbandon": 63,
    "answered": 665,
@@ -1127,8 +1127,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1422,
-    "ivr": 688,
+    "callIn": 1423,
+    "ivr": 689,
     "ringMissed": 6,
     "queueAbandon": 63,
     "answered": 665,
@@ -1146,20 +1146,20 @@
     "transferred": 0
    }
   ],
-  "total": 1500,
+  "total": 1501,
   "answered": 695,
-  "ivr": 734,
+  "ivr": 735,
   "connectRate": 95.27
  },
  "callRtWork": {
   "from": "08:03",
-  "at": "2026/12/24 21:25:27",
-  "total": 1473,
-  "ivr": 708,
+  "at": "2026/12/24 21:27:27",
+  "total": 1474,
+  "ivr": 709,
   "answered": 694,
   "turn": 765,
   "rate": 90.72,
-  "totalAllDay": 1500,
+  "totalAllDay": 1501,
   "answeredAllDay": 695
  },
  "call400Work": {
@@ -1173,7 +1173,7 @@
   "to": "20:30",
   "allDay": 85.35,
   "at": 1798118637826,
-  "agedMin": 2,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1345,7 +1345,7 @@
     "done": 30,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 1,
+    "voicemail": 2,
     "satisfactionRate": 100
    },
    {
@@ -1506,11 +1506,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1335,
     "assigned": 1259,
-    "current": 77,
+    "current": 74,
     "max": 70,
-    "queue": 13,
+    "queue": 14,
     "onlineSeats": "2(张慧敏,陈可)",
-    "done": 1072,
+    "done": 1075,
     "answerRate": 94.31,
     "abandon": 76,
     "voicemail": 0,
@@ -1674,11 +1674,11 @@
     "name": "多品类黄金回收技能组",
     "sessions": 40,
     "assigned": 40,
-    "current": 4,
+    "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 36,
+    "done": 40,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 4,
@@ -1940,11 +1940,11 @@
     "name": "官网严选自营售前咨询",
     "sessions": 459,
     "assigned": 435,
-    "current": 27,
+    "current": 25,
     "max": 70,
     "queue": 3,
     "onlineSeats": "2(张慧敏,陈可)",
-    "done": 404,
+    "done": 406,
     "answerRate": 94.77,
     "abandon": 24,
     "voicemail": 0,
@@ -2568,15 +2568,6 @@
   "rate400": 80.2
  },
  "history": [
-  {
-   "ts": 1798051024072,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798051232330,
    "skillRate400": null,
@@ -7061,6 +7052,15 @@
   },
   {
    "ts": 1798118727845,
+   "skillRate400": 85.35,
+   "skillQueue400": 0,
+   "callIn400": 1092,
+   "signIn400": 2,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798118847939,
    "skillRate400": 85.35,
    "skillQueue400": 0,
    "callIn400": 1092,
