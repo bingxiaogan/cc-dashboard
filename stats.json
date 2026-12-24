@@ -1,13 +1,13 @@
 {
- "ts": 1798128709935,
- "collectedAtCn": "2026/12/25 00:11:49",
+ "ts": 1798128829303,
+ "collectedAtCn": "2026/12/25 00:13:49",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
-  "接通率": "16.66%",
+  "接通率": "0%",
   "满意率": "99.65%",
-  "呼入总数": "0",
+  "呼入总数": "1",
   "当前呼入数": "0",
   "外呼总数": "0",
   "当前外呼数": "0",
@@ -480,8 +480,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1068,17 +1068,17 @@
    },
    {
     "name": "抖音售后",
-    "sessions": 33,
-    "assigned": 33,
+    "sessions": 0,
+    "assigned": 0,
     "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 33,
-    "answerRate": 100,
+    "done": 0,
+    "answerRate": 0,
     "abandon": 0,
-    "voicemail": 4,
-    "satisfactionRate": 100
+    "voicemail": 2,
+    "satisfactionRate": 0
    },
    {
     "name": "严选腕表-夜间留言",
@@ -2299,15 +2299,6 @@
   "rate400": 80.2
  },
  "history": [
-  {
-   "ts": 1798061723593,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798061842977,
    "skillRate400": null,
@@ -6792,6 +6783,15 @@
   },
   {
    "ts": 1798128709935,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 1,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798128829303,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
