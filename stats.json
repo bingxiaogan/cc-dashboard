@@ -1,14 +1,14 @@
 {
- "ts": 1798123271442,
- "collectedAtCn": "2026/12/24 22:41:11",
+ "ts": 1798123542614,
+ "collectedAtCn": "2026/12/24 22:45:42",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "16.69%",
   "满意率": "99.65%",
-  "呼入总数": "12509",
-  "当前呼入数": "0",
+  "呼入总数": "12511",
+  "当前呼入数": "1",
   "外呼总数": "3989",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:43",
@@ -696,8 +696,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 276,
-   "ivr": 194,
+   "callIn": 277,
+   "ivr": 195,
    "ringMissed": 1,
    "queueAbandon": 17,
    "answered": 67,
@@ -776,8 +776,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 165,
-   "ivr": 67,
+   "callIn": 166,
+   "ivr": 68,
    "ringMissed": 1,
    "queueAbandon": 14,
    "answered": 87,
@@ -1169,7 +1169,7 @@
  },
  "callRtWork": {
   "from": "08:03",
-  "at": "2026/12/24 22:41:11",
+  "at": "2026/12/24 22:45:42",
   "total": 1496,
   "ivr": 731,
   "answered": 694,
@@ -1188,8 +1188,8 @@
   "from": "08:00",
   "to": "20:30",
   "allDay": 85.35,
-  "at": 1798122548112,
-  "agedMin": 12,
+  "at": 1798123333222,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1522,11 +1522,11 @@
     "name": "官网严选自营售后咨询",
     "sessions": 1350,
     "assigned": 1273,
-    "current": 10,
+    "current": 9,
     "max": 35,
     "queue": 0,
     "onlineSeats": "1(张慧敏)",
-    "done": 1148,
+    "done": 1149,
     "answerRate": 94.3,
     "abandon": 77,
     "voicemail": 0,
@@ -1954,14 +1954,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 467,
-    "assigned": 443,
-    "current": 5,
+    "sessions": 468,
+    "assigned": 444,
+    "current": 6,
     "max": 35,
     "queue": 0,
     "onlineSeats": "1(张慧敏)",
     "done": 434,
-    "answerRate": 94.86,
+    "answerRate": 94.87,
     "abandon": 24,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2583,24 +2583,6 @@
   "rate400": 80.2
  },
  "history": [
-  {
-   "ts": 1798055952238,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1798056071587,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798056279573,
    "skillRate400": null,
@@ -7076,6 +7058,24 @@
   },
   {
    "ts": 1798123271442,
+   "skillRate400": 85.35,
+   "skillQueue400": 0,
+   "callIn400": 1092,
+   "signIn400": 2,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798123423240,
+   "skillRate400": 85.35,
+   "skillQueue400": 0,
+   "callIn400": 1092,
+   "signIn400": 2,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798123542614,
    "skillRate400": 85.35,
    "skillQueue400": 0,
    "callIn400": 1092,
