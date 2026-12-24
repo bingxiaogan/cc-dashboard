@@ -1,13 +1,13 @@
 {
- "ts": 1798129670694,
- "collectedAtCn": "2026/12/25 00:27:50",
+ "ts": 1798129998028,
+ "collectedAtCn": "2026/12/25 00:33:18",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "99.65%",
-  "呼入总数": "2",
+  "呼入总数": "4",
   "当前呼入数": "0",
   "外呼总数": "0",
   "当前外呼数": "0",
@@ -240,8 +240,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 2,
+   "ivr": 2,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -886,8 +886,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 0,
-    "ivr": 0,
+    "callIn": 2,
+    "ivr": 2,
     "ringMissed": 0,
     "queueAbandon": 0,
     "answered": 0,
@@ -905,10 +905,10 @@
     "transferred": 0
    }
   ],
-  "total": 0,
+  "total": 2,
   "answered": 0,
-  "ivr": 0,
-  "connectRate": null
+  "ivr": 2,
+  "connectRate": 100
  },
  "online": {
   "groups": [
@@ -1180,15 +1180,15 @@
    },
    {
     "name": "官网严选寄卖售后咨询",
-    "sessions": 160,
-    "assigned": 147,
+    "sessions": 0,
+    "assigned": 0,
     "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 146,
-    "answerRate": 91.88,
-    "abandon": 13,
+    "done": 0,
+    "answerRate": 0,
+    "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -1236,15 +1236,15 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 1350,
-    "assigned": 1273,
-    "current": 3,
+    "sessions": 0,
+    "assigned": 0,
+    "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 1154,
-    "answerRate": 94.3,
-    "abandon": 77,
+    "done": 0,
+    "answerRate": 0,
+    "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -1544,14 +1544,14 @@
    },
    {
     "name": "官网严选寄卖售前咨询",
-    "sessions": 19,
-    "assigned": 19,
+    "sessions": 0,
+    "assigned": 0,
     "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 19,
-    "answerRate": 100,
+    "done": 0,
+    "answerRate": 0,
     "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1656,29 +1656,29 @@
    },
    {
     "name": "官网严选-夜间留言",
-    "sessions": 3,
-    "assigned": 3,
+    "sessions": 0,
+    "assigned": 0,
     "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 3,
-    "answerRate": 100,
+    "done": 0,
+    "answerRate": 0,
     "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 470,
-    "assigned": 446,
+    "sessions": 0,
+    "assigned": 0,
     "current": 0,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 442,
-    "answerRate": 94.89,
-    "abandon": 24,
+    "done": 0,
+    "answerRate": 0,
+    "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0
    },
@@ -2299,24 +2299,6 @@
   "rate400": 80.2
  },
  "history": [
-  {
-   "ts": 1798062684081,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1798062803519,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798063011521,
    "skillRate400": null,
@@ -6792,6 +6774,24 @@
   },
   {
    "ts": 1798129670694,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 1,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798129878673,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 1,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798129998028,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
