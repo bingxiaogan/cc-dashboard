@@ -1,13 +1,13 @@
 {
- "ts": 1798126958008,
- "collectedAtCn": "2026/12/24 23:42:38",
+ "ts": 1798127077379,
+ "collectedAtCn": "2026/12/24 23:44:37",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "16.67%",
   "满意率": "99.65%",
-  "呼入总数": "12530",
+  "呼入总数": "12531",
   "当前呼入数": "0",
   "外呼总数": "3989",
   "当前外呼数": "0",
@@ -696,8 +696,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 279,
-   "ivr": 197,
+   "callIn": 280,
+   "ivr": 198,
    "ringMissed": 1,
    "queueAbandon": 17,
    "answered": 67,
@@ -1169,7 +1169,7 @@
  },
  "callRtWork": {
   "from": "08:03",
-  "at": "2026/12/24 23:42:38",
+  "at": "2026/12/24 23:44:37",
   "total": 1504,
   "ivr": 739,
   "answered": 694,
@@ -1189,7 +1189,7 @@
   "to": "20:30",
   "allDay": 85.35,
   "at": 1798126473629,
-  "agedMin": 8,
+  "agedMin": 10,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1466,11 +1466,11 @@
     "name": "官网严选寄卖售后咨询",
     "sessions": 160,
     "assigned": 147,
-    "current": 1,
+    "current": 0,
     "max": 35,
     "queue": 0,
     "onlineSeats": "1(张慧敏)",
-    "done": 145,
+    "done": 146,
     "answerRate": 91.88,
     "abandon": 13,
     "voicemail": 0,
@@ -2583,15 +2583,6 @@
   "rate400": 80.2
  },
  "history": [
-  {
-   "ts": 1798059884350,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798060040020,
    "skillRate400": null,
@@ -7076,6 +7067,15 @@
   },
   {
    "ts": 1798126958008,
+   "skillRate400": 85.35,
+   "skillQueue400": 0,
+   "callIn400": 1092,
+   "signIn400": 2,
+   "onlineSessions": 709,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798127077379,
    "skillRate400": 85.35,
    "skillQueue400": 0,
    "callIn400": 1092,
