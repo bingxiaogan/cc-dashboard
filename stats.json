@@ -1,17 +1,17 @@
 {
- "ts": 1798072794515,
- "collectedAtCn": "2026/12/24 08:39:54",
+ "ts": 1798072915098,
+ "collectedAtCn": "2026/12/24 08:41:55",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "4",
+  "坐席空闲数": "6",
   "坐席忙碌数": "0 (0)",
-  "接通率": "20.28%",
+  "接通率": "19.74%",
   "满意率": "240.00%",
-  "呼入总数": "143",
-  "当前呼入数": "3",
+  "呼入总数": "152",
+  "当前呼入数": "6",
   "外呼总数": "19",
-  "当前外呼数": "1",
-  "呼入平均通话时长": "00:02:36",
+  "当前外呼数": "0",
+  "呼入平均通话时长": "00:02:37",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -22,12 +22,12 @@
    "members": "孟佳欢,刘菲,周贝儿,黄天琦,魏梦飞",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 20,
+   "todayAnswered": 21,
    "missed": 1,
-   "rate": 95.24,
-   "total": 21,
+   "rate": 95.45,
+   "total": 22,
    "current": 3,
-   "avgDuration": "00:02:44",
+   "avgDuration": "00:02:46",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -306,10 +306,10 @@
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 29,
+  "answered": 30,
   "missed": 4,
-  "rate": 87.88,
-  "total": 33,
+  "rate": 88.24,
+  "total": 34,
   "queue": 0,
   "signIn": 6
  },
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 63,
-   "ivr": 35,
+   "callIn": 66,
+   "ivr": 37,
    "ringMissed": 0,
    "queueAbandon": 4,
-   "answered": 24,
+   "answered": 25,
    "other": 0,
    "transferred": 0
   },
@@ -666,8 +666,8 @@
   },
   {
    "service": "88236609(88236609)",
-   "callIn": 3,
-   "ivr": 3,
+   "callIn": 4,
+   "ivr": 4,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -736,8 +736,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 9,
-   "ivr": 9,
+   "callIn": 10,
+   "ivr": 10,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1147,11 +1147,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 63,
-    "ivr": 35,
+    "callIn": 66,
+    "ivr": 37,
     "ringMissed": 0,
     "queueAbandon": 4,
-    "answered": 24,
+    "answered": 25,
     "other": 0,
     "transferred": 0
    },
@@ -1166,21 +1166,21 @@
     "transferred": 0
    }
   ],
-  "total": 64,
-  "answered": 24,
-  "ivr": 36,
-  "connectRate": 93.75
+  "total": 67,
+  "answered": 25,
+  "ivr": 38,
+  "connectRate": 94.03
  },
  "callRtWork": {
   "from": "08:03",
-  "at": "2026/12/24 08:39:54",
-  "total": 37,
-  "ivr": 10,
-  "answered": 23,
-  "turn": 27,
-  "rate": 85.19,
-  "totalAllDay": 64,
-  "answeredAllDay": 24
+  "at": "2026/12/24 08:41:55",
+  "total": 40,
+  "ivr": 12,
+  "answered": 24,
+  "turn": 28,
+  "rate": 85.71,
+  "totalAllDay": 67,
+  "answeredAllDay": 25
  },
  "online": {
   "groups": [
@@ -1508,14 +1508,14 @@
    },
    {
     "name": "官网严选自营售后咨询",
-    "sessions": 43,
-    "assigned": 22,
-    "current": 21,
+    "sessions": 44,
+    "assigned": 23,
+    "current": 22,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(张馨月,黄益群)",
     "done": 1,
-    "answerRate": 51.16,
+    "answerRate": 52.27,
     "abandon": 21,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -1942,14 +1942,14 @@
    },
    {
     "name": "官网严选自营售前咨询",
-    "sessions": 21,
-    "assigned": 14,
-    "current": 14,
+    "sessions": 22,
+    "assigned": 15,
+    "current": 15,
     "max": 70,
     "queue": 0,
     "onlineSeats": "2(张馨月,黄益群)",
     "done": 0,
-    "answerRate": 66.67,
+    "answerRate": 68.18,
     "abandon": 7,
     "voicemail": 0,
     "satisfactionRate": 0
@@ -2572,15 +2572,6 @@
   "rate400": 79.2
  },
  "history": [
-  {
-   "ts": 1798002698012,
-   "skillRate400": 85.2,
-   "skillQueue400": 0,
-   "callIn400": 527,
-   "signIn400": 15,
-   "onlineSessions": 250,
-   "onlineSeat": 2
-  },
   {
    "ts": 1798002832433,
    "skillRate400": 85.26,
@@ -7068,6 +7059,15 @@
    "skillRate400": 87.88,
    "skillQueue400": 0,
    "callIn400": 33,
+   "signIn400": 6,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798072915098,
+   "skillRate400": 88.24,
+   "skillQueue400": 0,
+   "callIn400": 34,
    "signIn400": 6,
    "onlineSessions": 0,
    "onlineSeat": 0
