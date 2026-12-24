@@ -5,15 +5,15 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "load": 56.1,
+    "load": null,
     "rate": 89.6,
     "rateTag": "工时口径08:00起 至 20:30 · 全天40.35%",
     "rateAllDay": 40.35,
     "lv": 0,
     "rv": 1
    },
-   "ts": 1798127891623,
-   "tsCn": "2026/12/24 23:58:11",
+   "ts": 1798128011017,
+   "tsCn": "2026/12/25 00:00:11",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
@@ -24,27 +24,21 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "load": 72.7,
-    "rate": 82.9,
+    "load": 73.5,
+    "rate": 82.4,
     "lv": 0,
     "rv": 2,
     "src": "周报口径(今实时)",
-    "wDays": 5,
+    "wDays": 6,
     "sum": {
-     "call": 5006,
-     "ans": 4202,
+     "call": 5063,
+     "ans": 4225,
      "den400": 6885,
-     "on": 3947,
-     "denOn": 3300
+     "on": 4656,
+     "denOn": 3960
     },
     "wplan": {
      "days": [
-      {
-       "date": "2026-12-25",
-       "wd": "周五",
-       "turn": 875,
-       "est": false
-      },
       {
        "date": "2026-12-26",
        "wd": "周六",
@@ -52,38 +46,36 @@
        "est": false
       }
      ],
-     "remainTurn": 1713,
+     "remainTurn": 838,
      "targets": [
       {
        "tgt": 80,
-       "rate": 68.5,
+       "rate": 59.2,
        "perDay": [
-        600,
-        575
+        497
        ],
        "status": "ok"
       },
       {
        "tgt": 85,
-       "rate": 88.1,
+       "rate": 94.4,
        "perDay": [
-        771,
-        739
+        792
        ],
        "status": "ok"
       }
      ],
-     "todayKey": "2026-12-24",
+     "todayKey": "2026-12-25",
      "lastDay": false,
      "todayIn": 0,
      "todayAns": 0,
-     "from": "12-25",
+     "from": "12-26",
      "to": "12-26",
      "weekEnd": "2026-12-26"
     }
    },
-   "ts": 1798127891623,
-   "tsCn": "2026/12/24 23:58:11",
+   "ts": 1798128011017,
+   "tsCn": "2026/12/25 00:00:11",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
@@ -107,19 +99,19 @@
    "levelName": "一级",
    "color": "黄",
    "vals": {
-    "load": 119.6,
+    "load": 117.6,
     "src": "周报口径(今实时)",
-    "wDays": 5,
+    "wDays": 6,
     "sum": {
-     "call": 5006,
-     "ans": 4202,
+     "call": 5063,
+     "ans": 4225,
      "den400": 6885,
-     "on": 3947,
-     "denOn": 3300
+     "on": 4656,
+     "denOn": 3960
     }
    },
-   "ts": 1798127891623,
-   "tsCn": "2026/12/24 23:58:11",
+   "ts": 1798128011017,
+   "tsCn": "2026/12/25 00:00:11",
    "lastLevel": 2,
    "muted": true,
    "minLevel": 99
@@ -137,8 +129,8 @@
     "rv": 2,
     "agents": 2
    },
-   "ts": 1798127891623,
-   "tsCn": "2026/12/24 23:58:11",
+   "ts": 1798128011017,
+   "tsCn": "2026/12/25 00:00:11",
    "lastLevel": 2,
    "muted": true,
    "minLevel": 99
@@ -158,6 +150,6 @@
    "minLevel": 99
   }
  },
- "updated": "2026/12/24 23:58:11",
- "updatedTs": 1798127891623
+ "updated": "2026/12/25 00:00:11",
+ "updatedTs": 1798128011017
 }
