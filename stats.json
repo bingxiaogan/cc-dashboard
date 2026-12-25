@@ -1,16 +1,16 @@
 {
- "ts": 1798205743680,
- "collectedAtCn": "2026/12/25 21:35:43",
+ "ts": 1798205943518,
+ "collectedAtCn": "2026/12/25 21:39:03",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "17.30%",
   "满意率": "100.00%",
-  "呼入总数": "11776",
+  "呼入总数": "11784",
   "当前呼入数": "0",
   "外呼总数": "4134",
-  "当前外呼数": "0",
+  "当前外呼数": "22",
   "呼入平均通话时长": "00:02:36",
   "AI通话数": "0 (3)"
  },
@@ -1157,7 +1157,7 @@
   "to": "20:30",
   "allDay": 87.89,
   "at": 1798204997649,
-  "agedMin": 14,
+  "agedMin": 17,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1329,7 +1329,7 @@
     "done": 40,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 2,
+    "voicemail": 3,
     "satisfactionRate": 100
    },
    {
@@ -1931,7 +1931,7 @@
     "done": 9,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 40,
+    "voicemail": 41,
     "satisfactionRate": 0
    },
    {
@@ -2546,15 +2546,6 @@
   "rate400": 80.5
  },
  "history": [
-  {
-   "ts": 1798130392367,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 709,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798130511768,
    "skillRate400": null,
@@ -7039,6 +7030,15 @@
   },
   {
    "ts": 1798205743680,
+   "skillRate400": 87.89,
+   "skillQueue400": 0,
+   "callIn400": 999,
+   "signIn400": 2,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798205943518,
    "skillRate400": 87.89,
    "skillQueue400": 0,
    "callIn400": 999,
