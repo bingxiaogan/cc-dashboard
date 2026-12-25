@@ -1,6 +1,6 @@
 {
- "ts": 1798187651597,
- "collectedAtCn": "2026/12/25 16:34:11",
+ "ts": 1798187771423,
+ "collectedAtCn": "2026/12/25 16:36:11",
  "overview": {
   "总排队数": "1",
   "坐席空闲数": "41",
@@ -1180,7 +1180,7 @@
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/25 16:34:11",
+  "at": "2026/12/25 16:36:11",
   "total": 1055,
   "ivr": 496,
   "answered": 482,
@@ -1200,7 +1200,7 @@
   "to": "15:30",
   "allDay": 80.89,
   "at": 1798187399759,
-  "agedMin": 4,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1461,9 +1461,9 @@
    },
    {
     "name": "寄卖-爱果",
-    "sessions": 15,
-    "assigned": 15,
-    "current": 1,
+    "sessions": 16,
+    "assigned": 16,
+    "current": 2,
     "max": 198,
     "queue": 0,
     "onlineSeats": "2(月文,于慧敏)",
@@ -1813,11 +1813,11 @@
     "name": "寄卖商服",
     "sessions": 132,
     "assigned": 132,
-    "current": 5,
+    "current": 4,
     "max": 198,
     "queue": 0,
     "onlineSeats": "2(月文,于慧敏)",
-    "done": 127,
+    "done": 128,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -2567,37 +2567,28 @@
   "date": "2026-12-25",
   "p400": 9,
   "pOn": 2,
-  "cap400": 764,
-  "capOn": 440,
+  "cap400": 791,
+  "capOn": 457,
   "capOnDay": 660,
   "onHoursDay": 22,
-  "in400": 784,
+  "in400": 806,
   "inOn": 0,
-  "load400": 102.6,
+  "load400": 101.9,
   "loadOn": 0,
-  "rate400": 81
+  "rate400": 80.9
  },
  "capacity_week": {
   "wDays": 6,
-  "wIn400": 7181,
-  "wAns400": 5765,
+  "wIn400": 7203,
+  "wAns400": 5782,
   "wInOn": 4575,
-  "wExp400": 7264,
+  "wExp400": 7291,
   "wExpOn": 4860,
-  "load400": 98.9,
+  "load400": 98.8,
   "loadOn": 94.1,
   "rate400": 80.3
  },
  "history": [
-  {
-   "ts": 1798118575699,
-   "skillRate400": 85.35,
-   "skillQueue400": 0,
-   "callIn400": 1092,
-   "signIn400": 2,
-   "onlineSessions": 709,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798118727845,
    "skillRate400": 85.35,
@@ -7082,6 +7073,15 @@
   },
   {
    "ts": 1798187651597,
+   "skillRate400": 80.89,
+   "skillQueue400": 0,
+   "callIn400": 806,
+   "signIn400": 13,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798187771423,
    "skillRate400": 80.89,
    "skillQueue400": 0,
    "callIn400": 806,
