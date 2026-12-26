@@ -1,17 +1,17 @@
 {
- "ts": 1798262652218,
- "collectedAtCn": "2026/12/26 13:24:12",
+ "ts": 1798262772814,
+ "collectedAtCn": "2026/12/26 13:26:12",
  "overview": {
-  "总排队数": "1",
-  "坐席空闲数": "44",
+  "总排队数": "4",
+  "坐席空闲数": "40",
   "坐席忙碌数": "0 (0)",
-  "接通率": "15.84%",
+  "接通率": "15.87%",
   "满意率": "99.79%",
-  "呼入总数": "6618",
-  "当前呼入数": "13",
-  "外呼总数": "1372",
-  "当前外呼数": "50",
-  "呼入平均通话时长": "00:02:22",
+  "呼入总数": "6654",
+  "当前呼入数": "19",
+  "外呼总数": "1381",
+  "当前外呼数": "38",
+  "呼入平均通话时长": "00:02:21",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -21,12 +21,12 @@
    "signIn": 8,
    "members": "王轩,程露芹,许玉娟,彭静,胡洁,朱静珏,马艳,郑好",
    "ring": 0,
-   "queue": 1,
+   "queue": 2,
    "todayAnswered": 213,
    "missed": 42,
-   "rate": 83.2,
-   "total": 246,
-   "current": 12,
+   "rate": 82.88,
+   "total": 247,
+   "current": 13,
    "avgDuration": "00:02:55",
    "transferIn": 12,
    "transferOut": 0
@@ -65,7 +65,7 @@
   },
   {
    "name": "分类回收400-4品牌活动",
-   "idleSeats": 0,
+   "idleSeats": 1,
    "signIn": 1,
    "members": "李彤",
    "ring": 0,
@@ -241,7 +241,7 @@
   },
   {
    "name": "95分类回收400-4品牌活动",
-   "idleSeats": 0,
+   "idleSeats": 1,
    "signIn": 1,
    "members": "李彤",
    "ring": 0,
@@ -293,24 +293,24 @@
    "signIn": 8,
    "members": "王轩,程露芹,许玉娟,彭静,胡洁,朱静珏,马艳,郑好",
    "ring": 0,
-   "queue": 0,
-   "todayAnswered": 105,
+   "queue": 1,
+   "todayAnswered": 106,
    "missed": 45,
-   "rate": 70,
-   "total": 146,
+   "rate": 69.74,
+   "total": 148,
    "current": 14,
-   "avgDuration": "00:02:33",
+   "avgDuration": "00:02:35",
    "transferIn": 1,
    "transferOut": 0
   }
  ],
  "skillSummary": {
-  "idleSeats": 0,
-  "answered": 454,
+  "idleSeats": 2,
+  "answered": 455,
   "missed": 164,
-  "rate": 75.79,
-  "total": 599,
-  "queue": 1,
+  "rate": 75.58,
+  "total": 602,
+  "queue": 3,
   "signIn": 9
  },
  "services": [
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 748,
-   "ivr": 337,
+   "callIn": 758,
+   "ivr": 345,
    "ringMissed": 2,
-   "queueAbandon": 95,
-   "answered": 314,
+   "queueAbandon": 96,
+   "answered": 315,
    "other": 0,
    "transferred": 0
   },
@@ -556,8 +556,8 @@
   },
   {
    "service": "88236634(88236634)",
-   "callIn": 25,
-   "ivr": 25,
+   "callIn": 26,
+   "ivr": 26,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -726,21 +726,21 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 144,
-   "ivr": 66,
+   "callIn": 145,
+   "ivr": 65,
    "ringMissed": 0,
    "queueAbandon": 2,
-   "answered": 78,
+   "answered": 80,
    "other": 0,
    "transferred": 2
   },
   {
    "service": "81198(上门按键转接)",
    "callIn": 171,
-   "ivr": 102,
+   "ivr": 101,
    "ringMissed": 0,
    "queueAbandon": 3,
-   "answered": 68,
+   "answered": 69,
    "other": 0,
    "transferred": 2
   },
@@ -866,8 +866,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 262,
-   "ivr": 262,
+   "callIn": 266,
+   "ivr": 266,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1150,11 +1150,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 748,
-    "ivr": 337,
+    "callIn": 758,
+    "ivr": 345,
     "ringMissed": 2,
-    "queueAbandon": 95,
-    "answered": 314,
+    "queueAbandon": 96,
+    "answered": 315,
     "other": 0,
     "transferred": 0
    },
@@ -1169,21 +1169,21 @@
     "transferred": 0
    }
   ],
-  "total": 780,
-  "answered": 331,
-  "ivr": 349,
-  "connectRate": 87.18
+  "total": 790,
+  "answered": 332,
+  "ivr": 357,
+  "connectRate": 87.22
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/26 13:24:12",
-  "total": 757,
-  "ivr": 327,
-  "answered": 330,
-  "turn": 430,
-  "rate": 76.74,
-  "totalAllDay": 780,
-  "answeredAllDay": 331
+  "at": "2026/12/26 13:26:12",
+  "total": 767,
+  "ivr": 335,
+  "answered": 331,
+  "turn": 432,
+  "rate": 76.62,
+  "totalAllDay": 790,
+  "answeredAllDay": 332
  },
  "call400Work": {
   "rate": 79.15,
@@ -1194,9 +1194,9 @@
   "slots": 8,
   "from": "09:00",
   "to": "12:30",
-  "allDay": 75.79,
+  "allDay": 75.58,
   "at": 1798262440505,
-  "agedMin": 4,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1359,9 +1359,9 @@
    },
    {
     "name": "抖音售后",
-    "sessions": 15,
-    "assigned": 15,
-    "current": 4,
+    "sessions": 16,
+    "assigned": 16,
+    "current": 5,
     "max": 99,
     "queue": 0,
     "onlineSeats": "1(售后管家-拍拍)",
@@ -1807,9 +1807,9 @@
    },
    {
     "name": "寄卖商服",
-    "sessions": 68,
-    "assigned": 68,
-    "current": 3,
+    "sessions": 69,
+    "assigned": 69,
+    "current": 4,
     "max": 198,
     "queue": 0,
     "onlineSeats": "2(月文,于慧敏)",
@@ -1970,7 +1970,7 @@
     "done": 0,
     "answerRate": 0,
     "abandon": 0,
-    "voicemail": 5,
+    "voicemail": 6,
     "satisfactionRate": 0
    },
    {
@@ -2582,15 +2582,6 @@
   "rate400": 80.3
  },
  "history": [
-  {
-   "ts": 1798173800772,
-   "skillRate400": 80.18,
-   "skillQueue400": 0,
-   "callIn400": 449,
-   "signIn400": 11,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798173921735,
    "skillRate400": 80.35,
@@ -7078,6 +7069,15 @@
    "skillRate400": 75.79,
    "skillQueue400": 1,
    "callIn400": 599,
+   "signIn400": 9,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798262772814,
+   "skillRate400": 75.58,
+   "skillQueue400": 3,
+   "callIn400": 602,
    "signIn400": 9,
    "onlineSessions": 0,
    "onlineSeat": 0
