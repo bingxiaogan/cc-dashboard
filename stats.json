@@ -1,17 +1,17 @@
 {
- "ts": 1798243849113,
- "collectedAtCn": "2026/12/26 08:10:49",
+ "ts": 1798244088024,
+ "collectedAtCn": "2026/12/26 08:14:48",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "5",
+  "坐席空闲数": "4",
   "坐席忙碌数": "0 (0)",
-  "接通率": "8.70%",
+  "接通率": "9.21%",
   "满意率": "100.00%",
-  "呼入总数": "69",
-  "当前呼入数": "2",
-  "外呼总数": "0",
-  "当前外呼数": "0",
-  "呼入平均通话时长": "00:02:04",
+  "呼入总数": "76",
+  "当前呼入数": "5",
+  "外呼总数": "3",
+  "当前外呼数": "1",
+  "呼入平均通话时长": "00:02:05",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -22,12 +22,12 @@
    "members": "王轩,许玉娟,彭静,爱分类支援1",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 5,
+   "todayAnswered": 6,
    "missed": 0,
    "rate": 100,
-   "total": 5,
+   "total": 6,
    "current": 2,
-   "avgDuration": "00:01:44",
+   "avgDuration": "00:01:49",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -274,10 +274,10 @@
  ],
  "skillSummary": {
   "idleSeats": 16,
-  "answered": 6,
+  "answered": 7,
   "missed": 1,
-  "rate": 85.71,
-  "total": 7,
+  "rate": 87.5,
+  "total": 8,
   "queue": 0,
   "signIn": 4
  },
@@ -464,11 +464,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 30,
-   "ivr": 24,
+   "callIn": 34,
+   "ivr": 27,
    "ringMissed": 0,
    "queueAbandon": 1,
-   "answered": 5,
+   "answered": 6,
    "other": 0,
    "transferred": 0
   },
@@ -1113,11 +1113,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 30,
-    "ivr": 24,
+    "callIn": 34,
+    "ivr": 27,
     "ringMissed": 0,
     "queueAbandon": 1,
-    "answered": 5,
+    "answered": 6,
     "other": 0,
     "transferred": 0
    },
@@ -1132,21 +1132,21 @@
     "transferred": 0
    }
   ],
-  "total": 31,
-  "answered": 5,
-  "ivr": 25,
-  "connectRate": 96.77
+  "total": 35,
+  "answered": 6,
+  "ivr": 28,
+  "connectRate": 97.14
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/26 08:10:49",
-  "total": 8,
-  "ivr": 3,
-  "answered": 4,
-  "turn": 5,
-  "rate": 80,
-  "totalAllDay": 31,
-  "answeredAllDay": 5
+  "at": "2026/12/26 08:14:48",
+  "total": 12,
+  "ivr": 6,
+  "answered": 5,
+  "turn": 6,
+  "rate": 83.33,
+  "totalAllDay": 35,
+  "answeredAllDay": 6
  },
  "online": {
   "groups": [
@@ -2530,24 +2530,6 @@
   "rate400": 80.5
  },
  "history": [
-  {
-   "ts": 1798154513353,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 709,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1798154668955,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 1,
-   "onlineSessions": 709,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798154788729,
    "skillRate400": null,
@@ -7026,6 +7008,24 @@
    "skillRate400": 85.71,
    "skillQueue400": 0,
    "callIn400": 7,
+   "signIn400": 4,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798243968444,
+   "skillRate400": 87.5,
+   "skillQueue400": 0,
+   "callIn400": 8,
+   "signIn400": 4,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798244088024,
+   "skillRate400": 87.5,
+   "skillQueue400": 0,
+   "callIn400": 8,
    "signIn400": 4,
    "onlineSessions": 0,
    "onlineSeat": 0
