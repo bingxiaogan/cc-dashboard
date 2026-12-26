@@ -1,13 +1,13 @@
 {
- "ts": 1798327302883,
- "collectedAtCn": "2026/12/27 07:21:42",
+ "ts": 1798327495143,
+ "collectedAtCn": "2026/12/27 07:24:55",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "0%",
-  "呼入总数": "34",
+  "呼入总数": "35",
   "当前呼入数": "0",
   "外呼总数": "0",
   "当前外呼数": "0",
@@ -145,6 +145,22 @@
   },
   {
    "name": "分类回收400-10青年用户客服组",
+   "idleSeats": 0,
+   "signIn": 1,
+   "members": "周贝儿",
+   "ring": 0,
+   "queue": 0,
+   "todayAnswered": 0,
+   "missed": 0,
+   "rate": 0,
+   "total": 0,
+   "current": 0,
+   "avgDuration": "00:00:00",
+   "transferIn": 0,
+   "transferOut": 0
+  },
+  {
+   "name": "分类回收400-11老年用户客服组",
    "idleSeats": 0,
    "signIn": 1,
    "members": "周贝儿",
@@ -2475,15 +2491,6 @@
   "rate400": 80.4
  },
  "history": [
-  {
-   "ts": 1798246215878,
-   "skillRate400": 81.25,
-   "skillQueue400": 0,
-   "callIn400": 32,
-   "signIn400": 7,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798246425298,
    "skillRate400": 80,
@@ -6968,6 +6975,15 @@
   },
   {
    "ts": 1798327302883,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 1,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798327495143,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
