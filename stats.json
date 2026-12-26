@@ -1,16 +1,16 @@
 {
- "ts": 1798259762583,
- "collectedAtCn": "2026/12/26 12:36:02",
+ "ts": 1798259883030,
+ "collectedAtCn": "2026/12/26 12:38:03",
  "overview": {
-  "总排队数": "0",
-  "坐席空闲数": "43",
+  "总排队数": "1",
+  "坐席空闲数": "44",
   "坐席忙碌数": "0 (0)",
-  "接通率": "15.18%",
+  "接通率": "15.22%",
   "满意率": "99.76%",
-  "呼入总数": "5990",
-  "当前呼入数": "19",
-  "外呼总数": "1202",
-  "当前外呼数": "30",
+  "呼入总数": "6020",
+  "当前呼入数": "18",
+  "外呼总数": "1203",
+  "当前外呼数": "22",
   "呼入平均通话时长": "00:02:19",
   "AI通话数": "0 (3)"
  },
@@ -20,14 +20,14 @@
    "idleSeats": 0,
    "signIn": 9,
    "members": "王轩,程露芹,许玉娟,彭静,爱分类支援1,胡洁,朱静珏,马艳,郑好",
-   "ring": 1,
-   "queue": 0,
-   "todayAnswered": 189,
-   "missed": 26,
-   "rate": 87.91,
-   "total": 205,
-   "current": 11,
-   "avgDuration": "00:02:54",
+   "ring": 0,
+   "queue": 1,
+   "todayAnswered": 191,
+   "missed": 25,
+   "rate": 88.02,
+   "total": 207,
+   "current": 13,
+   "avgDuration": "00:02:52",
    "transferIn": 11,
    "transferOut": 0
   },
@@ -134,12 +134,12 @@
    "members": "王轩,程露芹,许玉娟,彭静,爱分类支援1,胡洁,朱静珏,马艳,郑好",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 73,
+   "todayAnswered": 74,
    "missed": 25,
-   "rate": 74.49,
-   "total": 98,
-   "current": 2,
-   "avgDuration": "00:02:04",
+   "rate": 74.75,
+   "total": 99,
+   "current": 1,
+   "avgDuration": "00:02:07",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -186,8 +186,8 @@
    "missed": 2,
    "rate": 91.3,
    "total": 23,
-   "current": 1,
-   "avgDuration": "00:03:01",
+   "current": 0,
+   "avgDuration": "00:03:04",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -298,19 +298,19 @@
    "missed": 35,
    "rate": 72,
    "total": 122,
-   "current": 12,
-   "avgDuration": "00:02:33",
+   "current": 11,
+   "avgDuration": "00:02:34",
    "transferIn": 1,
    "transferOut": 0
   }
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 400,
-  "missed": 126,
-  "rate": 78.9,
-  "total": 507,
-  "queue": 0,
+  "answered": 403,
+  "missed": 125,
+  "rate": 79.02,
+  "total": 510,
+  "queue": 1,
   "signIn": 10
  },
  "services": [
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 632,
-   "ivr": 284,
-   "ringMissed": 3,
+   "callIn": 637,
+   "ivr": 287,
+   "ringMissed": 2,
    "queueAbandon": 71,
-   "answered": 274,
+   "answered": 277,
    "other": 0,
    "transferred": 0
   },
@@ -696,11 +696,11 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 107,
+   "callIn": 108,
    "ivr": 74,
    "ringMissed": 0,
    "queueAbandon": 4,
-   "answered": 30,
+   "answered": 31,
    "other": 0,
    "transferred": 1
   },
@@ -736,11 +736,11 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 146,
-   "ivr": 85,
-   "ringMissed": 1,
+   "callIn": 147,
+   "ivr": 86,
+   "ringMissed": 0,
    "queueAbandon": 3,
-   "answered": 59,
+   "answered": 60,
    "other": 0,
    "transferred": 2
   },
@@ -776,8 +776,8 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 73,
-   "ivr": 33,
+   "callIn": 75,
+   "ivr": 35,
    "ringMissed": 0,
    "queueAbandon": 3,
    "answered": 40,
@@ -866,8 +866,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 191,
-   "ivr": 191,
+   "callIn": 196,
+   "ivr": 196,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1151,11 +1151,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 632,
-    "ivr": 284,
-    "ringMissed": 3,
+    "callIn": 637,
+    "ivr": 287,
+    "ringMissed": 2,
     "queueAbandon": 71,
-    "answered": 274,
+    "answered": 277,
     "other": 0,
     "transferred": 0
    },
@@ -1170,21 +1170,21 @@
     "transferred": 0
    }
   ],
-  "total": 657,
-  "answered": 287,
-  "ivr": 294,
-  "connectRate": 88.43
+  "total": 662,
+  "answered": 290,
+  "ivr": 297,
+  "connectRate": 88.67
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/26 12:36:02",
-  "total": 634,
-  "ivr": 272,
-  "answered": 286,
-  "turn": 362,
-  "rate": 79.01,
-  "totalAllDay": 657,
-  "answeredAllDay": 287
+  "at": "2026/12/26 12:38:03",
+  "total": 639,
+  "ivr": 275,
+  "answered": 289,
+  "turn": 364,
+  "rate": 79.4,
+  "totalAllDay": 662,
+  "answeredAllDay": 290
  },
  "call400Work": {
   "rate": 78.73,
@@ -1195,9 +1195,9 @@
   "slots": 6,
   "from": "09:00",
   "to": "11:30",
-  "allDay": 78.9,
+  "allDay": 79.02,
   "at": 1798259273907,
-  "agedMin": 8,
+  "agedMin": 10,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -2583,15 +2583,6 @@
   "rate400": 80.4
  },
  "history": [
-  {
-   "ts": 1798170855810,
-   "skillRate400": 79.34,
-   "skillQueue400": 1,
-   "callIn400": 392,
-   "signIn400": 11,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798171019054,
    "skillRate400": 79.8,
@@ -7079,6 +7070,15 @@
    "skillRate400": 78.9,
    "skillQueue400": 0,
    "callIn400": 507,
+   "signIn400": 10,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798259883030,
+   "skillRate400": 79.02,
+   "skillQueue400": 1,
+   "callIn400": 510,
    "signIn400": 10,
    "onlineSessions": 0,
    "onlineSeat": 0
