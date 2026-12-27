@@ -1,14 +1,14 @@
 {
- "ts": 1798376940724,
- "collectedAtCn": "2026/12/27 21:09:00",
+ "ts": 1798377060160,
+ "collectedAtCn": "2026/12/27 21:11:00",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "6",
+  "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
-  "接通率": "19.81%",
+  "接通率": "19.80%",
   "满意率": "99.91%",
-  "呼入总数": "13534",
-  "当前呼入数": "0",
+  "呼入总数": "13539",
+  "当前呼入数": "1",
   "外呼总数": "3748",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:31",
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1987,
-   "ivr": 850,
+   "callIn": 1989,
+   "ivr": 852,
    "ringMissed": 11,
    "queueAbandon": 257,
    "answered": 870,
@@ -694,8 +694,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 309,
-   "ivr": 138,
+   "callIn": 310,
+   "ivr": 139,
    "ringMissed": 0,
    "queueAbandon": 24,
    "answered": 159,
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 514,
-   "ivr": 283,
+   "callIn": 516,
+   "ivr": 285,
    "ringMissed": 3,
    "queueAbandon": 52,
    "answered": 191,
@@ -1111,8 +1111,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1987,
-    "ivr": 850,
+    "callIn": 1989,
+    "ivr": 852,
     "ringMissed": 11,
     "queueAbandon": 257,
     "answered": 870,
@@ -1130,20 +1130,20 @@
     "transferred": 0
    }
   ],
-  "total": 2149,
+  "total": 2151,
   "answered": 935,
-  "ivr": 930,
-  "connectRate": 86.78
+  "ivr": 932,
+  "connectRate": 86.8
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/27 21:09:00",
-  "total": 2117,
-  "ivr": 898,
+  "at": "2026/12/27 21:11:00",
+  "total": 2119,
+  "ivr": 900,
   "answered": 935,
   "turn": 1219,
   "rate": 76.7,
-  "totalAllDay": 2149,
+  "totalAllDay": 2151,
   "answeredAllDay": 935
  },
  "call400Work": {
@@ -1157,7 +1157,7 @@
   "to": "20:00",
   "allDay": 76.81,
   "at": 1798376435778,
-  "agedMin": 9,
+  "agedMin": 11,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1322,11 +1322,11 @@
     "name": "抖音售后",
     "sessions": 52,
     "assigned": 52,
-    "current": 6,
+    "current": 5,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 46,
+    "done": 47,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 2,
@@ -2550,15 +2550,6 @@
   "rate400": 74.3
  },
  "history": [
-  {
-   "ts": 1798296586603,
-   "skillRate400": 84.12,
-   "skillQueue400": 0,
-   "callIn400": 1253,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798296785807,
    "skillRate400": 84.12,
@@ -7043,6 +7034,15 @@
   },
   {
    "ts": 1798376940724,
+   "skillRate400": 76.81,
+   "skillQueue400": 0,
+   "callIn400": 1600,
+   "signIn400": 2,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798377060160,
    "skillRate400": 76.81,
    "skillQueue400": 0,
    "callIn400": 1600,
