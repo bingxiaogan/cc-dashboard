@@ -1,17 +1,17 @@
 {
- "ts": 1798329953362,
- "collectedAtCn": "2026/12/27 08:05:53",
+ "ts": 1798330072723,
+ "collectedAtCn": "2026/12/27 08:07:52",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
-  "接通率": "8.75%",
+  "接通率": "8.14%",
   "满意率": "100.00%",
-  "呼入总数": "80",
+  "呼入总数": "86",
   "当前呼入数": "4",
-  "外呼总数": "0",
+  "外呼总数": "1",
   "当前外呼数": "0",
-  "呼入平均通话时长": "00:00:40",
+  "呼入平均通话时长": "00:01:12",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -26,8 +26,8 @@
    "missed": 0,
    "rate": 100,
    "total": 4,
-   "current": 2,
-   "avgDuration": "00:00:43",
+   "current": 1,
+   "avgDuration": "00:01:14",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -168,7 +168,7 @@
    "queue": 0,
    "todayAnswered": 1,
    "missed": 0,
-   "rate": 0,
+   "rate": 100,
    "total": 1,
    "current": 1,
    "avgDuration": "00:00:00",
@@ -266,8 +266,8 @@
    "missed": 0,
    "rate": 100,
    "total": 1,
-   "current": 1,
-   "avgDuration": "00:00:00",
+   "current": 0,
+   "avgDuration": "00:01:39",
    "transferIn": 0,
    "transferOut": 0
   }
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 36,
-   "ivr": 32,
+   "callIn": 38,
+   "ivr": 34,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 4,
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 2,
-   "ivr": 2,
+   "callIn": 3,
+   "ivr": 3,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1113,8 +1113,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 36,
-    "ivr": 32,
+    "callIn": 38,
+    "ivr": 34,
     "ringMissed": 0,
     "queueAbandon": 0,
     "answered": 4,
@@ -1132,20 +1132,20 @@
     "transferred": 0
    }
   ],
-  "total": 37,
+  "total": 39,
   "answered": 4,
-  "ivr": 33,
+  "ivr": 35,
   "connectRate": 100
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/27 08:05:53",
-  "total": 5,
-  "ivr": 1,
+  "at": "2026/12/27 08:07:52",
+  "total": 7,
+  "ivr": 3,
   "answered": 4,
   "turn": 4,
   "rate": 100,
-  "totalAllDay": 37,
+  "totalAllDay": 39,
   "answeredAllDay": 4
  },
  "online": {
@@ -2536,15 +2536,6 @@
   "rate400": 100
  },
  "history": [
-  {
-   "ts": 1798248804885,
-   "skillRate400": 86,
-   "skillQueue400": 0,
-   "callIn400": 100,
-   "signIn400": 10,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798249016625,
    "skillRate400": 86.92,
@@ -7029,6 +7020,15 @@
   },
   {
    "ts": 1798329953362,
+   "skillRate400": 100,
+   "skillQueue400": 0,
+   "callIn400": 7,
+   "signIn400": 4,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798330072723,
    "skillRate400": 100,
    "skillQueue400": 0,
    "callIn400": 7,
