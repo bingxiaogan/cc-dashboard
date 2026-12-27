@@ -20,87 +20,87 @@
    "lastAlertTs": 1797830883679
   },
   "c400w": {
-   "level": 2,
-   "levelName": "一级",
-   "color": "黄",
+   "level": 0,
+   "levelName": "低负荷",
+   "color": "绿",
    "vals": {
-    "load": 116,
-    "rate": 83.1,
-    "lv": 2,
-    "rv": 2,
+    "load": 72.2,
+    "rate": 99,
+    "lv": 0,
+    "rv": 0,
     "src": "周报口径(今实时)",
     "wDays": 1,
     "sum": {
-     "call": 1253,
-     "ans": 1054,
-     "den400": 1080,
-     "on": 1,
-     "denOn": 660
+     "call": 3,
+     "ans": 3,
+     "den400": 4,
+     "on": 0,
+     "denOn": 0
     },
     "wplan": {
      "days": [
       {
        "date": "2026-12-28",
        "wd": "周一",
-       "turn": 1039,
+       "turn": 1054,
        "est": false
       },
       {
        "date": "2026-12-29",
        "wd": "周二",
-       "turn": 964,
+       "turn": 977,
        "est": false
       },
       {
        "date": "2026-12-30",
        "wd": "周三",
-       "turn": 983,
+       "turn": 1000,
        "est": false
       },
       {
        "date": "2026-12-31",
        "wd": "周四",
-       "turn": 954,
+       "turn": 967,
        "est": false
       },
       {
        "date": "2027-01-01",
        "wd": "周五",
-       "turn": 908,
+       "turn": 921,
        "est": false
       },
       {
        "date": "2027-01-02",
        "wd": "周六",
-       "turn": 1080,
+       "turn": 1125,
        "est": false
       }
      ],
-     "remainTurn": 5928,
+     "remainTurn": 6044,
      "targets": [
       {
        "tgt": 80,
-       "rate": 79.1,
+       "rate": 80,
        "perDay": [
-        822,
-        763,
-        778,
-        755,
-        719,
-        855
+        844,
+        782,
+        800,
+        774,
+        737,
+        900
        ],
        "status": "ok"
       },
       {
        "tgt": 85,
-       "rate": 85.2,
+       "rate": 85,
        "perDay": [
-        886,
+        896,
+        831,
+        850,
         822,
-        838,
-        813,
-        774,
-        921
+        783,
+        957
        ],
        "status": "ok"
       }
@@ -114,9 +114,9 @@
      "weekEnd": "2027-01-02"
     }
    },
-   "ts": 1798329654438,
-   "tsCn": "2026/12/27 08:00:54",
-   "lastLevel": 2,
+   "ts": 1798329982708,
+   "tsCn": "2026/12/27 08:06:22",
+   "lastLevel": 0,
    "muted": false,
    "minLevel": 2,
    "lastAlertTs": 1798329654438
@@ -139,19 +139,11 @@
    "levelName": "低负荷",
    "color": "绿",
    "vals": {
-    "load": 0.2,
-    "src": "周报口径(今实时)",
-    "wDays": 1,
-    "sum": {
-     "call": 1253,
-     "ans": 1054,
-     "den400": 1080,
-     "on": 1,
-     "denOn": 660
-    }
+    "load": 0,
+    "src": "滚动周"
    },
-   "ts": 1798329654438,
-   "tsCn": "2026/12/27 08:00:54",
+   "ts": 1798329982708,
+   "tsCn": "2026/12/27 08:06:22",
    "lastLevel": 0,
    "muted": true,
    "minLevel": 99
@@ -169,8 +161,8 @@
     "rv": 4,
     "agents": 2
    },
-   "ts": 1798329654438,
-   "tsCn": "2026/12/27 08:00:54",
+   "ts": 1798329982708,
+   "tsCn": "2026/12/27 08:06:22",
    "lastLevel": 4,
    "muted": true,
    "minLevel": 99
@@ -190,6 +182,6 @@
    "minLevel": 99
   }
  },
- "updated": "2026/12/27 08:00:54",
- "updatedTs": 1798329654438
+ "updated": "2026/12/27 08:06:22",
+ "updatedTs": 1798329982708
 }
