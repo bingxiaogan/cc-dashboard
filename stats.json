@@ -1,16 +1,16 @@
 {
- "ts": 1798377861777,
- "collectedAtCn": "2026/12/27 21:24:21",
+ "ts": 1798377981506,
+ "collectedAtCn": "2026/12/27 21:26:21",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
-  "接通率": "19.75%",
+  "接通率": "19.74%",
   "满意率": "99.91%",
-  "呼入总数": "13576",
+  "呼入总数": "13583",
   "当前呼入数": "1",
   "外呼总数": "3752",
-  "当前外呼数": "19",
+  "当前外呼数": "0",
   "呼入平均通话时长": "00:02:31",
   "AI通话数": "0 (3)"
  },
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1993,
-   "ivr": 856,
+   "callIn": 1994,
+   "ivr": 857,
    "ringMissed": 11,
    "queueAbandon": 257,
    "answered": 870,
@@ -694,8 +694,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 311,
-   "ivr": 140,
+   "callIn": 312,
+   "ivr": 141,
    "ringMissed": 0,
    "queueAbandon": 24,
    "answered": 159,
@@ -834,8 +834,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 878,
-   "ivr": 878,
+   "callIn": 879,
+   "ivr": 879,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -884,8 +884,8 @@
   },
   {
    "service": "051983074462(9523622)",
-   "callIn": 158,
-   "ivr": 79,
+   "callIn": 159,
+   "ivr": 80,
    "ringMissed": 1,
    "queueAbandon": 16,
    "answered": 62,
@@ -1111,8 +1111,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1993,
-    "ivr": 856,
+    "callIn": 1994,
+    "ivr": 857,
     "ringMissed": 11,
     "queueAbandon": 257,
     "answered": 870,
@@ -1121,8 +1121,8 @@
    },
    {
     "service": "051983074462(9523622)",
-    "callIn": 158,
-    "ivr": 79,
+    "callIn": 159,
+    "ivr": 80,
     "ringMissed": 1,
     "queueAbandon": 16,
     "answered": 62,
@@ -1130,20 +1130,20 @@
     "transferred": 0
    }
   ],
-  "total": 2155,
+  "total": 2157,
   "answered": 935,
-  "ivr": 936,
-  "connectRate": 86.82
+  "ivr": 938,
+  "connectRate": 86.83
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/27 21:24:21",
-  "total": 2123,
-  "ivr": 904,
+  "at": "2026/12/27 21:26:21",
+  "total": 2125,
+  "ivr": 906,
   "answered": 935,
   "turn": 1219,
   "rate": 76.7,
-  "totalAllDay": 2155,
+  "totalAllDay": 2157,
   "answeredAllDay": 935
  },
  "call400Work": {
@@ -1157,7 +1157,7 @@
   "to": "20:00",
   "allDay": 76.81,
   "at": 1798377241425,
-  "agedMin": 11,
+  "agedMin": 13,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1329,7 +1329,7 @@
     "done": 47,
     "answerRate": 100,
     "abandon": 0,
-    "voicemail": 2,
+    "voicemail": 3,
     "satisfactionRate": 100
    },
    {
@@ -2550,15 +2550,6 @@
   "rate400": 74.3
  },
  "history": [
-  {
-   "ts": 1798298049231,
-   "skillRate400": 84.12,
-   "skillQueue400": 0,
-   "callIn400": 1253,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798298279293,
    "skillRate400": 84.12,
@@ -7043,6 +7034,15 @@
   },
   {
    "ts": 1798377861777,
+   "skillRate400": 76.81,
+   "skillQueue400": 0,
+   "callIn400": 1600,
+   "signIn400": 2,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798377981506,
    "skillRate400": 76.81,
    "skillQueue400": 0,
    "callIn400": 1600,
