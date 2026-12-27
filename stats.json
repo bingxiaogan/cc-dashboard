@@ -1,17 +1,17 @@
 {
- "ts": 1798336422570,
- "collectedAtCn": "2026/12/27 09:53:42",
+ "ts": 1798336543532,
+ "collectedAtCn": "2026/12/27 09:55:43",
  "overview": {
-  "总排队数": "0",
-  "坐席空闲数": "41",
+  "总排队数": "3",
+  "坐席空闲数": "35",
   "坐席忙碌数": "0 (0)",
-  "接通率": "37.60%",
+  "接通率": "37.45%",
   "满意率": "100.00%",
-  "呼入总数": "778",
-  "当前呼入数": "14",
-  "外呼总数": "355",
-  "当前外呼数": "10",
-  "呼入平均通话时长": "00:02:16",
+  "呼入总数": "805",
+  "当前呼入数": "24",
+  "外呼总数": "365",
+  "当前外呼数": "12",
+  "呼入平均通话时长": "00:02:12",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -21,13 +21,13 @@
    "signIn": 11,
    "members": "李华,孟佳欢,刘菲,周贝儿,邵燕萍,黄天琦,朱静珏,魏梦飞,徐叶晨,何烨枫,郑好",
    "ring": 0,
-   "queue": 0,
-   "todayAnswered": 73,
+   "queue": 3,
+   "todayAnswered": 76,
    "missed": 14,
-   "rate": 83.91,
-   "total": 87,
-   "current": 7,
-   "avgDuration": "00:02:29",
+   "rate": 81.72,
+   "total": 93,
+   "current": 12,
+   "avgDuration": "00:02:24",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -135,9 +135,9 @@
    "ring": 0,
    "queue": 0,
    "todayAnswered": 21,
-   "missed": 4,
-   "rate": 84,
-   "total": 25,
+   "missed": 5,
+   "rate": 80.77,
+   "total": 26,
    "current": 0,
    "avgDuration": "00:02:23",
    "transferIn": 0,
@@ -306,11 +306,11 @@
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 149,
-  "missed": 35,
-  "rate": 80.98,
-  "total": 184,
-  "queue": 0,
+  "answered": 152,
+  "missed": 36,
+  "rate": 79.58,
+  "total": 191,
+  "queue": 3,
   "signIn": 12
  },
  "services": [
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 231,
-   "ivr": 100,
+   "callIn": 244,
+   "ivr": 112,
    "ringMissed": 0,
    "queueAbandon": 23,
-   "answered": 108,
+   "answered": 109,
    "other": 0,
    "transferred": 0
   },
@@ -666,8 +666,8 @@
   },
   {
    "service": "88236609(88236609)",
-   "callIn": 6,
-   "ivr": 3,
+   "callIn": 7,
+   "ivr": 4,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 3,
@@ -696,8 +696,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 32,
-   "ivr": 22,
+   "callIn": 33,
+   "ivr": 23,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 10,
@@ -736,8 +736,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 67,
-   "ivr": 44,
+   "callIn": 68,
+   "ivr": 45,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 23,
@@ -746,8 +746,8 @@
   },
   {
    "service": "88236601(京东渠道（抖音引流）)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -776,11 +776,11 @@
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 34,
-   "ivr": 21,
+   "callIn": 36,
+   "ivr": 22,
    "ringMissed": 0,
    "queueAbandon": 0,
-   "answered": 13,
+   "answered": 14,
    "other": 0,
    "transferred": 0
   },
@@ -916,11 +916,11 @@
   },
   {
    "service": "051983074462(9523622)",
-   "callIn": 10,
-   "ivr": 4,
+   "callIn": 11,
+   "ivr": 2,
    "ringMissed": 0,
-   "queueAbandon": 0,
-   "answered": 6,
+   "queueAbandon": 1,
+   "answered": 8,
    "other": 0,
    "transferred": 0
   },
@@ -1153,40 +1153,40 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 231,
-    "ivr": 100,
+    "callIn": 244,
+    "ivr": 112,
     "ringMissed": 0,
     "queueAbandon": 23,
-    "answered": 108,
+    "answered": 109,
     "other": 0,
     "transferred": 0
    },
    {
     "service": "051983074462(9523622)",
-    "callIn": 10,
-    "ivr": 4,
+    "callIn": 11,
+    "ivr": 2,
     "ringMissed": 0,
-    "queueAbandon": 0,
-    "answered": 6,
+    "queueAbandon": 1,
+    "answered": 8,
     "other": 0,
     "transferred": 0
    }
   ],
-  "total": 241,
-  "answered": 114,
-  "ivr": 104,
-  "connectRate": 90.46
+  "total": 255,
+  "answered": 117,
+  "ivr": 114,
+  "connectRate": 90.59
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/27 09:53:42",
-  "total": 209,
-  "ivr": 72,
-  "answered": 114,
-  "turn": 137,
-  "rate": 83.21,
-  "totalAllDay": 241,
-  "answeredAllDay": 114
+  "at": "2026/12/27 09:55:43",
+  "total": 223,
+  "ivr": 82,
+  "answered": 117,
+  "turn": 141,
+  "rate": 82.98,
+  "totalAllDay": 255,
+  "answeredAllDay": 117
  },
  "online": {
   "groups": [
@@ -1346,9 +1346,9 @@
    },
    {
     "name": "抖音售后",
-    "sessions": 6,
-    "assigned": 6,
-    "current": 5,
+    "sessions": 8,
+    "assigned": 8,
+    "current": 7,
     "max": 30,
     "queue": 0,
     "onlineSeats": "1(售后管家---阳阳)",
@@ -2575,15 +2575,6 @@
   "rate400": 80.2
  },
  "history": [
-  {
-   "ts": 1798254850061,
-   "skillRate400": 82.37,
-   "skillQueue400": 0,
-   "callIn400": 312,
-   "signIn400": 10,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798255007645,
    "skillRate400": 81,
@@ -7071,6 +7062,15 @@
    "skillRate400": 80.98,
    "skillQueue400": 0,
    "callIn400": 184,
+   "signIn400": 12,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798336543532,
+   "skillRate400": 79.58,
+   "skillQueue400": 3,
+   "callIn400": 191,
    "signIn400": 12,
    "onlineSessions": 0,
    "onlineSeat": 0
