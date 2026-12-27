@@ -1,14 +1,14 @@
 {
- "ts": 1798378133481,
- "collectedAtCn": "2026/12/27 21:28:53",
+ "ts": 1798378372952,
+ "collectedAtCn": "2026/12/27 21:32:52",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "2",
   "坐席忙碌数": "0 (0)",
-  "接通率": "19.72%",
+  "接通率": "19.70%",
   "满意率": "99.91%",
-  "呼入总数": "13594",
-  "当前呼入数": "1",
+  "呼入总数": "13612",
+  "当前呼入数": "0",
   "外呼总数": "3752",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:31",
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1997,
-   "ivr": 860,
+   "callIn": 2005,
+   "ivr": 868,
    "ringMissed": 11,
    "queueAbandon": 257,
    "answered": 870,
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 527,
-   "ivr": 296,
+   "callIn": 529,
+   "ivr": 298,
    "ringMissed": 3,
    "queueAbandon": 52,
    "answered": 191,
@@ -834,8 +834,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 882,
-   "ivr": 882,
+   "callIn": 889,
+   "ivr": 889,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -884,8 +884,8 @@
   },
   {
    "service": "051983074462(9523622)",
-   "callIn": 159,
-   "ivr": 80,
+   "callIn": 160,
+   "ivr": 81,
    "ringMissed": 1,
    "queueAbandon": 16,
    "answered": 62,
@@ -1111,8 +1111,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1997,
-    "ivr": 860,
+    "callIn": 2005,
+    "ivr": 868,
     "ringMissed": 11,
     "queueAbandon": 257,
     "answered": 870,
@@ -1121,8 +1121,8 @@
    },
    {
     "service": "051983074462(9523622)",
-    "callIn": 159,
-    "ivr": 80,
+    "callIn": 160,
+    "ivr": 81,
     "ringMissed": 1,
     "queueAbandon": 16,
     "answered": 62,
@@ -1130,20 +1130,20 @@
     "transferred": 0
    }
   ],
-  "total": 2160,
+  "total": 2169,
   "answered": 935,
-  "ivr": 941,
-  "connectRate": 86.85
+  "ivr": 950,
+  "connectRate": 86.91
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/27 21:28:53",
-  "total": 2128,
-  "ivr": 909,
+  "at": "2026/12/27 21:32:52",
+  "total": 2137,
+  "ivr": 918,
   "answered": 935,
   "turn": 1219,
   "rate": 76.7,
-  "totalAllDay": 2160,
+  "totalAllDay": 2169,
   "answeredAllDay": 935
  },
  "call400Work": {
@@ -1157,7 +1157,7 @@
   "to": "20:30",
   "allDay": 76.81,
   "at": 1798378043458,
-  "agedMin": 2,
+  "agedMin": 6,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1322,11 +1322,11 @@
     "name": "抖音售后",
     "sessions": 52,
     "assigned": 52,
-    "current": 5,
+    "current": 4,
     "max": 0,
     "queue": 0,
     "onlineSeats": "0",
-    "done": 47,
+    "done": 48,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 3,
@@ -2550,24 +2550,6 @@
   "rate400": 74.3
  },
  "history": [
-  {
-   "ts": 1798298479280,
-   "skillRate400": 84.12,
-   "skillQueue400": 0,
-   "callIn400": 1253,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1798298679003,
-   "skillRate400": 84.12,
-   "skillQueue400": 0,
-   "callIn400": 1253,
-   "signIn400": 1,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798298913429,
    "skillRate400": 84.12,
@@ -7043,6 +7025,24 @@
   },
   {
    "ts": 1798378133481,
+   "skillRate400": 76.81,
+   "skillQueue400": 0,
+   "callIn400": 1600,
+   "signIn400": 2,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798378253104,
+   "skillRate400": 76.81,
+   "skillQueue400": 0,
+   "callIn400": 1600,
+   "signIn400": 2,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798378372952,
    "skillRate400": 76.81,
    "skillQueue400": 0,
    "callIn400": 1600,
