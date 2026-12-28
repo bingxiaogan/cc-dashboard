@@ -1,6 +1,6 @@
 {
- "ts": 1798457841766,
- "collectedAtCn": "2026/12/28 19:37:21",
+ "ts": 1798458116578,
+ "collectedAtCn": "2026/12/28 19:41:56",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "18",
@@ -1177,7 +1177,7 @@
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/28 19:37:21",
+  "at": "2026/12/28 19:41:56",
   "total": 1981,
   "ivr": 911,
   "answered": 801,
@@ -1196,8 +1196,8 @@
   "from": "08:00",
   "to": "18:30",
   "allDay": 72.16,
-  "at": 1798457088073,
-  "agedMin": 13,
+  "at": 1798457905764,
+  "agedMin": 4,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -2566,46 +2566,28 @@
   "date": "2026-12-28",
   "p400": 10,
   "pOn": 2,
-  "cap400": 1181,
-  "capOn": 624,
+  "cap400": 1210,
+  "capOn": 640,
   "capOnDay": 660,
   "onHoursDay": 22,
-  "in400": 1464,
+  "in400": 1469,
   "inOn": 0,
-  "load400": 124,
+  "load400": 121.4,
   "loadOn": 0,
-  "rate400": 72.1
+  "rate400": 72.2
  },
  "capacity_week": {
   "wDays": 2,
-  "wIn400": 3151,
-  "wAns400": 2308,
+  "wIn400": 3156,
+  "wAns400": 2313,
   "wInOn": 0,
-  "wExp400": 2611,
+  "wExp400": 2640,
   "wExpOn": 1320,
-  "load400": 120.7,
+  "load400": 119.5,
   "loadOn": 0,
-  "rate400": 73.2
+  "rate400": 73.3
  },
  "history": [
-  {
-   "ts": 1798371798806,
-   "skillRate400": 73.8,
-   "skillQueue400": 0,
-   "callIn400": 1588,
-   "signIn400": 11,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1798371918791,
-   "skillRate400": 73.92,
-   "skillQueue400": 0,
-   "callIn400": 1591,
-   "signIn400": 11,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798372092279,
    "skillRate400": 73.9,
@@ -7081,6 +7063,24 @@
   },
   {
    "ts": 1798457841766,
+   "skillRate400": 72.16,
+   "skillQueue400": 0,
+   "callIn400": 1469,
+   "signIn400": 10,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798457995776,
+   "skillRate400": 72.16,
+   "skillQueue400": 0,
+   "callIn400": 1469,
+   "signIn400": 10,
+   "onlineSessions": 0,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798458116578,
    "skillRate400": 72.16,
    "skillQueue400": 0,
    "callIn400": 1469,
