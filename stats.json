@@ -1,6 +1,6 @@
 {
- "ts": 1798562250323,
- "collectedAtCn": "2026/12/30 00:37:30",
+ "ts": 1798562433983,
+ "collectedAtCn": "2026/12/30 00:40:33",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
@@ -928,64 +928,7 @@
   "src": "clink"
  },
  "onlineAgents": [],
- "onlineMembers": [
-  {
-   "cno": "0003",
-   "name": "ahs03",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  },
-  {
-   "cno": "1035",
-   "name": "翁艾佳",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  },
-  {
-   "cno": "1262",
-   "name": "侯勤裕",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  },
-  {
-   "cno": "1265",
-   "name": "爱分类备用",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  },
-  {
-   "cno": "1266",
-   "name": "陆心怡",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  },
-  {
-   "cno": "1267",
-   "name": "陈孝正",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  },
-  {
-   "cno": "1268",
-   "name": "曹张祺",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  },
-  {
-   "cno": "1451",
-   "name": "翁艾佳",
-   "st": "下线",
-   "status": 0,
-   "dur": 0
-  }
- ],
+ "onlineErr": "队列 1025 不在返回里（未采集到数据）",
  "satisfaction": null,
  "attendance": {
   "today": "2026-12-29",
@@ -1048,15 +991,6 @@
   "rate400": 74.1
  },
  "history": [
-  {
-   "ts": 1798456108711,
-   "skillRate400": 71.97,
-   "skillQueue400": 0,
-   "callIn400": 1445,
-   "signIn400": 10,
-   "onlineSessions": 0,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798456291366,
    "skillRate400": 72.05,
@@ -5541,6 +5475,15 @@
   },
   {
    "ts": 1798562250323,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 1,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798562433983,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
