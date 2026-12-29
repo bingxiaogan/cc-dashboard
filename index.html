@@ -808,7 +808,7 @@ svg{display:block;width:100%;overflow:visible}
         </aside>
       </div>
       <div class="zone">
-        <div class="zonetag"><i></i>现场 <span>7x24cc 采集 90 秒 · 预测每日 21:50 标定</span></div>
+        <div class="zonetag"><i></i>现场 <span>clink 采集 90 秒 · 预测每日 21:50 标定</span></div>
         <div class="kpis row" id="kOnline"></div>
         <div class="panels">
           <div class="panel wide">
@@ -1031,8 +1031,8 @@ svg{display:block;width:100%;overflow:visible}
   </section>
 
   <div class="foot">
-    <b>数据源</b>　实时：7x24cc（400 / 在线，90 秒）· 爱回收工单系统（2 小时）　|　400 分时段：合力「通话报表 - 呼入时间趋势」直采（8:00 起，约 9 分钟一轮）　|　趋势：飞书日报（每日 21:50 固化）　|　400 预测：货量 → 进线量 → 转人工 → 所需人力（产能按 85% 人工接通率标定）<br>
-    <b>口径提示</b>　<b>400 实时（8 点起）= 监控 / 通话 / 通话监控</b>：4 条 400 线路（88236628 / 88236629 / 4001581707 / 9523622），以 8 点那一刻的累计为基线做差，得到 8 点起的呼入 / IVR / 接听 / 人工，Σ已接听 ÷ Σ(呼入 − IVR)，每 <b>90 秒</b>刷一次；接通率、呼入量、人工进线量、运能负荷四张卡同源同口径。<b>400 分时段 = 报表 / 通话报表 / 呼入时间趋势</b>：合力直采当天已落库的半小时段（约 <b>9 分钟</b>一轮，首段 <b>08:00</b>），用于「每半小时接通率」图与调控策略里的同期预测对比。<b>两个数天然不同</b>，不要互相校对。在线<b>不看接通率、也没有排队</b>（会话直连坐席，系统里没有排队队列；唯一缺口来自顾客自行离开），只看接待量、坐席与并发负荷（**口径统一为「分类在线技能组」**，不含抖音售后 / 官网严选自营 / 寄卖商服等其它在线组）。在线与工单预测为趋势外推，非驱动模型。<br>
+    <b>数据源</b>　实时：7x24cc（400，90 秒）· clink 天润融通（在线，90 秒）· 爱回收工单系统（2 小时）　|　400 分时段：合力「通话报表 - 呼入时间趋势」直采（8:00 起，约 9 分钟一轮）　|　趋势：飞书日报（每日 21:50 固化）　|　400 预测：货量 → 进线量 → 转人工 → 所需人力（产能按 85% 人工接通率标定）<br>
+    <b>口径提示</b>　<b>400 实时（8 点起）= 监控 / 通话 / 通话监控</b>：4 条 400 线路（88236628 / 88236629 / 4001581707 / 9523622），以 8 点那一刻的累计为基线做差，得到 8 点起的呼入 / IVR / 接听 / 人工，Σ已接听 ÷ Σ(呼入 − IVR)，每 <b>90 秒</b>刷一次；接通率、呼入量、人工进线量、运能负荷四张卡同源同口径。<b>400 分时段 = 报表 / 通话报表 / 呼入时间趋势</b>：合力直采当天已落库的半小时段（约 <b>9 分钟</b>一轮，首段 <b>08:00</b>），用于「每半小时接通率」图与调控策略里的同期预测对比。<b>两个数天然不同</b>，不要互相校对。在线数据 = clink 天润融通「在线监控 - 队列监控 - 在线—分类在线技能组[1025]」：进线量取<b>今日会话量</b>（= 已完成 + 进行中），在线坐席取队列详情里状态非「下线」的人（空闲 / 置忙 / 小休…），口径只算<b>在线—分类在线技能组</b>（不含其它在线组）。在线与工单预测为趋势外推，非驱动模型。<br>
     <b>操作</b>　顶部切换业务线（也可按 <b>1</b> / <b>2</b> / <b>3</b> 键），地址栏 <b>#400</b> / <b>#online</b> / <b>#ticket</b> 可直接定位板块。
   </div>
 </div>
@@ -2724,8 +2724,11 @@ function onlineAgg(cc) {
   const push = g => { if (g && !gs.some(x => x.name === g.name)) gs.push(g); };
   if (o.fenlei) push(o.fenlei);
   else (o.groups || []).filter(g => /^分类在线技能组/.test(g.name || '')).forEach(push);
+  const isClink = gs.some(g => g.src === 'clink');
   return {
     groups: gs,
+    clink: isClink,
+    answerRate: (() => { const r = gs.filter(g => +g.answerRate > 0); return r.length ? Math.round(r[0].answerRate * 100) / 100 : null; })(),
     sessions: sum(gs, g => g.sessions), assigned: sum(gs, g => g.assigned),
     current: sum(gs, g => g.current), queue: sum(gs, g => g.queue),
     done: sum(gs, g => g.done),
@@ -2766,7 +2769,7 @@ function renderOnline() {
   $('#kOnline').innerHTML = [
     {
       k: '今日会话（实时）', v: n0(a.sessions), lead: 1, hl: 1, c: 'c-green',
-      d: `已完成 ${n0(a.done)} · 分配率 ${a.sessions ? pc(a.assigned / a.sessions * 100, 0) : '–'}`,
+      d: `已完成 ${n0(a.done)} · ${a.clink ? ('接入率 ' + (a.answerRate != null ? a.answerRate + '%' : '–')) : ('分配率 ' + (a.sessions ? pc(a.assigned / a.sessions * 100, 0) : '–'))}`,
       sp: spark(hist, '#34d399')
     },
     {
