@@ -1,18 +1,8 @@
 {
- "ts": 1798593458756,
- "collectedAtCn": "2026/12/30 09:17:38",
+ "ts": 1798593835046,
+ "collectedAtCn": "2026/12/30 09:23:55",
  "overview": {
-  "总排队数": "0",
-  "坐席空闲数": "36",
-  "坐席忙碌数": "0 (0)",
-  "接通率": "27.67%",
-  "满意率": "100.00%",
-  "呼入总数": "425",
-  "当前呼入数": "10",
-  "外呼总数": "95",
-  "当前外呼数": "13",
-  "呼入平均通话时长": "00:02:27",
-  "AI通话数": "0 (3)"
+  "接通率": "27.67%"
  },
  "skillGroups": [
   {
@@ -1194,13 +1184,13 @@
     "name": "分类在线技能组",
     "src": "clink",
     "qno": "1025",
-    "sessions": 23,
-    "assigned": 7,
-    "current": 16,
+    "sessions": 43,
+    "assigned": 13,
+    "current": 30,
     "max": 0,
     "queue": 0,
     "onlineSeats": "2(陈孝正,翁艾佳)",
-    "done": 7,
+    "done": 13,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1209,22 +1199,22 @@
     "ready": 2,
     "pause": 0,
     "rest": 0,
-    "visitorOpen": 7,
+    "visitorOpen": 13,
     "qname": "在线—分类在线技能组",
-    "at": "2026-12-30T01:17:48.342Z"
+    "at": "2026-12-30T01:27:46.860Z"
    }
   ],
   "fenlei": {
    "name": "分类在线技能组",
    "src": "clink",
    "qno": "1025",
-   "sessions": 23,
-   "assigned": 7,
-   "current": 16,
+   "sessions": 43,
+   "assigned": 13,
+   "current": 30,
    "max": 0,
    "queue": 0,
    "onlineSeats": "2(陈孝正,翁艾佳)",
-   "done": 7,
+   "done": 13,
    "answerRate": 100,
    "abandon": 0,
    "voicemail": 0,
@@ -1233,9 +1223,9 @@
    "ready": 2,
    "pause": 0,
    "rest": 0,
-   "visitorOpen": 7,
+   "visitorOpen": 13,
    "qname": "在线—分类在线技能组",
-   "at": "2026-12-30T01:17:48.342Z"
+   "at": "2026-12-30T01:27:46.860Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1285,7 +1275,7 @@
    "name": "陈孝正",
    "st": "空闲",
    "status": 1,
-   "dur": 1077
+   "dur": 1676
   },
   {
    "cno": "1268",
@@ -1299,7 +1289,7 @@
    "name": "翁艾佳",
    "st": "空闲",
    "status": 1,
-   "dur": 1106
+   "dur": 1705
   }
  ],
  "satisfaction": null,
@@ -1342,37 +1332,28 @@
   "date": "2026-12-30",
   "p400": 9,
   "pOn": 2,
-  "cap400": 63,
-  "capOn": 9,
+  "cap400": 93,
+  "capOn": 27,
   "capOnDay": 660,
   "onHoursDay": 22,
-  "in400": 73,
-  "inOn": 14,
-  "load400": 115.9,
-  "loadOn": 155.6,
-  "rate400": 79.5
+  "in400": 81,
+  "inOn": 43,
+  "load400": 87.1,
+  "loadOn": 159.3,
+  "rate400": 82.7
  },
  "capacity_week": {
   "wDays": 4,
-  "wIn400": 4676,
-  "wAns400": 3469,
-  "wInOn": 887,
-  "wExp400": 3933,
+  "wIn400": 4684,
+  "wAns400": 3478,
+  "wInOn": 916,
+  "wExp400": 3963,
   "wExpOn": 2640,
-  "load400": 118.9,
-  "loadOn": 33.6,
-  "rate400": 74.2
+  "load400": 118.2,
+  "loadOn": 34.7,
+  "rate400": 74.3
  },
  "history": [
-  {
-   "ts": 1798522523064,
-   "skillRate400": 71.98,
-   "skillQueue400": 1,
-   "callIn400": 728,
-   "signIn400": 11,
-   "onlineSessions": 305,
-   "onlineSeat": 2
-  },
   {
    "ts": 1798522624986,
    "skillRate400": 72.09,
@@ -5862,6 +5843,15 @@
    "callIn400": 81,
    "signIn400": 12,
    "onlineSessions": 23,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1798593835046,
+   "skillRate400": 82.72,
+   "skillQueue400": 0,
+   "callIn400": 81,
+   "signIn400": 12,
+   "onlineSessions": 43,
    "onlineSeat": 2
   }
  ]
