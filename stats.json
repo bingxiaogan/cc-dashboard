@@ -1,17 +1,17 @@
 {
- "ts": 1798613494457,
- "collectedAtCn": "2026/12/30 14:51:34",
+ "ts": 1798613596859,
+ "collectedAtCn": "2026/12/30 14:53:16",
  "overview": {
-  "总排队数": "4",
-  "坐席空闲数": "36",
+  "总排队数": "2",
+  "坐席空闲数": "40",
   "坐席忙碌数": "0 (0)",
-  "接通率": "15.86%",
+  "接通率": "15.90%",
   "满意率": "100.00%",
-  "呼入总数": "8426",
-  "当前呼入数": "21",
-  "外呼总数": "2335",
-  "当前外呼数": "22",
-  "呼入平均通话时长": "00:02:23",
+  "呼入总数": "8446",
+  "当前呼入数": "15",
+  "外呼总数": "2352",
+  "当前外呼数": "21",
+  "呼入平均通话时长": "00:02:24",
   "AI通话数": "0 (3)"
  },
  "skillGroups": [
@@ -21,13 +21,13 @@
    "signIn": 12,
    "members": "程露芹,许玉娟,彭静,刘雅敏,李华,魏玲慧,王雅雯,胡洁,朱静珏,王婧,马艳,郑好",
    "ring": 0,
-   "queue": 2,
-   "todayAnswered": 376,
+   "queue": 1,
+   "todayAnswered": 378,
    "missed": 57,
-   "rate": 86.44,
-   "total": 428,
-   "current": 15,
-   "avgDuration": "00:02:52",
+   "rate": 86.7,
+   "total": 429,
+   "current": 14,
+   "avgDuration": "00:02:53",
    "transferIn": 7,
    "transferOut": 0
   },
@@ -186,8 +186,8 @@
    "missed": 12,
    "rate": 88,
    "total": 100,
-   "current": 6,
-   "avgDuration": "00:02:50",
+   "current": 5,
+   "avgDuration": "00:02:52",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -293,24 +293,24 @@
    "signIn": 12,
    "members": "程露芹,许玉娟,彭静,刘雅敏,李华,魏玲慧,王雅雯,胡洁,朱静珏,王婧,马艳,郑好",
    "ring": 0,
-   "queue": 1,
-   "todayAnswered": 121,
-   "missed": 37,
-   "rate": 76.1,
-   "total": 158,
-   "current": 17,
-   "avgDuration": "00:02:42",
+   "queue": 0,
+   "todayAnswered": 124,
+   "missed": 38,
+   "rate": 76.54,
+   "total": 161,
+   "current": 18,
+   "avgDuration": "00:02:39",
    "transferIn": 1,
    "transferOut": 0
   }
  ],
  "skillSummary": {
   "idleSeats": 0,
-  "answered": 649,
-  "missed": 170,
-  "rate": 80.22,
-  "total": 809,
-  "queue": 4,
+  "answered": 654,
+  "missed": 171,
+  "rate": 80.44,
+  "total": 813,
+  "queue": 2,
   "signIn": 13
  },
  "services": [
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1131,
-   "ivr": 583,
+   "callIn": 1133,
+   "ivr": 581,
    "ringMissed": 4,
-   "queueAbandon": 80,
-   "answered": 464,
+   "queueAbandon": 81,
+   "answered": 467,
    "other": 0,
    "transferred": 0
   },
@@ -556,8 +556,8 @@
   },
   {
    "service": "88236634(88236634)",
-   "callIn": 44,
-   "ivr": 44,
+   "callIn": 45,
+   "ivr": 45,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -666,8 +666,8 @@
   },
   {
    "service": "88236609(88236609)",
-   "callIn": 53,
-   "ivr": 30,
+   "callIn": 54,
+   "ivr": 31,
    "ringMissed": 0,
    "queueAbandon": 1,
    "answered": 22,
@@ -696,8 +696,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 161,
-   "ivr": 108,
+   "callIn": 163,
+   "ivr": 110,
    "ringMissed": 2,
    "queueAbandon": 5,
    "answered": 49,
@@ -736,8 +736,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 200,
-   "ivr": 117,
+   "callIn": 202,
+   "ivr": 119,
    "ringMissed": 2,
    "queueAbandon": 10,
    "answered": 80,
@@ -866,8 +866,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 375,
-   "ivr": 375,
+   "callIn": 376,
+   "ivr": 376,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1154,11 +1154,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1131,
-    "ivr": 583,
+    "callIn": 1133,
+    "ivr": 581,
     "ringMissed": 4,
-    "queueAbandon": 80,
-    "answered": 464,
+    "queueAbandon": 81,
+    "answered": 467,
     "other": 0,
     "transferred": 0
    },
@@ -1173,21 +1173,21 @@
     "transferred": 0
    }
   ],
-  "total": 1224,
-  "answered": 498,
-  "ivr": 628,
-  "connectRate": 91.99
+  "total": 1226,
+  "answered": 501,
+  "ivr": 626,
+  "connectRate": 91.92
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/30 14:51:34",
-  "total": 1196,
-  "ivr": 600,
-  "answered": 498,
-  "turn": 596,
-  "rate": 83.56,
-  "totalAllDay": 1224,
-  "answeredAllDay": 498
+  "at": "2026/12/30 14:53:16",
+  "total": 1198,
+  "ivr": 598,
+  "answered": 501,
+  "turn": 600,
+  "rate": 83.5,
+  "totalAllDay": 1226,
+  "answeredAllDay": 501
  },
  "call400Work": {
   "rate": 84.06,
@@ -1198,9 +1198,9 @@
   "slots": 11,
   "from": "09:00",
   "to": "14:00",
-  "allDay": 80.22,
+  "allDay": 80.44,
   "at": 1798613196035,
-  "agedMin": 5,
+  "agedMin": 7,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1211,9 +1211,9 @@
     "name": "分类在线技能组",
     "src": "clink",
     "qno": "1025",
-    "sessions": 406,
+    "sessions": 409,
     "assigned": 335,
-    "current": 71,
+    "current": 74,
     "max": 0,
     "queue": 0,
     "onlineSeats": "2(陈孝正,翁艾佳)",
@@ -1228,16 +1228,16 @@
     "rest": 0,
     "visitorOpen": 335,
     "qname": "在线—分类在线技能组",
-    "at": "2026-12-30T06:51:46.804Z"
+    "at": "2026-12-30T06:53:26.940Z"
    }
   ],
   "fenlei": {
    "name": "分类在线技能组",
    "src": "clink",
    "qno": "1025",
-   "sessions": 406,
+   "sessions": 409,
    "assigned": 335,
-   "current": 71,
+   "current": 74,
    "max": 0,
    "queue": 0,
    "onlineSeats": "2(陈孝正,翁艾佳)",
@@ -1252,7 +1252,7 @@
    "rest": 0,
    "visitorOpen": 335,
    "qname": "在线—分类在线技能组",
-   "at": "2026-12-30T06:51:46.804Z"
+   "at": "2026-12-30T06:53:26.940Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1302,7 +1302,7 @@
    "name": "陈孝正",
    "st": "空闲",
    "status": 1,
-   "dur": 12092
+   "dur": 12192
   },
   {
    "cno": "1268",
@@ -1316,7 +1316,7 @@
    "name": "翁艾佳",
    "st": "空闲",
    "status": 1,
-   "dur": 4652
+   "dur": 4752
   }
  ],
  "satisfaction": null,
@@ -1381,15 +1381,6 @@
   "rate400": 75
  },
  "history": [
-  {
-   "ts": 1798541842046,
-   "skillRate400": 75.6,
-   "skillQueue400": 0,
-   "callIn400": 1283,
-   "signIn400": 11,
-   "onlineSessions": 712,
-   "onlineSeat": 2
-  },
   {
    "ts": 1798541944829,
    "skillRate400": 75.52,
@@ -5879,6 +5870,15 @@
    "callIn400": 809,
    "signIn400": 13,
    "onlineSessions": 406,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1798613596859,
+   "skillRate400": 80.44,
+   "skillQueue400": 2,
+   "callIn400": 813,
+   "signIn400": 13,
+   "onlineSessions": 409,
    "onlineSeat": 2
   }
  ]
