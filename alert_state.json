@@ -5,15 +5,15 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "load": 91.4,
-    "rate": 85.48,
-    "rateTag": "工时口径09:00起 至 15:00 · 全天79.5%",
-    "rateAllDay": 79.5,
+    "load": 90.7,
+    "rate": 85.16,
+    "rateTag": "工时口径08:00起 至 10:30 · 全天74.83%",
+    "rateAllDay": 74.83,
     "lv": 1,
     "rv": 1
    },
-   "ts": 1798617440824,
-   "tsCn": "2026/12/30 15:57:20",
+   "ts": 1798687786080,
+   "tsCn": "2026/12/31 11:29:46",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
@@ -24,27 +24,21 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "load": 90.8,
-    "rate": 76.8,
+    "load": 95.9,
+    "rate": 77,
     "lv": 1,
     "rv": 3,
     "src": "周报口径(今实时)",
-    "wDays": 4,
+    "wDays": 5,
     "sum": {
-     "call": 4329,
-     "ans": 3369,
-     "den400": 4770,
-     "on": 1349,
-     "denOn": 1320
+     "call": 4745,
+     "ans": 3700,
+     "den400": 4949,
+     "on": 902,
+     "denOn": 3300
     },
     "wplan": {
      "days": [
-      {
-       "date": "2026-12-31",
-       "wd": "周四",
-       "turn": 957,
-       "est": false
-      },
       {
        "date": "2027-01-01",
        "wd": "周五",
@@ -58,77 +52,75 @@
        "est": false
       }
      ],
-     "remainTurn": 3005,
+     "remainTurn": 2048,
      "targets": [
       {
        "tgt": 80,
-       "rate": 83.1,
+       "rate": 84.7,
        "perDay": [
-        796,
-        766,
-        937
+        781,
+        955
        ],
        "status": "ok"
       },
       {
        "tgt": 85,
-       "rate": 95.3,
+       "rate": 101.3,
        "perDay": [
-        913,
-        878,
-        1075
+        921,
+        1127
        ],
-       "status": "ok"
+       "status": "impossible"
       }
      ],
-     "todayKey": "2026-12-30",
+     "todayKey": "2026-12-31",
      "lastDay": false,
      "todayIn": 0,
      "todayAns": 0,
-     "from": "12-31",
+     "from": "01-01",
      "to": "01-02",
      "weekEnd": "2027-01-02"
     }
    },
-   "ts": 1798617440824,
-   "tsCn": "2026/12/30 15:57:20",
+   "ts": 1798687786080,
+   "tsCn": "2026/12/31 11:29:46",
    "lastLevel": 1,
    "muted": false,
    "minLevel": 2,
    "lastAlertTs": 1798329654438
   },
   "onld": {
-   "level": 2,
-   "levelName": "一级",
-   "color": "黄",
+   "level": 4,
+   "levelName": "三级",
+   "color": "红",
    "vals": {
-    "load": 114.7
+    "load": 150.3
    },
-   "ts": 1798617440824,
-   "tsCn": "2026/12/30 15:57:20",
-   "lastLevel": 2,
+   "ts": 1798687786080,
+   "tsCn": "2026/12/31 11:29:46",
+   "lastLevel": 4,
    "muted": true,
    "minLevel": 99
   },
   "onlw": {
-   "level": 1,
-   "levelName": "正常",
-   "color": "蓝",
+   "level": 0,
+   "levelName": "低负荷",
+   "color": "绿",
    "vals": {
-    "load": 102.2,
+    "load": 27.3,
     "src": "周报口径(今实时)",
-    "wDays": 4,
+    "wDays": 5,
     "sum": {
-     "call": 4329,
-     "ans": 3369,
-     "den400": 4770,
-     "on": 1349,
-     "denOn": 1320
+     "call": 4745,
+     "ans": 3700,
+     "den400": 4949,
+     "on": 902,
+     "denOn": 3300
     }
    },
-   "ts": 1798617440824,
-   "tsCn": "2026/12/30 15:57:20",
-   "lastLevel": 1,
+   "ts": 1798687786080,
+   "tsCn": "2026/12/31 11:29:46",
+   "lastLevel": 0,
    "muted": true,
    "minLevel": 99
   },
@@ -137,16 +129,16 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "stock": 233,
-    "un": 49,
+    "stock": 168,
+    "un": 37,
     "cap": 57.1,
-    "load": 407.7,
+    "load": 294,
     "lv": 4,
     "rv": 1,
     "agents": 2
    },
-   "ts": 1798617440824,
-   "tsCn": "2026/12/30 15:57:20",
+   "ts": 1798687786080,
+   "tsCn": "2026/12/31 11:29:46",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
@@ -156,16 +148,16 @@
    "levelName": "正常",
    "color": "蓝",
    "vals": {
-    "age": 0.9,
-    "gen": "2026-12-30 15:01:48"
+    "age": 0.2,
+    "gen": "2026-12-31 11:17:38"
    },
-   "ts": 1798617440824,
-   "tsCn": "2026/12/30 15:57:20",
+   "ts": 1798687786080,
+   "tsCn": "2026/12/31 11:29:46",
    "lastLevel": 1,
    "muted": true,
    "minLevel": 99
   }
  },
- "updated": "2026/12/30 15:57:20",
- "updatedTs": 1798617440824
+ "updated": "2026/12/31 11:29:46",
+ "updatedTs": 1798687786080
 }
