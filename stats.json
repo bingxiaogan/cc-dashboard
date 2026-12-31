@@ -1,16 +1,16 @@
 {
- "ts": 1798692548974,
- "collectedAtCn": "2026/12/31 12:49:08",
+ "ts": 1798692647575,
+ "collectedAtCn": "2026/12/31 12:50:47",
  "overview": {
   "总排队数": "0",
-  "坐席空闲数": "46",
+  "坐席空闲数": "44",
   "坐席忙碌数": "0 (0)",
-  "接通率": "14.11%",
+  "接通率": "14.16%",
   "满意率": "100.00%",
-  "呼入总数": "6908",
-  "当前呼入数": "13",
-  "外呼总数": "1288",
-  "当前外呼数": "9",
+  "呼入总数": "6934",
+  "当前呼入数": "16",
+  "外呼总数": "1298",
+  "当前外呼数": "4",
   "呼入平均通话时长": "00:02:38",
   "AI通话数": "0 (3)"
  },
@@ -22,12 +22,12 @@
    "members": "许玉娟,彭静,李华,孟佳欢,爱分类支援1,周贝儿,邵燕萍,黄天琦,魏梦飞,徐叶晨,何烨枫",
    "ring": 0,
    "queue": 0,
-   "todayAnswered": 239,
+   "todayAnswered": 240,
    "missed": 46,
-   "rate": 83.86,
-   "total": 285,
-   "current": 7,
-   "avgDuration": "00:03:18",
+   "rate": 83.92,
+   "total": 286,
+   "current": 8,
+   "avgDuration": "00:03:17",
    "transferIn": 0,
    "transferOut": 0
   },
@@ -292,24 +292,24 @@
    "idleSeats": 1,
    "signIn": 11,
    "members": "许玉娟,彭静,李华,孟佳欢,爱分类支援1,周贝儿,邵燕萍,黄天琦,魏梦飞,徐叶晨,何烨枫",
-   "ring": 1,
+   "ring": 0,
    "queue": 0,
-   "todayAnswered": 85,
+   "todayAnswered": 86,
    "missed": 50,
-   "rate": 62.5,
+   "rate": 63.24,
    "total": 130,
-   "current": 12,
-   "avgDuration": "00:02:44",
+   "current": 9,
+   "avgDuration": "00:02:45",
    "transferIn": 6,
    "transferOut": 0
   }
  ],
  "skillSummary": {
   "idleSeats": 16,
-  "answered": 459,
+  "answered": 461,
   "missed": 154,
-  "rate": 75.99,
-  "total": 604,
+  "rate": 76.2,
+  "total": 605,
   "queue": 0,
   "signIn": 12
  },
@@ -496,11 +496,11 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 843,
-   "ivr": 437,
+   "callIn": 845,
+   "ivr": 438,
    "ringMissed": 5,
    "queueAbandon": 75,
-   "answered": 326,
+   "answered": 327,
    "other": 0,
    "transferred": 0
   },
@@ -696,8 +696,8 @@
   },
   {
    "service": "81199(门店按键转接)",
-   "callIn": 104,
-   "ivr": 62,
+   "callIn": 106,
+   "ivr": 64,
    "ringMissed": 0,
    "queueAbandon": 4,
    "answered": 40,
@@ -726,11 +726,11 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 133,
-   "ivr": 54,
-   "ringMissed": 2,
+   "callIn": 134,
+   "ivr": 55,
+   "ringMissed": 1,
    "queueAbandon": 9,
-   "answered": 68,
+   "answered": 69,
    "other": 0,
    "transferred": 0
   },
@@ -767,20 +767,20 @@
   {
    "service": "88236604(大区转接)",
    "callIn": 3,
-   "ivr": 3,
+   "ivr": 2,
    "ringMissed": 0,
    "queueAbandon": 0,
-   "answered": 0,
+   "answered": 1,
    "other": 0,
    "transferred": 0
   },
   {
    "service": "88236603(京东渠道4000990166)",
-   "callIn": 86,
+   "callIn": 87,
    "ivr": 33,
    "ringMissed": 1,
    "queueAbandon": 3,
-   "answered": 54,
+   "answered": 55,
    "other": 0,
    "transferred": 5
   },
@@ -866,8 +866,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 241,
-   "ivr": 241,
+   "callIn": 243,
+   "ivr": 243,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1153,11 +1153,11 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 843,
-    "ivr": 437,
+    "callIn": 845,
+    "ivr": 438,
     "ringMissed": 5,
     "queueAbandon": 75,
-    "answered": 326,
+    "answered": 327,
     "other": 0,
     "transferred": 0
    },
@@ -1172,21 +1172,21 @@
     "transferred": 0
    }
   ],
-  "total": 904,
-  "answered": 345,
-  "ivr": 473,
-  "connectRate": 90.49
+  "total": 906,
+  "answered": 346,
+  "ivr": 474,
+  "connectRate": 90.51
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/31 12:49:08",
-  "total": 839,
-  "ivr": 422,
-  "answered": 333,
-  "turn": 417,
-  "rate": 79.86,
-  "totalAllDay": 904,
-  "answeredAllDay": 345,
+  "at": "2026/12/31 12:50:47",
+  "total": 841,
+  "ivr": 423,
+  "answered": 334,
+  "turn": 418,
+  "rate": 79.9,
+  "totalAllDay": 906,
+  "answeredAllDay": 346,
   "pre": {
    "total": 128,
    "answered": 62,
@@ -1207,9 +1207,9 @@
   "slots": 8,
   "from": "08:00",
   "to": "11:30",
-  "allDay": 75.99,
+  "allDay": 76.2,
   "at": 1798692156370,
-  "agedMin": 7,
+  "agedMin": 8,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1220,14 +1220,14 @@
     "name": "分类在线技能组",
     "src": "clink",
     "qno": "1025",
-    "sessions": 331,
+    "sessions": 334,
     "assigned": 303,
-    "current": 28,
+    "current": 30,
     "max": 0,
-    "queue": 0,
+    "queue": 1,
     "onlineSeats": "2(陆心怡,曹张祺)",
     "done": 303,
-    "answerRate": 100,
+    "answerRate": 99.7,
     "abandon": 0,
     "voicemail": 0,
     "satisfactionRate": 0,
@@ -1237,21 +1237,21 @@
     "rest": 1,
     "visitorOpen": 303,
     "qname": "在线—分类在线技能组",
-    "at": "2026-12-31T04:49:17.553Z"
+    "at": "2026-12-31T04:50:56.576Z"
    }
   ],
   "fenlei": {
    "name": "分类在线技能组",
    "src": "clink",
    "qno": "1025",
-   "sessions": 331,
+   "sessions": 334,
    "assigned": 303,
-   "current": 28,
+   "current": 30,
    "max": 0,
-   "queue": 0,
+   "queue": 1,
    "onlineSeats": "2(陆心怡,曹张祺)",
    "done": 303,
-   "answerRate": 100,
+   "answerRate": 99.7,
    "abandon": 0,
    "voicemail": 0,
    "satisfactionRate": 0,
@@ -1261,7 +1261,7 @@
    "rest": 1,
    "visitorOpen": 303,
    "qname": "在线—分类在线技能组",
-   "at": "2026-12-31T04:49:17.553Z"
+   "at": "2026-12-31T04:50:56.576Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1290,7 +1290,7 @@
    "name": "陆心怡",
    "st": "小休",
    "status": 5,
-   "dur": 2461
+   "dur": 2560
   },
   {
    "cno": "1267",
@@ -1304,7 +1304,7 @@
    "name": "曹张祺",
    "st": "空闲",
    "status": 1,
-   "dur": 2646
+   "dur": 2745
   },
   {
    "cno": "1451",
@@ -1376,15 +1376,6 @@
   "rate400": 75
  },
  "history": [
-  {
-   "ts": 1798566652437,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 1,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798566922126,
    "skillRate400": null,
@@ -5874,6 +5865,15 @@
    "callIn400": 604,
    "signIn400": 12,
    "onlineSessions": 331,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1798692647575,
+   "skillRate400": 76.2,
+   "skillQueue400": 0,
+   "callIn400": 605,
+   "signIn400": 12,
+   "onlineSessions": 334,
    "onlineSeat": 2
   }
  ]
