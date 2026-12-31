@@ -21,7 +21,7 @@
   "weekend_factor_far": 0.9775,
   "note": "新货量 = 看板模型预测 × 系数；系数 = 近N天 实际投递量 ÷ 模型预测（工作日/周末分别）。10月用近14天系数，11–12月用近28天系数。"
  },
- "note": "过去段=真实货量/订单量；未来段=看板模型预测×偏差系数，修正模型对工作日的系统性低估。orders = 货量kg ÷ 2.6。权威性高于 cargo.json 抓取值。2026-11 已由用户下发《26年11月目标拆解.xlsx》覆盖（30 天，84,777 吨）。2026-12 已由用户下发《26年12月目标拆解.xlsx》覆盖（31 天，80,653 吨）。",
+ "note": "过去段=真实货量/订单量；未来段=看板模型预测×偏差系数，修正模型对工作日的系统性低估。orders = 货量kg ÷ 2.6。权威性高于 cargo.json 抓取值。2026-11 已由用户下发《26年11月目标拆解.xlsx》覆盖（30 天，84,777 吨）。2026-12 已由用户下发《26年12月目标拆解.xlsx》覆盖（31 天，80,653 吨）。2027-01 已由用户下发《27年1月目标拆解.xlsx》覆盖（31 天，94,577 吨）。",
  "by_date": {
   "2026-09-23": {
    "cargo_actual": 2685642,
@@ -883,6 +883,285 @@
    "is_forecast": true,
    "src": "用户下发《目标拆解》",
    "hc_forecast": 17.26
+  },
+  "2027-01-01": {
+   "cargo_forecast": 3301078.7,
+   "orders_forecast": 1269646,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 21.89
+  },
+  "2027-01-02": {
+   "cargo_forecast": 2946441.16,
+   "orders_forecast": 1133247,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.53
+  },
+  "2027-01-03": {
+   "cargo_forecast": 3339998.89,
+   "orders_forecast": 1284615,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 22.14
+  },
+  "2027-01-04": {
+   "cargo_forecast": 2613669.88,
+   "orders_forecast": 1005258,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 17.33
+  },
+  "2027-01-05": {
+   "cargo_forecast": 2371505.85,
+   "orders_forecast": 912118,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.72
+  },
+  "2027-01-06": {
+   "cargo_forecast": 2444755.95,
+   "orders_forecast": 940291,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.21
+  },
+  "2027-01-07": {
+   "cargo_forecast": 2414904.65,
+   "orders_forecast": 928809,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.01
+  },
+  "2027-01-08": {
+   "cargo_forecast": 2388897.98,
+   "orders_forecast": 918807,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 15.84
+  },
+  "2027-01-09": {
+   "cargo_forecast": 2975905.57,
+   "orders_forecast": 1144579,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.73
+  },
+  "2027-01-10": {
+   "cargo_forecast": 3339998.89,
+   "orders_forecast": 1284615,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 22.14
+  },
+  "2027-01-11": {
+   "cargo_forecast": 3136403.85,
+   "orders_forecast": 1206309,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 20.79
+  },
+  "2027-01-12": {
+   "cargo_forecast": 2823792.64,
+   "orders_forecast": 1086074,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 18.72
+  },
+  "2027-01-13": {
+   "cargo_forecast": 2931221.81,
+   "orders_forecast": 1127393,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.43
+  },
+  "2027-01-14": {
+   "cargo_forecast": 2437006.09,
+   "orders_forecast": 937310,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.16
+  },
+  "2027-01-15": {
+   "cargo_forecast": 2439192.21,
+   "orders_forecast": 938151,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 16.17
+  },
+  "2027-01-16": {
+   "cargo_forecast": 3511834.58,
+   "orders_forecast": 1350706,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 23.28
+  },
+  "2027-01-17": {
+   "cargo_forecast": 3820798.61,
+   "orders_forecast": 1469538,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 25.33
+  },
+  "2027-01-18": {
+   "cargo_forecast": 3210913.64,
+   "orders_forecast": 1234967,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 21.29
+  },
+  "2027-01-19": {
+   "cargo_forecast": 2970344.14,
+   "orders_forecast": 1142440,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.69
+  },
+  "2027-01-20": {
+   "cargo_forecast": 3053188.38,
+   "orders_forecast": 1174303,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 20.24
+  },
+  "2027-01-21": {
+   "cargo_forecast": 2926063.22,
+   "orders_forecast": 1125409,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.4
+  },
+  "2027-01-22": {
+   "cargo_forecast": 3010011.46,
+   "orders_forecast": 1157697,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.96
+  },
+  "2027-01-23": {
+   "cargo_forecast": 3650638.8,
+   "orders_forecast": 1404092,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 24.2
+  },
+  "2027-01-24": {
+   "cargo_forecast": 4074268.44,
+   "orders_forecast": 1567026,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 27.01
+  },
+  "2027-01-25": {
+   "cargo_forecast": 3293224.04,
+   "orders_forecast": 1266625,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 21.83
+  },
+  "2027-01-26": {
+   "cargo_forecast": 2932117.24,
+   "orders_forecast": 1127737,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.44
+  },
+  "2027-01-27": {
+   "cargo_forecast": 2917728.17,
+   "orders_forecast": 1122203,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.34
+  },
+  "2027-01-28": {
+   "cargo_forecast": 3009743.89,
+   "orders_forecast": 1157594,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.95
+  },
+  "2027-01-29": {
+   "cargo_forecast": 2940310.41,
+   "orders_forecast": 1130889,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 19.49
+  },
+  "2027-01-30": {
+   "cargo_forecast": 4194239.71,
+   "orders_forecast": 1613169,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 27.81
+  },
+  "2027-01-31": {
+   "cargo_forecast": 3157183.43,
+   "orders_forecast": 1214301,
+   "cargo_actual": null,
+   "orders_actual": null,
+   "is_forecast": true,
+   "src": "用户下发《目标拆解》",
+   "hc_forecast": 20.93
   }
  },
  "nov_target": {
@@ -924,6 +1203,19 @@
    "applied_at": "2026-10-30T17:29:35",
    "avg_item_weight_kg": 2.6,
    "note": "2026-11 改为运营下发目标拆解，权威性高于模型预测；其余月份仍为 风控看板模型 × 偏差系数。cargo_forecast 单位 kg。"
+  },
+  "2027-01": {
+   "source": "27年1月目标拆解.xlsx",
+   "source_file": "C:\\Users\\159286\\Desktop\\27年1月目标拆解.xlsx",
+   "source_md5": "1e450f42117a371a35d8502f38f2d147",
+   "month": "2027-01",
+   "days": 31,
+   "total_ton": 94577.38,
+   "prev_total_ton": 0.0,
+   "diff_ton": 94577.38,
+   "applied_at": "2026-12-31T18:14:49",
+   "avg_item_weight_kg": 2.6,
+   "note": "2027-01 改为运营下发目标拆解，权威性高于模型预测；其余月份仍为 风控看板模型 × 偏差系数。cargo_forecast 单位 kg。"
   }
  },
  "source_files": {
