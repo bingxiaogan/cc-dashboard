@@ -1,7 +1,9 @@
 {
- "ts": 1798717474156,
- "collectedAtCn": "2026/12/31 19:44:34",
+ "ts": 1798717701647,
+ "collectedAtCn": "2026/12/31 19:48:21",
  "overview": {
+  "总排队数": "0",
+  "满意率": "100.00%",
   "接通率": "16.91%"
  },
  "skillGroups": [
@@ -1197,7 +1199,7 @@
   "to": "18:00",
   "allDay": 76.99,
   "at": 1798715316680,
-  "agedMin": 38,
+  "agedMin": 42,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1208,13 +1210,13 @@
     "name": "分类在线技能组",
     "src": "clink",
     "qno": "1025",
-    "sessions": 814,
-    "assigned": 800,
-    "current": 14,
+    "sessions": 815,
+    "assigned": 805,
+    "current": 10,
     "max": 0,
     "queue": 0,
     "onlineSeats": "2(陆心怡,曹张祺)",
-    "done": 800,
+    "done": 805,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1223,22 +1225,22 @@
     "ready": 2,
     "pause": 0,
     "rest": 0,
-    "visitorOpen": 800,
+    "visitorOpen": 805,
     "qname": "在线—分类在线技能组",
-    "at": "2026-12-31T11:46:23.851Z"
+    "at": "2026-12-31T11:50:23.924Z"
    }
   ],
   "fenlei": {
    "name": "分类在线技能组",
    "src": "clink",
    "qno": "1025",
-   "sessions": 814,
-   "assigned": 800,
-   "current": 14,
+   "sessions": 815,
+   "assigned": 805,
+   "current": 10,
    "max": 0,
    "queue": 0,
    "onlineSeats": "2(陆心怡,曹张祺)",
-   "done": 800,
+   "done": 805,
    "answerRate": 100,
    "abandon": 0,
    "voicemail": 0,
@@ -1247,9 +1249,9 @@
    "ready": 2,
    "pause": 0,
    "rest": 0,
-   "visitorOpen": 800,
+   "visitorOpen": 805,
    "qname": "在线—分类在线技能组",
-   "at": "2026-12-31T11:46:23.851Z"
+   "at": "2026-12-31T11:50:23.924Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1278,7 +1280,7 @@
    "name": "陆心怡",
    "st": "空闲",
    "status": 1,
-   "dur": 5216
+   "dur": 5456
   },
   {
    "cno": "1267",
@@ -1292,7 +1294,7 @@
    "name": "曹张祺",
    "st": "空闲",
    "status": 1,
-   "dur": 8098
+   "dur": 8338
   },
   {
    "cno": "1451",
@@ -1365,15 +1367,6 @@
   "rate400": 75.4
  },
  "history": [
-  {
-   "ts": 1798600022026,
-   "skillRate400": 81.37,
-   "skillQueue400": 1,
-   "callIn400": 322,
-   "signIn400": 11,
-   "onlineSessions": 158,
-   "onlineSeat": 2
-  },
   {
    "ts": 1798600123869,
    "skillRate400": 80.62,
@@ -5863,6 +5856,15 @@
    "callIn400": 1430,
    "signIn400": 10,
    "onlineSessions": 814,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1798717701647,
+   "skillRate400": 76.99,
+   "skillQueue400": 0,
+   "callIn400": 1430,
+   "signIn400": 10,
+   "onlineSessions": 815,
    "onlineSeat": 2
   }
  ]
