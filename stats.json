@@ -1,13 +1,13 @@
 {
- "ts": 1798735089337,
- "collectedAtCn": "2027/1/1 00:38:09",
+ "ts": 1798735358832,
+ "collectedAtCn": "2027/1/1 00:42:38",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "0%",
   "满意率": "0%",
-  "呼入总数": "4",
+  "呼入总数": "5",
   "当前呼入数": "0",
   "外呼总数": "0",
   "当前外呼数": "0",
@@ -437,8 +437,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 0,
-   "ivr": 0,
+   "callIn": 1,
+   "ivr": 1,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -991,15 +991,6 @@
   "rate400": 75.3
  },
  "history": [
-  {
-   "ts": 1798612312426,
-   "skillRate400": 80.1,
-   "skillQueue400": 0,
-   "callIn400": 769,
-   "signIn400": 13,
-   "onlineSessions": 378,
-   "onlineSeat": 2
-  },
   {
    "ts": 1798612415174,
    "skillRate400": 80.36,
@@ -5484,6 +5475,15 @@
   },
   {
    "ts": 1798735089337,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 881,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798735358832,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
