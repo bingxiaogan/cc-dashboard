@@ -1,6 +1,6 @@
 {
- "ts": 1798710647663,
- "collectedAtCn": "2026/12/31 17:50:47",
+ "ts": 1798710877627,
+ "collectedAtCn": "2026/12/31 17:54:37",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "40",
@@ -1178,7 +1178,7 @@
  },
  "callRtWork": {
   "from": "08:00",
-  "at": "2026/12/31 17:50:47",
+  "at": "2026/12/31 17:54:37",
   "total": 1703,
   "ivr": 824,
   "answered": 708,
@@ -1198,17 +1198,17 @@
   "stitched": true
  },
  "call400Work": {
-  "rate": 79.53,
-  "answered": 773,
-  "turn": 972,
-  "inbound": 1862,
-  "ivr": 890,
-  "slots": 18,
+  "rate": 80.1,
+  "answered": 805,
+  "turn": 1005,
+  "inbound": 1945,
+  "ivr": 940,
+  "slots": 19,
   "from": "08:00",
-  "to": "16:30",
+  "to": "17:00",
   "allDay": 76.85,
-  "at": 1798710156923,
-  "agedMin": 8,
+  "at": 1798710787606,
+  "agedMin": 2,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1219,13 +1219,13 @@
     "name": "分类在线技能组",
     "src": "clink",
     "qno": "1025",
-    "sessions": 689,
-    "assigned": 686,
-    "current": 3,
+    "sessions": 692,
+    "assigned": 687,
+    "current": 5,
     "max": 0,
     "queue": 0,
     "onlineSeats": "2(陆心怡,曹张祺)",
-    "done": 686,
+    "done": 687,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1234,22 +1234,22 @@
     "ready": 1,
     "pause": 0,
     "rest": 1,
-    "visitorOpen": 686,
+    "visitorOpen": 687,
     "qname": "在线—分类在线技能组",
-    "at": "2026-12-31T09:50:56.345Z"
+    "at": "2026-12-31T09:54:51.669Z"
    }
   ],
   "fenlei": {
    "name": "分类在线技能组",
    "src": "clink",
    "qno": "1025",
-   "sessions": 689,
-   "assigned": 686,
-   "current": 3,
+   "sessions": 692,
+   "assigned": 687,
+   "current": 5,
    "max": 0,
    "queue": 0,
    "onlineSeats": "2(陆心怡,曹张祺)",
-   "done": 686,
+   "done": 687,
    "answerRate": 100,
    "abandon": 0,
    "voicemail": 0,
@@ -1258,9 +1258,9 @@
    "ready": 1,
    "pause": 0,
    "rest": 1,
-   "visitorOpen": 686,
+   "visitorOpen": 687,
    "qname": "在线—分类在线技能组",
-   "at": "2026-12-31T09:50:56.345Z"
+   "at": "2026-12-31T09:54:51.669Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1289,7 +1289,7 @@
    "name": "陆心怡",
    "st": "小休",
    "status": 5,
-   "dur": 903
+   "dur": 1139
   },
   {
    "cno": "1267",
@@ -1303,7 +1303,7 @@
    "name": "曹张祺",
    "st": "空闲",
    "status": 1,
-   "dur": 1170
+   "dur": 1406
   },
   {
    "cno": "1451",
@@ -1375,24 +1375,6 @@
   "rate400": 75.3
  },
  "history": [
-  {
-   "ts": 1798594688052,
-   "skillRate400": 85.71,
-   "skillQueue400": 0,
-   "callIn400": 119,
-   "signIn400": 12,
-   "onlineSessions": 57,
-   "onlineSeat": 2
-  },
-  {
-   "ts": 1798594786923,
-   "skillRate400": 86.18,
-   "skillQueue400": 0,
-   "callIn400": 123,
-   "signIn400": 12,
-   "onlineSessions": 57,
-   "onlineSeat": 2
-  },
   {
    "ts": 1798594886333,
    "skillRate400": 85.71,
@@ -5873,6 +5855,24 @@
    "callIn400": 1270,
    "signIn400": 11,
    "onlineSessions": 689,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1798710746375,
+   "skillRate400": 76.85,
+   "skillQueue400": 0,
+   "callIn400": 1270,
+   "signIn400": 11,
+   "onlineSessions": 689,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1798710877627,
+   "skillRate400": 76.85,
+   "skillQueue400": 0,
+   "callIn400": 1270,
+   "signIn400": 11,
+   "onlineSessions": 692,
    "onlineSeat": 2
   }
  ]
