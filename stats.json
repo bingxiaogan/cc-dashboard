@@ -1,18 +1,8 @@
 {
- "ts": 1798696060782,
- "collectedAtCn": "2026/12/31 13:47:40",
+ "ts": 1798696170142,
+ "collectedAtCn": "2026/12/31 13:49:30",
  "overview": {
-  "总排队数": "0",
-  "坐席空闲数": "59",
-  "坐席忙碌数": "0 (0)",
-  "接通率": "15.39%",
-  "满意率": "100.00%",
-  "呼入总数": "7770",
-  "当前呼入数": "15",
-  "外呼总数": "1615",
-  "当前外呼数": "10",
-  "呼入平均通话时长": "00:02:36",
-  "AI通话数": "0 (3)"
+  "接通率": "15.39%"
  },
  "skillGroups": [
   {
@@ -1209,7 +1199,7 @@
   "to": "13:00",
   "allDay": 76.8,
   "at": 1798695970741,
-  "agedMin": 2,
+  "agedMin": 7,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1220,13 +1210,13 @@
     "name": "分类在线技能组",
     "src": "clink",
     "qno": "1025",
-    "sessions": 410,
-    "assigned": 394,
-    "current": 16,
+    "sessions": 414,
+    "assigned": 400,
+    "current": 14,
     "max": 0,
     "queue": 0,
     "onlineSeats": "2(陆心怡,曹张祺)",
-    "done": 394,
+    "done": 400,
     "answerRate": 100,
     "abandon": 0,
     "voicemail": 0,
@@ -1235,22 +1225,22 @@
     "ready": 2,
     "pause": 0,
     "rest": 0,
-    "visitorOpen": 394,
+    "visitorOpen": 400,
     "qname": "在线—分类在线技能组",
-    "at": "2026-12-31T05:47:59.870Z"
+    "at": "2026-12-31T05:53:23.347Z"
    }
   ],
   "fenlei": {
    "name": "分类在线技能组",
    "src": "clink",
    "qno": "1025",
-   "sessions": 410,
-   "assigned": 394,
-   "current": 16,
+   "sessions": 414,
+   "assigned": 400,
+   "current": 14,
    "max": 0,
    "queue": 0,
    "onlineSeats": "2(陆心怡,曹张祺)",
-   "done": 394,
+   "done": 400,
    "answerRate": 100,
    "abandon": 0,
    "voicemail": 0,
@@ -1259,9 +1249,9 @@
    "ready": 2,
    "pause": 0,
    "rest": 0,
-   "visitorOpen": 394,
+   "visitorOpen": 400,
    "qname": "在线—分类在线技能组",
-   "at": "2026-12-31T05:47:59.870Z"
+   "at": "2026-12-31T05:53:23.347Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1290,7 +1280,7 @@
    "name": "陆心怡",
    "st": "空闲",
    "status": 1,
-   "dur": 2647
+   "dur": 2970
   },
   {
    "cno": "1267",
@@ -1304,7 +1294,7 @@
    "name": "曹张祺",
    "st": "空闲",
    "status": 1,
-   "dur": 1570
+   "dur": 1893
   },
   {
    "cno": "1451",
@@ -1377,15 +1367,6 @@
   "rate400": 75.1
  },
  "history": [
-  {
-   "ts": 1798573130736,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 1,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798573309983,
    "skillRate400": null,
@@ -5875,6 +5856,15 @@
    "callIn400": 724,
    "signIn400": 12,
    "onlineSessions": 410,
+   "onlineSeat": 2
+  },
+  {
+   "ts": 1798696170142,
+   "skillRate400": 76.8,
+   "skillQueue400": 0,
+   "callIn400": 724,
+   "signIn400": 12,
+   "onlineSessions": 414,
    "onlineSeat": 2
   }
  ]
