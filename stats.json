@@ -1,16 +1,16 @@
 {
- "ts": 1798808679242,
- "collectedAtCn": "2027/1/1 21:04:39",
+ "ts": 1798808876139,
+ "collectedAtCn": "2027/1/1 21:07:56",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "3",
   "坐席忙碌数": "0 (0)",
-  "接通率": "16.04%",
+  "接通率": "16.03%",
   "满意率": "99.89%",
-  "呼入总数": "14230",
-  "当前呼入数": "2",
-  "外呼总数": "3060",
-  "当前外呼数": "4",
+  "呼入总数": "14238",
+  "当前呼入数": "1",
+  "外呼总数": "3061",
+  "当前外呼数": "1",
   "呼入平均通话时长": "00:02:39",
   "AI通话数": "0 (3)"
  },
@@ -464,8 +464,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1843,
-   "ivr": 937,
+   "callIn": 1847,
+   "ivr": 941,
    "ringMissed": 4,
    "queueAbandon": 109,
    "answered": 793,
@@ -704,8 +704,8 @@
   },
   {
    "service": "81198(上门按键转接)",
-   "callIn": 385,
-   "ivr": 234,
+   "callIn": 386,
+   "ivr": 235,
    "ringMissed": 0,
    "queueAbandon": 39,
    "answered": 126,
@@ -834,8 +834,8 @@
   },
   {
    "service": "80409(奢侈品商家-门店验货报价)",
-   "callIn": 969,
-   "ivr": 969,
+   "callIn": 972,
+   "ivr": 972,
    "ringMissed": 0,
    "queueAbandon": 0,
    "answered": 0,
@@ -1110,8 +1110,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1843,
-    "ivr": 937,
+    "callIn": 1847,
+    "ivr": 941,
     "ringMissed": 4,
     "queueAbandon": 109,
     "answered": 793,
@@ -1129,20 +1129,20 @@
     "transferred": 0
    }
   ],
-  "total": 1977,
+  "total": 1981,
   "answered": 850,
-  "ivr": 1008,
-  "connectRate": 93.98
+  "ivr": 1012,
+  "connectRate": 93.99
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2027/1/1 21:04:39",
-  "total": 1938,
-  "ivr": 973,
+  "at": "2027/1/1 21:07:56",
+  "total": 1942,
+  "ivr": 977,
   "answered": 846,
   "turn": 965,
   "rate": 87.67,
-  "totalAllDay": 1977,
+  "totalAllDay": 1981,
   "answeredAllDay": 850
  },
  "call400Work": {
@@ -1156,7 +1156,7 @@
   "to": "20:00",
   "allDay": 86.79,
   "at": 1798808386927,
-  "agedMin": 5,
+  "agedMin": 8,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -1184,7 +1184,7 @@
     "rest": 0,
     "visitorOpen": 844,
     "qname": "在线—分类在线技能组",
-    "at": "2027-01-01T13:04:47.679Z"
+    "at": "2027-01-01T13:08:04.767Z"
    }
   ],
   "fenlei": {
@@ -1208,7 +1208,7 @@
    "rest": 0,
    "visitorOpen": 844,
    "qname": "在线—分类在线技能组",
-   "at": "2027-01-01T13:04:47.679Z"
+   "at": "2027-01-01T13:08:04.767Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1294,24 +1294,6 @@
   "rate400": 75.3
  },
  "history": [
-  {
-   "ts": 1798749730688,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 881,
-   "onlineSeat": 0
-  },
-  {
-   "ts": 1798749909404,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 881,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798750088097,
    "skillRate400": null,
@@ -5787,6 +5769,24 @@
   },
   {
    "ts": 1798808679242,
+   "skillRate400": 86.79,
+   "skillQueue400": 0,
+   "callIn400": 1219,
+   "signIn400": 1,
+   "onlineSessions": 844,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798808777704,
+   "skillRate400": 86.79,
+   "skillQueue400": 0,
+   "callIn400": 1219,
+   "signIn400": 1,
+   "onlineSessions": 844,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798808876139,
    "skillRate400": 86.79,
    "skillQueue400": 0,
    "callIn400": 1219,
