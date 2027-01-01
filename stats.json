@@ -1,14 +1,14 @@
 {
- "ts": 1798813168359,
- "collectedAtCn": "2027/1/1 22:19:28",
+ "ts": 1798813347317,
+ "collectedAtCn": "2027/1/1 22:22:27",
  "overview": {
   "总排队数": "0",
   "坐席空闲数": "1",
   "坐席忙碌数": "0 (0)",
   "接通率": "15.85%",
   "满意率": "99.89%",
-  "呼入总数": "14396",
-  "当前呼入数": "1",
+  "呼入总数": "14399",
+  "当前呼入数": "0",
   "外呼总数": "3062",
   "当前外呼数": "0",
   "呼入平均通话时长": "00:02:39",
@@ -207,8 +207,8 @@
   },
   {
    "service": "4001581707(4001581707)",
-   "callIn": 1883,
-   "ivr": 977,
+   "callIn": 1885,
+   "ivr": 979,
    "ringMissed": 4,
    "queueAbandon": 109,
    "answered": 793,
@@ -437,8 +437,8 @@
   },
   {
    "service": "88236602(其他渠道4000166088)",
-   "callIn": 264,
-   "ivr": 124,
+   "callIn": 265,
+   "ivr": 125,
    "ringMissed": 2,
    "queueAbandon": 25,
    "answered": 117,
@@ -851,8 +851,8 @@
    },
    {
     "service": "4001581707(4001581707)",
-    "callIn": 1883,
-    "ivr": 977,
+    "callIn": 1885,
+    "ivr": 979,
     "ringMissed": 4,
     "queueAbandon": 109,
     "answered": 793,
@@ -870,20 +870,20 @@
     "transferred": 0
    }
   ],
-  "total": 2017,
+  "total": 2019,
   "answered": 850,
-  "ivr": 1048,
-  "connectRate": 94.1
+  "ivr": 1050,
+  "connectRate": 94.11
  },
  "callRtWork": {
   "from": "08:01",
-  "at": "2027/1/1 22:19:28",
-  "total": 1978,
-  "ivr": 1013,
+  "at": "2027/1/1 22:22:27",
+  "total": 1980,
+  "ivr": 1015,
   "answered": 846,
   "turn": 965,
   "rate": 87.67,
-  "totalAllDay": 2017,
+  "totalAllDay": 2019,
   "answeredAllDay": 850
  },
  "call400Work": {
@@ -897,7 +897,7 @@
   "to": "20:30",
   "allDay": null,
   "at": 1798812359029,
-  "agedMin": 15,
+  "agedMin": 18,
   "gap": 0,
   "complete": true,
   "src": "合力400报表"
@@ -925,7 +925,7 @@
     "rest": 0,
     "visitorOpen": 844,
     "qname": "在线—分类在线技能组",
-    "at": "2027-01-01T14:20:57.292Z"
+    "at": "2027-01-01T14:23:56.582Z"
    }
   ],
   "fenlei": {
@@ -949,7 +949,7 @@
    "rest": 0,
    "visitorOpen": 844,
    "qname": "在线—分类在线技能组",
-   "at": "2027-01-01T14:20:57.292Z"
+   "at": "2027-01-01T14:23:56.582Z"
   },
   "fenleiNW": null,
   "src": "clink"
@@ -1035,15 +1035,6 @@
   "rate400": 75.3
  },
  "history": [
-  {
-   "ts": 1798754757567,
-   "skillRate400": null,
-   "skillQueue400": 0,
-   "callIn400": 0,
-   "signIn400": 0,
-   "onlineSessions": 881,
-   "onlineSeat": 0
-  },
   {
    "ts": 1798754936641,
    "skillRate400": null,
@@ -5528,6 +5519,15 @@
   },
   {
    "ts": 1798813168359,
+   "skillRate400": null,
+   "skillQueue400": 0,
+   "callIn400": 0,
+   "signIn400": 0,
+   "onlineSessions": 844,
+   "onlineSeat": 0
+  },
+  {
+   "ts": 1798813347317,
    "skillRate400": null,
    "skillQueue400": 0,
    "callIn400": 0,
